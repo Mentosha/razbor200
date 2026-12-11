@@ -8,7 +8,7 @@
 |---:|---:|---:|---:|---:|---:|
 | 1 030 407 | 335 636 | 2 555 | 3.07 | 97.26 % | 10000× |
 
-Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 1,7 %. За предшествующее окно оборот составил 749 969 USD, изменение 37,4 %. [Снимок карточки](../data/games/coreffect-interactive/cut-n-crash.json) · [Engine Insights](https://studio.engine.io/insights/games/coreffect-interactive/cut-n-crash?range=30d) · [Демо](https://affiliate.engine.io/v1/game/url/studio/coreffect-interactive/cut-n-crash)
+Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 1,7 %. За предшествующее окно оборот составил 749 969 USD, изменение 37,4 %. [Снимок карточки](../data/games/coreffect-interactive/cut-n-crash.json) · [Engine Insights](https://studio.engine.io/insights/games/coreffect-interactive/cut-n-crash?range=30d) Публичная ссылка на демо при проверке вернула HTTP 404.
 
 ## Игровой формат
 
@@ -29,3 +29,23 @@ Burst: игрок перерезает верёвку, персонаж пада
 Согласно опубликованному обзору, No Laser стоит 5 ставок и убирает лазер со входа. Mayhem за 100 ставок тоже убирает лазер, гарантирует усиление и добавляет больше алмазов. Первый момент ожидания исчезает из обоих вариантов, а в Mayhem основной акцент перемещается на цепочку сборов. Сопоставлять эти три режима удобнее с момента разреза до первого касания предмета. [Источник](https://lucky-minigames.com/game/cut-n-crash-review/)
 
 [Игровая сессия «I tried CUT N CRASH» на YouTube. В описании указано, что автор переходит к игре Coreffect.](https://www.youtube.com/watch?v=IsoDjkFcwdo)
+
+## Опубликованные игровые экраны
+
+Снимки из обзора BonusTiime. По ним можно сопоставить устройство сцены, положение предметов и размещение управляющих элементов. [Страница с оригиналами](https://bonustiime.com/casino-games/all-games/cut-n-crash/)
+
+**Подсказка к жесту и граница уровня**
+
+На опубликованном кадре персонаж висит в самой верхней трети экрана на короткой наклонной верёвке. Поперёк линии подвеса нарисована чёрная пунктирная траектория ножниц. Между персонажем и нижней панелью помещаются три ряда светлых препятствий и две ярко-розовые горизонтальные полосы; над панелью стрелка уточняет, что игровой уровень находится ниже лазера. В отдельном меню бонуса те же светлые округлые формы переходят в оформление двух карточек No Laser и Mayhem. На неподвижном кадре видно, какие зоны разделяют ввод, падение и препятствие; скорость, контакт и анимацию разрыва верёвки эти изображения не измеряют. Официальное демо Engine вернуло HTTP 404.
+
+Проверьте, что направление жеста пересечения верёвки считывается раньше направления движения самого шара. Их разделение снижает вероятность, что пользователь потянет персонажа за собой.
+
+[Внешняя видеозапись игры](https://www.youtube.com/watch?v=lhmXs39EqOw)
+
+![Cut N Crash gameplay](../media/coreffect-interactive/cut-n-crash/published-1.jpg)
+
+[Cut N Crash gameplay](https://bonustiime.com/wp-content/uploads/2026/11/coreffectinteractive-cut-n-crash-game-preview.webp)
+
+![Cut N Crash bonus menu](../media/coreffect-interactive/cut-n-crash/published-2.jpg)
+
+[Cut N Crash bonus menu](https://bonustiime.com/wp-content/uploads/2026/07/coreffectinteractive-cut-n-crash-bonus-buy.webp)

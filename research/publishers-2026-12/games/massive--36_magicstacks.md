@@ -8,7 +8,7 @@
 |---:|---:|---:|---:|---:|---:|
 | 11 617 514 | 133 155 | 1 312 | 87.25 | 96.63 % | 100× |
 
-Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 8,3 %. За предшествующее окно оборот составил 3 716 693 USD, изменение 212,6 %. [Снимок карточки](../data/games/massive/36_magicstacks.json) · [Engine Insights](https://studio.engine.io/insights/games/massive/36_magicstacks?range=30d) · [Демо](https://affiliate.engine.io/v1/game/url/studio/massive/36_magicstacks)
+Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 8,3 %. За предшествующее окно оборот составил 3 716 693 USD, изменение 212,6 %. [Снимок карточки](../data/games/massive/36_magicstacks.json) · [Engine Insights](https://studio.engine.io/insights/games/massive/36_magicstacks?range=30d) · [Демо](https://launcher.juiceplay.com/?game=g037&provider=massive)
 
 ![Обложка издателя](../media/massive/36_magicstacks/cover.jpg)
 

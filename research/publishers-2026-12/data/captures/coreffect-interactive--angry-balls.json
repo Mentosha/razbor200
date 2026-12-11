@@ -1,0 +1,132 @@
+{
+  "key": "coreffect-interactive/angry-balls",
+  "build": "https://coreffect-interactive.live.engine.io/angry-balls/v130/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/coreffect-interactive/angry-balls",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 3.45,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 5.23,
+      "words": "COEFFECT INTERACTIVE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 6.73,
+      "words": "COEFFECT INTERACTIVE 11%"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 8.23,
+      "words": "COEFFECT INTERACTIVE 11%"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 11.05,
+      "words": "COEFFiCT INTERACTIVE"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 13.44,
+      "words": "COEFFECT INTERACTIVE"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 15.8,
+      "words": "BALL THE BALL FULLY UACKUARDS UNTIL CIRCLE nn•NS ntEN. ONCE Irs GREEN. RELEASE TO swon you HUST PULL AU WAY UCK TO LAUNCH."
+    },
+    {
+      "file": "field.jpg",
+      "t": 17.58,
+      "words": "UUS 0.00 CLICK ON THE BALL AND PULL BACKI BONUS'"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 18.77,
+      "words": ""
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 19.97,
+      "words": "0.00 CLICK ON THE BALL AND PULL BACKI BONUS'-"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 21.73,
+      "words": "0.00 CLICK ON THE BALL AND PULL BACKI BONUS'"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 24.11,
+      "words": "0.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 26.5,
+      "words": "UUS 0.00 BONUS'"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 19.41,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "simulation"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 5.28,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 6.78,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 9.55,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 11.67,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 14.09,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 18.25,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

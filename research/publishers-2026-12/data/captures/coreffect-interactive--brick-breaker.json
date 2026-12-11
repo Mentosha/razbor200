@@ -1,0 +1,132 @@
+{
+  "key": "coreffect-interactive/brick-breaker",
+  "build": "https://coreffect-interactive.live.engine.io/brick-breaker/v42/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/coreffect-interactive/brick-breaker",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 3.45,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 6.55,
+      "words": "BRICK BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 8.09,
+      "words": "BRICK • BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 9.66,
+      "words": "BRICK . BRiAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 11.22,
+      "words": "BRICK . BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 12.77,
+      "words": "BRICK • BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 14.31,
+      "words": "BRICK BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "field.jpg",
+      "t": 14.41,
+      "words": "BRICK BREAKER I.ooox Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 14.75,
+      "words": "BRICK BREAKER 1,000K Balance s Risk: Classic Get Bonus Amount:"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 15.34,
+      "words": "I.ooox Balance BRFK . BREAKER Playing m Amount:"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 16.25,
+      "words": "I.ooox Balance BRåCK • BREAKER 2001 Playing m Amount:"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 18.25,
+      "words": "I.ooox Balance BRICK BREAKER Playing m Get Bonus Amount:"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 20.06,
+      "words": "I.ooox Balance Sl,ml.oo BRICK • BREAKER zoox GAME FINISHED Final You Won: PLAY AGAIN Play Again Get Bonus Amount:"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 14.95,
+      "payoutMultiplierRaw": 2.0,
+      "events": [
+        "simulation"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 6.66,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 8.2,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 9.77,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 11.3,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 12.86,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 14.52,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

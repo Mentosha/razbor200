@@ -8,10 +8,10 @@
 
 В The Regent знаки обтекают закреплённый Void Wild. У Motherclucker курица переносит собственное значение при прыжке, в Immortal сохранение колонны зависит от режима. Bearclaw позволяет сравнить коготь и серебряные монеты на одном поле, Rivals передаёт победителя в следующую дуэль. Сравнивать их особенно показательно на стыке двух событий, когда старое значение уже известно, а новый носитель только появился.
 
-| Игра | Место в Engine | Оборот, USD | Игроки |
-|---|---:|---:|---:|
-| [Bearclaw](../games/terminal-games--bearclaw.md) | 22 | 20 000 221 | 53 176 |
-| [Rivals](../games/terminal-games--rivals.md) | 26 | 18 466 562 | 45 895 |
-| [Immortal](../games/terminal-games--immortal.md) | 89 | 6 576 722 | 13 186 |
-| [The Regent](../games/terminal-games--the-regent.md) | 91 | 6 315 876 | 26 271 |
-| [Motherclucker](../games/terminal-games--motherclucker.md) | 130 | 4 206 346 | 8 231 |
+| Игра | Что посмотреть | Место в Engine | Оборот, USD | Игроки |
+|---|---|---:|---:|---:|
+| [Bearclaw](../games/terminal-games--bearclaw.md) | Два уровня движения на одной холодной сцене | 22 | 20 000 221 | 53 176 |
+| [Rivals](../games/terminal-games--rivals.md) | Шарф самурая заходит на поле во время остановки | 26 | 18 466 562 | 45 895 |
+| [Immortal](../games/terminal-games--immortal.md) | От столба на поле к титру Heroic | 89 | 6 576 722 | 13 186 |
+| [The Regent](../games/terminal-games--the-regent.md) | Пустое поле и повторное заполнение | 91 | 6 315 876 | 26 271 |
+| [Motherclucker](../games/terminal-games--motherclucker.md) | Молния на заднем плане и две метки ×5 делят один кадр | 130 | 4 206 346 | 8 231 |

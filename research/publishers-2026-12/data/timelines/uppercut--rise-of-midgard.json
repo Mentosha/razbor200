@@ -1,0 +1,291 @@
+[
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_backgrounds.skel",
+    "sha256": "779162b90fb2593a9ca6c5aed2832ecbe7d4f540c6f31732acdfdb5da703d4fa",
+    "version": "4.3.26",
+    "spine_bones": 43,
+    "clip_duration_s": {
+      "0_base_idle": 16,
+      "0_bonus_idle": 16,
+      "2_strike": 1.2,
+      "3_shake": 0.27,
+      "3_shake_big": 0.45,
+      "3_shake_mid": 0.35
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_callouts.skel",
+    "sha256": "0c38f8818771d8e1db94bea3fed121d399b5380a08239d7ede5f5a4386d9b423",
+    "version": "4.3.26",
+    "spine_bones": 42,
+    "clip_duration_s": {
+      "bonusgames_idle": 2,
+      "bonusgames_intro": 1.6,
+      "bonusgames_outro": 0.5,
+      "hammerspin_idle": 2,
+      "hammerspin_intro": 1.8,
+      "hammerspin_outro": 0.5,
+      "thorswrath_idle": 2,
+      "thorswrath_intro": 1.8,
+      "thorswrath_outro": 0.5
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_coin.skel",
+    "sha256": "4d4f85dfb14d18fa3810e901c1a6ffef2c6e4b704fa1a0bca1b79c3ca07b12e7",
+    "version": "4.3.26",
+    "spine_bones": 6,
+    "clip_duration_s": {
+      "coin_spin": 0.8
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_foreground.skel",
+    "sha256": "b3a1e0c0131cf5730fa059fdd4442fdd84c678707f656d94d18653dc2b5e58a3",
+    "version": "4.3.26",
+    "spine_bones": 48,
+    "clip_duration_s": {
+      "0_base_idle": 16,
+      "0_bonus_idle": 16
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx.skel",
+    "sha256": "9e310908013795176b50968a5f704fe474a6c8fd6c06175bff8f2d7bf0e36f66",
+    "version": "4.3.26",
+    "spine_bones": 38,
+    "clip_duration_s": {
+      "mult_merge": 0.7,
+      "rune_sweep": 1
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_cell.skel",
+    "sha256": "5b4e17f45c1e636599bd19c04c0435a59670dba07a9ca22d1f0616d0336d7d27",
+    "version": "4.3.26",
+    "spine_bones": 60,
+    "clip_duration_s": {
+      "cell_win": 2.4,
+      "cell_win_in": 0.2,
+      "cell_win_out": 0.2,
+      "raven_carve": 0.35,
+      "strike_bolt": 0.45,
+      "strike_charge": 0.4,
+      "strike_hit": 0.42
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_land.skel",
+    "sha256": "d4fdf2e7d8eb3f35b17a3c1fadadbb76d8a75882860878a9c6d8028fcad1a34c",
+    "version": "4.3.26",
+    "spine_bones": 195,
+    "clip_duration_s": {
+      "land": 1.1
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_reveal.skel",
+    "sha256": "82d4a816ec0fdcd119cb6a4df1257e1c0575b1a80e9dbc6dec7f3170b7c3d5c5",
+    "version": "4.3.26",
+    "spine_bones": 239,
+    "clip_duration_s": {
+      "sum_big": 1.3,
+      "sum_epic": 1.7
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_thor.skel",
+    "sha256": "b05290bdc6f8250c6291526574e2224d4e6c096ba48017f22a85033254244fb9",
+    "version": "4.3.26",
+    "spine_bones": 76,
+    "clip_duration_s": {
+      "charge": 0.6,
+      "strike": 1.4
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_trail.skel",
+    "sha256": "04c252e4ebcf9e6f8dfbae084a1598ef46bb01aab8be24292f094df5b5d5a5af",
+    "version": "4.3.26",
+    "spine_bones": 46,
+    "clip_duration_s": {
+      "value_trail": 0.45,
+      "value_trail_end": 0.25
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_logo.skel",
+    "sha256": "f708d027643088048c6aad368db7b8ed55495f5c8de97b3f02d92e9ff542b350",
+    "version": "4.3.26",
+    "spine_bones": 14,
+    "clip_duration_s": {
+      "idle": 6,
+      "win": 1.2
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_ravens.skel",
+    "sha256": "b6a26ddaa66826f300c34514c0c4625cc8a2829c9d13db287c91302942bd7200",
+    "version": "4.3.26",
+    "spine_bones": 21,
+    "clip_duration_s": {
+      "carve": 0.3,
+      "caw": 0.5,
+      "fly": 1.44,
+      "glide": 0.8
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reel_antic.skel",
+    "sha256": "67018f272244b65f40a89868dec2d8773397f729dfef03efdddd2bfb9ff27272",
+    "version": "4.3.26",
+    "spine_bones": 106,
+    "clip_duration_s": {
+      "end": 0.33,
+      "loop": 2,
+      "start": 0.45
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reelhouse.skel",
+    "sha256": "f0aababbaa69bf5d2cee63b73bc79d45c4282dc9b4354ddfc4649653b3542e09",
+    "version": "4.3.26",
+    "spine_bones": 4,
+    "clip_duration_s": {
+      "1_idle": 8,
+      "1_idle_bonus": 8,
+      "2_bonus_enter": 0.8,
+      "2_bonus_exit": 0.8,
+      "3_antic": 2,
+      "3_shake": 0.27,
+      "3_shake_big": 0.45,
+      "3_shake_mid": 0.35,
+      "3_strike": 0.6,
+      "3_win": 1.2
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_runes.skel",
+    "sha256": "04fafd1012d268d4ccd060d620d952a49f786e98475fe707e8b374551216a467",
+    "version": "4.3.26",
+    "spine_bones": 11,
+    "clip_duration_s": {
+      "carve": 0.42,
+      "carve_storm": 0.4,
+      "clear": 0.45,
+      "clear_lit": 0.45,
+      "empty": 0,
+      "idle": 3.2,
+      "idle_lit": 3.2,
+      "pulse": 0.3,
+      "strike": 0.5,
+      "value_out": 0.3
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_screens.skel",
+    "sha256": "32eebb05be0ac3c15f6f42725c324a4d8535a15f13fd177505db5e11b7e49152",
+    "version": "4.3.26",
+    "spine_bones": 175,
+    "clip_duration_s": {
+      "bigwin": 2.2,
+      "bonus_idle": 4,
+      "bonus_intro": 1.1,
+      "bonus_outro": 0.5,
+      "epicwin": 7,
+      "epic_idle": 4,
+      "epic_intro": 1.4,
+      "epic_outro": 0.5,
+      "legendary_idle": 4,
+      "legendary_intro": 1.6,
+      "legendary_outro": 0.5,
+      "maxwin": 10.5,
+      "megawin": 5,
+      "superwin": 3.6,
+      "super_idle": 4,
+      "super_intro": 1.4,
+      "super_outro": 0.5,
+      "totalwin_idle": 4,
+      "totalwin_intro": 1.1,
+      "totalwin_outro": 0.5
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_serpent.skel",
+    "sha256": "3eddcf0a49e0fc0824b69dc9e339d1d34e631969598888afea3f73aec30ab5c8",
+    "version": "4.3.26",
+    "spine_bones": 134,
+    "clip_duration_s": {
+      "coil": 3.2,
+      "coiled_idle": 8
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_symbols.skel",
+    "sha256": "a4d6422c82a328f61958d15883fb2414b43dcf92a3e75c8be91cac1c0c4a6751",
+    "version": "4.3.26",
+    "spine_bones": 110,
+    "clip_duration_s": {
+      "h1_land": 0.4,
+      "h1_pop": 0.3,
+      "h1_static": 0,
+      "h1_win": 0.5,
+      "h2_land": 0.4,
+      "h2_pop": 0.3,
+      "h2_static": 0,
+      "h2_win": 0.5,
+      "h3_land": 0.4,
+      "h3_pop": 0.3,
+      "h3_static": 0,
+      "h3_win": 0.5,
+      "h4_land": 0.4,
+      "h4_pop": 0.3,
+      "h4_static": 0,
+      "h4_win": 0.5,
+      "h5_land": 0.4,
+      "h5_pop": 0.3,
+      "h5_static": 0,
+      "h5_win": 0.5,
+      "hammer_charge": 0.75,
+      "hammer_idle": 3,
+      "hammer_land": 0.9,
+      "hammer_static": 0,
+      "hammer_strike": 0.6,
+      "l1_land": 0.3,
+      "l1_pop": 0.3,
+      "l1_static": 0,
+      "l1_win": 0.5,
+      "l2_land": 0.3,
+      "l2_pop": 0.3,
+      "l2_static": 0,
+      "l2_win": 0.5,
+      "l3_land": 0.3,
+      "l3_pop": 0.3,
+      "l3_static": 0,
+      "l3_win": 0.5,
+      "l4_land": 0.3,
+      "l4_pop": 0.3,
+      "l4_static": 0,
+      "l4_win": 0.5,
+      "l5_land": 0.3,
+      "l5_pop": 0.3,
+      "l5_static": 0,
+      "l5_win": 0.5,
+      "scatter_anticipation": 1,
+      "scatter_idle": 3,
+      "scatter_land": 0.6,
+      "scatter_retrigger": 0.6,
+      "scatter_static": 0,
+      "scatter_win": 1.33
+    }
+  },
+  {
+    "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_transition.skel",
+    "sha256": "15ef1432fd5294af3ed0118ed71d94e61868e41f02df13c68c81911f09ef82ba",
+    "version": "4.3.26",
+    "spine_bones": 222,
+    "clip_duration_s": {
+      "transition": 2.5
+    }
+  }
+]

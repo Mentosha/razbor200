@@ -32,6 +32,32 @@
 
 Время у снимков отсчитывается от начала сеанса. Видео снято без звуковой дорожки. [Версия демо](https://uppercut.live.engine.io/rise-of-midgard/v2/)
 
+## Таймлайны текущей сборки
+
+Длительность измерена в координатах анимации при скорости 1×. Для каждого ресурса показаны первые именованные клипы. [Все названия и SHA-256](../data/timelines/uppercut--rise-of-midgard.json)
+
+| Риг | Костей | Клипов | Примеры |
+|---|---:|---:|---|
+| [rom_backgrounds.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_backgrounds.skel) | 43 | 6 | `0_base_idle` 16 с, `0_bonus_idle` 16 с, `2_strike` 1.2 с, `3_shake` 0.27 с, `3_shake_big` 0.45 с |
+| [rom_callouts.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_callouts.skel) | 42 | 9 | `bonusgames_idle` 2 с, `bonusgames_intro` 1.6 с, `bonusgames_outro` 0.5 с, `hammerspin_idle` 2 с, `hammerspin_intro` 1.8 с |
+| [rom_coin.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_coin.skel) | 6 | 1 | `coin_spin` 0.8 с |
+| [rom_foreground.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_foreground.skel) | 48 | 2 | `0_base_idle` 16 с, `0_bonus_idle` 16 с |
+| [rom_fx.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx.skel) | 38 | 2 | `mult_merge` 0.7 с, `rune_sweep` 1 с |
+| [rom_fx_cell.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_cell.skel) | 60 | 7 | `cell_win` 2.4 с, `cell_win_in` 0.2 с, `cell_win_out` 0.2 с, `raven_carve` 0.35 с, `strike_bolt` 0.45 с |
+| [rom_fx_land.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_land.skel) | 195 | 1 | `land` 1.1 с |
+| [rom_fx_reveal.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_reveal.skel) | 239 | 2 | `sum_big` 1.3 с, `sum_epic` 1.7 с |
+| [rom_fx_thor.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_thor.skel) | 76 | 2 | `charge` 0.6 с, `strike` 1.4 с |
+| [rom_fx_trail.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_fx_trail.skel) | 46 | 2 | `value_trail` 0.45 с, `value_trail_end` 0.25 с |
+| [rom_logo.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_logo.skel) | 14 | 2 | `idle` 6 с, `win` 1.2 с |
+| [rom_ravens.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_ravens.skel) | 21 | 4 | `carve` 0.3 с, `caw` 0.5 с, `fly` 1.44 с, `glide` 0.8 с |
+| [rom_reel_antic.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reel_antic.skel) | 106 | 3 | `end` 0.33 с, `loop` 2 с, `start` 0.45 с |
+| [rom_reelhouse.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reelhouse.skel) | 4 | 10 | `1_idle` 8 с, `1_idle_bonus` 8 с, `2_bonus_enter` 0.8 с, `2_bonus_exit` 0.8 с, `3_antic` 2 с |
+| [rom_runes.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_runes.skel) | 11 | 10 | `carve` 0.42 с, `carve_storm` 0.4 с, `clear` 0.45 с, `clear_lit` 0.45 с, `empty` 0 с |
+| [rom_screens.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_screens.skel) | 175 | 20 | `bigwin` 2.2 с, `bonus_idle` 4 с, `bonus_intro` 1.1 с, `bonus_outro` 0.5 с, `epicwin` 7 с |
+| [rom_serpent.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_serpent.skel) | 134 | 2 | `coil` 3.2 с, `coiled_idle` 8 с |
+| [rom_symbols.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_symbols.skel) | 110 | 51 | `h1_land` 0.4 с, `h1_pop` 0.3 с, `h1_static` 0 с, `h1_win` 0.5 с, `h2_land` 0.4 с |
+| [rom_transition.skel](https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_transition.skel) | 222 | 1 | `transition` 2.5 с |
+
 ## Изолированный рендер Spine
 
 При фиксированной камере цветная спираль занимает около 4,5 % кадра на 0,4 с, 43,8 % на 0,8 с и 0,21 % на 1,8 с. Доля рассчитана по отличию от фона на 45 уровней хотя бы в одном 8-битном канале. Пик покрытия даёт окно, в котором можно спрятать смену декораций. Камера 400×400. [Параметры рендера](../data/renders/uppercut--rise-of-midgard.json)

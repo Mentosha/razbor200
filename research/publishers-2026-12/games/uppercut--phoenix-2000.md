@@ -36,6 +36,27 @@
 
 Время у снимков отсчитывается от начала сеанса. Видео снято без звуковой дорожки. [Версия демо](https://uppercut.live.engine.io/phoenix-2000/v3/)
 
+## Таймлайны текущей сборки
+
+Длительность измерена в координатах анимации при скорости 1×. Для каждого ресурса показаны первые именованные клипы. [Все названия и SHA-256](../data/timelines/uppercut--phoenix-2000.json)
+
+| Риг | Костей | Клипов | Примеры |
+|---|---:|---:|---|
+| [p2_backgrounds.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_backgrounds.skel) | 79 | 3 | `0_base_idle` 16 с, `0_bonus_idle` 16 с, `3_shake` 0.27 с |
+| [p2_fx.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_fx.skel) | 314 | 8 | `bigwin_coins` 3 с, `mult_apply` 0.45 с, `mult_apply_l` 0.5 с, `mult_apply_m` 0.45 с, `mult_apply_s` 0.4 с |
+| [p2_fx_cell.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_fx_cell.skel) | 13 | 3 | `cell_win` 2.4 с, `cell_win_in` 0.3 с, `cell_win_out` 0.3 с |
+| [p2_fx_reveal.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_fx_reveal.skel) | 182 | 2 | `reveal_big` 1.3 с, `reveal_epic` 1.7 с |
+| [p2_fx_trail.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_fx_trail.skel) | 47 | 2 | `value_trail` 0.45 с, `value_trail_end` 0.25 с |
+| [p2_logo.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_logo.skel) | 27 | 2 | `idle` 6 с, `win` 1.2 с |
+| [p2_paylines.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_paylines.skel) | 421 | 15 | `payline_0` 0.9 с, `payline_1` 0.9 с, `payline_2` 0.9 с, `payline_3` 0.9 с, `payline_4` 0.9 с |
+| [p2_phoenix.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_phoenix.skel) | 24 | 3 | `fly` 1.2 с, `launch` 0.301 с, `place` 0.401 с |
+| [p2_reel_antic.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_reel_antic.skel) | 48 | 3 | `end` 0.33 с, `loop` 2 с, `start` 0.45 с |
+| [p2_reelhouse.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_reelhouse.skel) | 26 | 7 | `1_idle` 8 с, `1_idle_bonus` 8 с, `2_bonus_enter` 1 с, `2_bonus_exit` 1 с, `3_antic` 2 с |
+| [p2_screens.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_screens.skel) | 225 | 20 | `bigwin` 2.2 с, `bonus_idle` 4 с, `bonus_intro` 1.1 с, `bonus_outro` 0.5 с, `epicwin` 7 с |
+| [p2_symbols.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_symbols.skel) | 133 | 52 | `h1_land` 0.5 с, `h1_spin` 0 с, `h1_static` 0 с, `h1_win` 0.87 с, `h2_land` 0.5 с |
+| [p2_transition.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_transition.skel) | 174 | 2 | `transition` 2.1 с, `transition_back` 2.1 с |
+| [p2_wheel.skel](https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_wheel.skel) | 107 | 13 | `burn` 0.6 с, `burn_single` 0.6 с, `hub_punch` 0.4 с, `idle` 6 с, `ignite` 0.6 с |
+
 ## Изолированный рендер Spine
 
 Ширина яркого силуэта меняется с 83 пикселей на первом кадре до 322 на 0,1 с и 299 на 0,3 с. Воспроизведение при 60 кадрах/с дополнено замедлением в восемь раз. Так видно быстрое раскрытие и небольшое обратное движение контура. Камера 400×400. [Параметры рендера](../data/renders/uppercut--phoenix-2000.json)

@@ -457,31 +457,31 @@
       "rig": false
     },
     "coreffect-interactive/angry-balls": {
-      "images": 1,
+      "images": 5,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": false,
+      "rig": false
+    },
+    "coreffect-interactive/brick-breaker": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": false
+    },
+    "coreffect-interactive/golden-goal": {
+      "images": 4,
       "video": 0,
       "externalVideo": true,
       "newDemo": false,
       "archive": false,
       "rig": false
     },
-    "coreffect-interactive/brick-breaker": {
-      "images": 1,
-      "video": 0,
-      "externalVideo": false,
-      "newDemo": false,
-      "archive": false,
-      "rig": false
-    },
-    "coreffect-interactive/golden-goal": {
-      "images": 1,
-      "video": 0,
-      "externalVideo": false,
-      "newDemo": false,
-      "archive": false,
-      "rig": false
-    },
     "coreffect-interactive/cut-n-crash": {
-      "images": 1,
+      "images": 3,
       "video": 0,
       "externalVideo": true,
       "newDemo": false,

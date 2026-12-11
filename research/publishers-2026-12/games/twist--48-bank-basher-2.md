@@ -8,7 +8,7 @@
 |---:|---:|---:|---:|---:|---:|
 | 48 099 949 | 12 219 089 | 18 626 | 3.94 | 96.61 % | 20000× |
 
-Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 31,3 %. За предшествующее окно оборот составил 51 457 135 USD, изменение -6,5 %. [Снимок карточки](../data/games/twist/48-bank-basher-2.json) · [Engine Insights](https://studio.engine.io/insights/games/twist/48-bank-basher-2?range=30d) · [Демо](https://affiliate.engine.io/v1/game/url/studio/twist/48-bank-basher-2)
+Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 31,3 %. За предшествующее окно оборот составил 51 457 135 USD, изменение -6,5 %. [Снимок карточки](../data/games/twist/48-bank-basher-2.json) · [Engine Insights](https://studio.engine.io/insights/games/twist/48-bank-basher-2?range=30d) · [Демо](https://launcher.juiceplay.com/?engine=1&game=48-bank-basher-2&provider=twist)
 
 Разбор сцен опирается на конкретные сборки из предыдущего атласа. Его рыночный срез охватывал 5 ноября — 4 декабря. Версии и типы свидетельств указаны у наблюдений. [Исходное досье razbor200](https://github.com/Mentosha/razbor200/blob/4853f96/catalog/cards/006-48-bank-basher-2.md)
 

@@ -8,10 +8,10 @@
 
 В Hidden Pond локальное начисление пути и итог спина видны на одной раскладке. Coins and Cauldrons показывает две зелёные суммы на поле и ещё одну в нижней части. В Sieged целый ряд переписывает осадное орудие, в Dawn Bringer крупный паладин связывает край поля с выплатой, а в Clown Cove рисунок треуголки переходит на карточку покупки. Студия часто повторяет форму между двумя областями экрана. В карточках видно, где такое повторение объясняет причину и где для этого всё ещё требуется число.
 
-| Игра | Место в Engine | Оборот, USD | Игроки |
-|---|---:|---:|---:|
-| [Sieged](../games/meta-gaming--sieged.md) | 32 | 17 256 331 | 19 652 |
-| [Hidden Pond](../games/meta-gaming--hidden-pond.md) | 60 | 8 961 624 | 23 549 |
-| [Coins and Cauldrons](../games/meta-gaming--coins-and-cauldrons.md) | 80 | 7 309 924 | 12 376 |
-| [Dawn Bringer](../games/meta-gaming--dawn-bringer.md) | 81 | 7 076 533 | 10 187 |
-| [Clown Cove](../games/meta-gaming--clown-cove.md) | 83 | 7 008 889 | 9 662 |
+| Игра | Что посмотреть | Место в Engine | Оборот, USD | Игроки |
+|---|---|---:|---:|---:|
+| [Sieged](../games/meta-gaming--sieged.md) | Две осадные машины держат управление по краям квадрата | 32 | 17 256 331 | 19 652 |
+| [Hidden Pond](../games/meta-gaming--hidden-pond.md) | На одной доске видны и локальная выплата, и итог спина | 60 | 8 961 624 | 23 549 |
+| [Coins and Cauldrons](../games/meta-gaming--coins-and-cauldrons.md) | Две зелёные суммы объясняют нижний итог | 80 | 7 309 924 | 12 376 |
+| [Dawn Bringer](../games/meta-gaming--dawn-bringer.md) | Одна и та же фигура связывает сторону поля с местом выплаты | 81 | 7 076 533 | 10 187 |
+| [Clown Cove](../games/meta-gaming--clown-cove.md) | Красная треуголка связывает поле с карточкой Super Bonus | 83 | 7 008 889 | 9 662 |

@@ -1,0 +1,134 @@
+{
+  "key": "degen-lab/five-fangs",
+  "build": "https://degen-lab.live.engine.io/five-fangs/v3/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/degen-lab/five-fangs",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.31,
+      "words": "DEGEN"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.56,
+      "words": "01:00 | FIVE FANGS EXAUD'NG VS WLD REELS. BOOSTERS Fan MULTIPLIERS x17777 BIG ALL THE up TO r7Jnx LAD 3, 4 ORS SCATTERS TO THE 3 DIFFERENT CLICK TO CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 13.72,
+      "words": "01:00 | FIVE FANGS 00 75M"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 20.84,
+      "words": ""
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 27.39,
+      "words": ""
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 33.31,
+      "words": "01:01 | FIVE FANGS 00"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 39.84,
+      "words": ""
+    },
+    {
+      "file": "field.jpg",
+      "t": 44.61,
+      "words": ""
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 50.53,
+      "words": "FANGS"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 54.69,
+      "words": "01:01 | FIVE FANGS fjijÉ"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 60.62,
+      "words": "01:01 | FIVE FANGS"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 66.56,
+      "words": "01:01 | FIVE FANGS"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 71.91,
+      "words": "01:01 | FIVE FANGS"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 51.16,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 12.0,
+      "action": "click",
+      "xy": [
+        360,
+        497
+      ]
+    },
+    {
+      "t": 19.11,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 25.67,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 31.62,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 38.09,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 50.0,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

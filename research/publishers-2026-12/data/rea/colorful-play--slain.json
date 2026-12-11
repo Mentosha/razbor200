@@ -1,0 +1,18 @@
+{
+  "versionUrl": "https://colorful-play.live.engine.io/slain/v2/",
+  "assets": [
+    {
+      "url": "https://colorful-play.live.engine.io/slain/v2/_app/immutable/entry/start.CbST4j_C.js",
+      "path": "colorful-play/slain/start.CbST4j_C.js",
+      "sha256": "9a119511482ffcda079a23c44a378edaf64cfd56255888d5d0294c20b2bcda9d",
+      "bytes": 26651,
+      "occurrenceId": "occ_8cc31dfb45d48471de8c85227d109b09b68b4c340731de3f2dc6bb73bddaee4f"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны."
+  ]
+}

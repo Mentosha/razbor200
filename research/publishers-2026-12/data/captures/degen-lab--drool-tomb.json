@@ -1,0 +1,108 @@
+{
+  "key": "degen-lab/drool-tomb",
+  "build": "https://degen-lab.live.engine.io/drool-tomb/v2/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/degen-lab/drool-tomb",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.72,
+      "words": "DEGEN LAB"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 14.69,
+      "words": "MAX WIN 75.OOOX Win up to 7S.OOO* single spin. MULTIPLIER LADDER c'mbs up to x65538. •ICL'CK,TO CONTINUE FREE SP'NS to up to 10 Sp•m T u ladder climb"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 20.03,
+      "words": "00:59 DRO L TOMB lx32'"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 26.56,
+      "words": "ORO • lx32'"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 32.5,
+      "words": "lx32' $1.00 +"
+    },
+    {
+      "file": "field.jpg",
+      "t": 36.7,
+      "words": "lx32'"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 42.59,
+      "words": "lx32' $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 48.53,
+      "words": "O2' lx32' '*128\""
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 53.88,
+      "words": "lx32' '*128\""
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 60.41,
+      "words": "' lx32'"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 66.34,
+      "words": "lx32'"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 44.42,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 18.31,
+      "action": "click",
+      "xy": [
+        490,
+        497
+      ]
+    },
+    {
+      "t": 24.81,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 30.73,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 42.03,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

@@ -1,0 +1,612 @@
+{
+  "slots": {
+    "images": 71,
+    "video": 71,
+    "externalVideo": 9,
+    "newDemo": 19,
+    "archive": 62,
+    "rig": 58
+  },
+  "games": {
+    "valkyrie/waylanders-forge": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "valkyrie/odins-vault": {
+      "images": 25,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "valkyrie/the-lokis-vault": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "valkyrie/hooked": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "valkyrie/red-strike": {
+      "images": 16,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "degen-lab/meat-grinder": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "degen-lab/drool-tomb": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": false
+    },
+    "degen-lab/five-fangs": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "degen-lab/kraken-beard": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "degen-lab/bone-lich": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": false
+    },
+    "donut-gaming/ganja-snail": {
+      "images": 18,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "donut-gaming/day-zero-outbreak": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "donut-gaming/arch-angel": {
+      "images": 11,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "donut-gaming/retail-rampage": {
+      "images": 15,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "donut-gaming/hot-tub-kuck": {
+      "images": 14,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "paperclip/private-jet": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "paperclip/candy-dash-2": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "paperclip/zeus-dash": {
+      "images": 10,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "paperclip/kraken-slayer": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "paperclip/midas-squares": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "twist/48-bank-basher-2": {
+      "images": 9,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "twist/40-tongue-game": {
+      "images": 10,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "twist/55-chop": {
+      "images": 11,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "twist/70-sta": {
+      "images": 13,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "twist/31_97": {
+      "images": 19,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "massive/1_dracstacks": {
+      "images": 11,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "massive/24_roosters3": {
+      "images": 10,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "massive/36_magicstacks": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": false
+    },
+    "massive/4_bonsaibanzai": {
+      "images": 14,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "massive/17_hexappeal": {
+      "images": 13,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "titan/wizard-2000": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "titan/ares-no-mercy": {
+      "images": 11,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "titan/sugar-nana": {
+      "images": 15,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "titan/chonk": {
+      "images": 15,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "titan/underworld-2": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "uppercut/phoenix-2000": {
+      "images": 14,
+      "video": 2,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "uppercut/juicy-1000": {
+      "images": 16,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "uppercut/anubis-doubles": {
+      "images": 16,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "uppercut/rise-of-midgard": {
+      "images": 14,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "uppercut/mayan-gate": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "colorful-play/graffiti-ways": {
+      "images": 17,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "colorful-play/vice-cash": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": false
+    },
+    "colorful-play/sugar-gates-1k": {
+      "images": 16,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "colorful-play/wild-storm-2": {
+      "images": 18,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "colorful-play/slain": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": false
+    },
+    "terminal-games/bearclaw": {
+      "images": 9,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": true
+    },
+    "terminal-games/rivals": {
+      "images": 8,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "terminal-games/immortal": {
+      "images": 12,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "terminal-games/the-regent": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "terminal-games/motherclucker": {
+      "images": 19,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "meta-gaming/sieged": {
+      "images": 10,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "meta-gaming/hidden-pond": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "meta-gaming/coins-and-cauldrons": {
+      "images": 20,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "meta-gaming/dawn-bringer": {
+      "images": 14,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "meta-gaming/clown-cove": {
+      "images": 16,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "coreffect-interactive/candy-swipe": {
+      "images": 14,
+      "video": 1,
+      "externalVideo": true,
+      "newDemo": true,
+      "archive": true,
+      "rig": false
+    },
+    "coreffect-interactive/angry-balls": {
+      "images": 1,
+      "video": 0,
+      "externalVideo": true,
+      "newDemo": false,
+      "archive": false,
+      "rig": false
+    },
+    "coreffect-interactive/brick-breaker": {
+      "images": 1,
+      "video": 0,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": false,
+      "rig": false
+    },
+    "coreffect-interactive/golden-goal": {
+      "images": 1,
+      "video": 0,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": false,
+      "rig": false
+    },
+    "coreffect-interactive/cut-n-crash": {
+      "images": 1,
+      "video": 0,
+      "externalVideo": true,
+      "newDemo": false,
+      "archive": false,
+      "rig": false
+    },
+    "butter/coasters": {
+      "images": 9,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "butter/racing-snail": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "butter/prison-break": {
+      "images": 7,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "butter/fat-streamer": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "butter/da-elfs": {
+      "images": 16,
+      "video": 2,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "pocket-play/fat-fruits-2": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "pocket-play/fat-fruits": {
+      "images": 8,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "pocket-play/candy-cannon": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "pocket-play/eggs-cubed": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "pocket-play/farm-invasion": {
+      "images": 5,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": true,
+      "archive": false,
+      "rig": true
+    },
+    "spinify/gummy-outlaws": {
+      "images": 10,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "spinify/the-park": {
+      "images": 13,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "spinify/gummy-zap": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "spinify/relic-raiders": {
+      "images": 14,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    },
+    "spinify/de-generate": {
+      "images": 12,
+      "video": 1,
+      "externalVideo": false,
+      "newDemo": false,
+      "archive": true,
+      "rig": true
+    }
+  }
+}

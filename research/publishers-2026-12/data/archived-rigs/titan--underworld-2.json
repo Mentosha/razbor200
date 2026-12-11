@@ -1,0 +1,4646 @@
+{
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/character.skel": {
+    "version": "4.2.43",
+    "bones": 64,
+    "measure": "runtime",
+    "clips": {
+      "activate1": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "bones": [
+          "masterControl",
+          "leg1IKTarget",
+          "leg1IKTarget2",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "hand2Control2",
+          "hand2Control3",
+          "hand2Control4",
+          "thumb2Control1",
+          "thumb2Control2",
+          "thumb2Control3",
+          "hand1Control2",
+          "hand1Control3",
+          "hand1Control4",
+          "thumb1Control1",
+          "thumb1Control2",
+          "fireBreathe",
+          "fireBreathe2",
+          "skirt1Control1",
+          "skirt1Control2",
+          "skirt1Control3",
+          "skirt1Control4",
+          "skirt2Control1",
+          "skirt2Control2",
+          "skirt2Control3",
+          "skirt2Control4",
+          "fireBreathe3",
+          "fireBreathe4",
+          "hairControl1",
+          "hairControl2",
+          "hairControl3",
+          "hairControl4"
+        ],
+        "slots": [
+          "fireBase_01",
+          "fire_breathv2_00",
+          "fire_breathv2_01",
+          "fire_breathv2_02",
+          "fire_breathv2_03",
+          "head2",
+          "torso2"
+        ],
+        "events": []
+      },
+      "activate2": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "bones": [
+          "masterControl",
+          "leg1IKTarget",
+          "leg1IKTarget2",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "skirt1Control1",
+          "skirt1Control2",
+          "skirt1Control3",
+          "skirt1Control4",
+          "skirt2Control1",
+          "skirt2Control2",
+          "skirt2Control3",
+          "skirt2Control4",
+          "hairControl4",
+          "hairControl1",
+          "hairControl2",
+          "hairControl3"
+        ],
+        "slots": [
+          "fireBase_01"
+        ],
+        "events": []
+      },
+      "activate3": {
+        "seconds": 2.86667,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "bones": [
+          "wolf2Control1",
+          "wolf2Control2",
+          "wolf1Control1",
+          "wolf1Control2",
+          "fireBreathe3",
+          "fireBreathe4",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "masterControl",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "neckControl",
+          "headControl",
+          "fireHands",
+          "bodyControl1",
+          "bodyControl2",
+          "fireHands2",
+          "hand2Control2",
+          "hand2Control3",
+          "hand2Control4",
+          "thumb2Control1",
+          "thumb2Control2",
+          "thumb2Control3",
+          "hairControl1",
+          "hairControl2",
+          "hairControl3",
+          "hairControl4",
+          "skirt1Control1",
+          "skirt1Control2",
+          "skirt1Control3",
+          "skirt1Control4",
+          "skirt2Control1",
+          "skirt2Control2",
+          "skirt2Control3",
+          "skirt2Control4",
+          "fireBreathe",
+          "fireBreathe2"
+        ],
+        "slots": [
+          "arm_L2",
+          "fire_01",
+          "fire_02",
+          "fire_breathv2_00",
+          "fire_breathv2_01",
+          "fire_breathv2_02",
+          "fire_breathv2_03",
+          "hand_L",
+          "hand_L_Open",
+          "hand_R",
+          "hand_R_Open",
+          "head2",
+          "torso2"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 3,
+        "channels": [
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "bones": [
+          "masterControl",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "hand2Control2",
+          "hand2Control3",
+          "hand2Control4",
+          "thumb2Control1",
+          "thumb2Control2",
+          "thumb2Control3",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "hand1Control2",
+          "hand1Control3",
+          "hand1Control4",
+          "skirt1Control1",
+          "skirt1Control2",
+          "skirt1Control3",
+          "skirt1Control4",
+          "skirt2Control1",
+          "skirt2Control2",
+          "skirt2Control3",
+          "skirt2Control4",
+          "skirtControl1",
+          "skirtControl2",
+          "skirtControl3",
+          "skirtControl4",
+          "skirtControl5"
+        ],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/transition.skel": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "runtime",
+    "clips": {
+      "animation": {
+        "seconds": 1.66667,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "bones": [
+          "gate_L",
+          "gate_R",
+          "skull_L",
+          "skull_R",
+          "smoke_1",
+          "smoke_2",
+          "effect_1_1",
+          "effect_2_1",
+          "effect_3_1",
+          "effect_3_2",
+          "effect_3_3",
+          "effect_3_4",
+          "effect_1_2",
+          "effect_1_3",
+          "effect_3_5",
+          "effect_2_2",
+          "effect_1_4",
+          "effect_3_6",
+          "effect_3_7",
+          "effect_3_8",
+          "effect_1_5",
+          "effect_1_6",
+          "effect_2_3",
+          "effect_2_4",
+          "effect_2_5"
+        ],
+        "slots": [
+          "effect_1_1",
+          "effect_1_2",
+          "effect_1_3",
+          "effect_1_4",
+          "effect_1_5",
+          "effect_1_6",
+          "effect_2_1",
+          "effect_2_2",
+          "effect_2_3",
+          "effect_2_4",
+          "effect_2_5",
+          "effect_3_1",
+          "effect_3_2",
+          "effect_3_3",
+          "effect_3_4",
+          "effect_3_5",
+          "effect_3_6",
+          "effect_3_7",
+          "effect_3_8",
+          "light_L",
+          "light_L2",
+          "light_R",
+          "smoke_1",
+          "smoke_2"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/anticipation.skel": {
+    "version": "4.2.43",
+    "bones": 4,
+    "measure": "runtime",
+    "clips": {
+      "animation": {
+        "seconds": 1.46667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "AI",
+          "Bg_anticipation",
+          "reelframe_1"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/background_0.skel": {
+    "version": "4.2.43",
+    "bones": 24,
+    "measure": "runtime",
+    "clips": {
+      "animation": {
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "Alpha",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "smoke_1",
+          "smoke_2",
+          "smoke_3",
+          "smoke_4",
+          "smoke_5",
+          "smoke_6",
+          "smoke_7",
+          "smoke_8",
+          "smoke_9",
+          "smoke_10",
+          "spark_1",
+          "spark_2",
+          "spark_3",
+          "spark_4",
+          "spark_5"
+        ],
+        "slots": [
+          "buble_splash_1",
+          "buble_splash_2",
+          "buble_splash_3",
+          "smoke_1",
+          "smoke_2",
+          "smoke_3",
+          "smoke_4",
+          "smoke_5",
+          "smoke_6",
+          "smoke_7",
+          "smoke_8",
+          "smoke_9",
+          "smoke_10",
+          "lava"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/background_1.skel": {
+    "version": "4.2.43",
+    "bones": 14,
+    "measure": "runtime",
+    "clips": {
+      "animation": {
+        "seconds": 6,
+        "channels": [
+          "Alpha",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "rays_04",
+          "rays_05",
+          "rays_06",
+          "light_01",
+          "light_02",
+          "rays_07",
+          "rays_08",
+          "rays_09"
+        ],
+        "slots": [
+          "rays_04",
+          "rays_05",
+          "rays_06",
+          "rays_07",
+          "rays_08",
+          "rays_09",
+          "rays_01",
+          "rays_02",
+          "rays_03"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/background_2.skel": {
+    "version": "4.2.43",
+    "bones": 23,
+    "measure": "runtime",
+    "clips": {
+      "animation": {
+        "seconds": 64,
+        "channels": [
+          "Alpha",
+          "Translate",
+          "Sequence"
+        ],
+        "bones": [
+          "cloud_01",
+          "cloud_02"
+        ],
+        "slots": [
+          "cloud_01",
+          "cloud_02",
+          "fire_light_01",
+          "fire_light_02",
+          "fire_light_03",
+          "fire_light_04",
+          "fire_light_05",
+          "fire_light_06",
+          "fire_light_07",
+          "fire_light_08",
+          "fire_light_09",
+          "fire_light_010",
+          "fire_01",
+          "fire_02",
+          "fire_03",
+          "fire_04",
+          "fire_05",
+          "fire_06",
+          "fire_07",
+          "fire_08",
+          "fire_09",
+          "fire_010"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/billy.skel": {
+    "version": "4.2.43",
+    "bones": 95,
+    "measure": "runtime",
+    "clips": {
+      "badge_angry": {
+        "seconds": 2.13333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform"
+        ],
+        "bones": [
+          "head",
+          "scale_anim",
+          "chest",
+          "face_cntrl",
+          "eyelid_R",
+          "eyelid_L",
+          "lips_L",
+          "lips_R",
+          "brow_L1",
+          "brow_R1",
+          "collarbone_L",
+          "collarbone_R",
+          "bpow_R2",
+          "brow_L2",
+          "bottom teeth",
+          "top teeth",
+          "tongue"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "frame",
+          "frame_BG",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tile",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "face",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "badge_idle": {
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "bones": [
+          "head",
+          "scale_anim",
+          "chest",
+          "face_cntrl",
+          "eyelid_R",
+          "eyelid_L"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "frame",
+          "frame_BG",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tile",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "face",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "badge_laughing": {
+        "seconds": 1.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform"
+        ],
+        "bones": [
+          "head",
+          "scale_anim",
+          "pelvis",
+          "chest",
+          "face_cntrl",
+          "jaw",
+          "eyelid_R",
+          "eyelid_L",
+          "brow_R1",
+          "brow_L1",
+          "bpow_R2",
+          "brow_L2",
+          "collarbone_L",
+          "collarbone_R"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "frame",
+          "frame_BG",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tile",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "face",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "idle_happy": {
+        "seconds": 2,
+        "channels": [
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "face_cntrl",
+          "chest",
+          "hand_R2",
+          "hand_L2",
+          "hand_R",
+          "hand_L",
+          "eyelid_R",
+          "eyelid_L",
+          "lips_R",
+          "lips_L",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "face",
+          "mouth_normal",
+          "shine",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "idle_sad": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "top teeth",
+          "tongue",
+          "jaw",
+          "face_cntrl",
+          "lips_R",
+          "lips_L",
+          "eyelid_R",
+          "eyelid_L",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L1",
+          "brow_L2",
+          "tears_L2",
+          "tears_L3",
+          "tears_L4",
+          "tears_L5",
+          "tears_L6",
+          "tears_L7",
+          "tears_L8",
+          "tears_L9",
+          "tears_L10",
+          "tears_L11",
+          "tears_R2",
+          "tears_R3",
+          "tears_R4",
+          "tears_R5",
+          "tears_R6",
+          "tears_R7",
+          "tears_R8",
+          "tears_R9",
+          "tears_R10",
+          "tears_R11",
+          "chest",
+          "hand_R",
+          "hand_L",
+          "nose_front",
+          "hand_R2",
+          "hand_L2",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7",
+          "hand_R3"
+        ],
+        "slots": [
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 4",
+          "tears 5",
+          "tears 6",
+          "tears 7",
+          "tears 8",
+          "tears 9",
+          "tears 10",
+          "tears 11",
+          "tears 12",
+          "tears 13",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "tears 18",
+          "tears 19",
+          "tears 20",
+          "tears 21",
+          "tears 22",
+          "tears 23",
+          "tears 24",
+          "tears 25",
+          "tears 26",
+          "tears 27",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "face",
+          "mouth_normal",
+          "shine",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "face",
+          "mouth_normal",
+          "shine",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "in_happy": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "shine",
+          "foot_L",
+          "foot_R",
+          "hand_L2",
+          "hand_R2",
+          "hand_R",
+          "hand_L",
+          "face_cntrl",
+          "eyelid_R",
+          "eyelid_L",
+          "head",
+          "scale_anim",
+          "explosion",
+          "pelvis",
+          "body",
+          "chest",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "bottom teeth",
+          "bottom teeth_devil",
+          "bottom teeth_rocker",
+          "ear_L",
+          "ear_L_devil",
+          "ear_L_rocker",
+          "ear_R",
+          "ear_R_devil",
+          "ear_R_rocker",
+          "explosion_opt",
+          "eyebrow_L",
+          "eyebrow_L_devil",
+          "eyebrow_L_rocker",
+          "eyebrow_R",
+          "eyebrow_R_devil",
+          "eyebrow_R_rocker",
+          "eye_L",
+          "eye_L_devil",
+          "eye_L_rocker",
+          "eye_R",
+          "eye_R_devil",
+          "eye_R_rocker",
+          "face",
+          "face_devil",
+          "face_rocker",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "glasses_rocker",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "hat",
+          "hat_rocker",
+          "hat_shadow",
+          "hat_shadow_rocker",
+          "horn_L_devil",
+          "horn_R_devil",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_L_part_rocker_cut",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "jacket_R_part_rocker_cut",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "nose",
+          "nose_devil",
+          "nose_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine2",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "throat",
+          "throat_devil",
+          "throat_rocker",
+          "tile",
+          "tongue",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "tongue_devil",
+          "tongue_rocker",
+          "top teeth",
+          "top teeth_devil",
+          "top teeth_rocker",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "shine"
+        ],
+        "events": []
+      },
+      "in_sad": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "shine",
+          "foot_L",
+          "foot_R",
+          "hand_L2",
+          "hand_R2",
+          "hand_R",
+          "hand_L",
+          "face_cntrl",
+          "eyelid_R",
+          "eyelid_L",
+          "head",
+          "scale_anim",
+          "explosion",
+          "pelvis",
+          "brow_L1",
+          "brow_R1",
+          "top teeth",
+          "body",
+          "chest",
+          "lips_L",
+          "lips_R",
+          "brow_L2",
+          "bpow_R2",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "bottom teeth",
+          "bottom teeth_devil",
+          "bottom teeth_rocker",
+          "ear_L",
+          "ear_L_devil",
+          "ear_L_rocker",
+          "ear_R",
+          "ear_R_devil",
+          "ear_R_rocker",
+          "explosion_opt",
+          "eyebrow_L",
+          "eyebrow_L_devil",
+          "eyebrow_L_rocker",
+          "eyebrow_R",
+          "eyebrow_R_devil",
+          "eyebrow_R_rocker",
+          "eye_L",
+          "eye_L_devil",
+          "eye_L_rocker",
+          "eye_R",
+          "eye_R_devil",
+          "eye_R_rocker",
+          "face",
+          "face_devil",
+          "face_rocker",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "glasses_rocker",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "hat",
+          "hat_rocker",
+          "hat_shadow",
+          "hat_shadow_rocker",
+          "horn_L_devil",
+          "horn_R_devil",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_L_part_rocker_cut",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "jacket_R_part_rocker_cut",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "nose",
+          "nose_devil",
+          "nose_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine2",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "throat",
+          "throat_devil",
+          "throat_rocker",
+          "tile",
+          "tongue",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "tongue_devil",
+          "tongue_rocker",
+          "top teeth",
+          "top teeth_devil",
+          "top teeth_rocker",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "shine"
+        ],
+        "events": []
+      },
+      "lose_end": {
+        "seconds": 0.83333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "bottom teeth",
+          "top teeth",
+          "tongue",
+          "jaw",
+          "face_cntrl",
+          "lips_R",
+          "lips_L",
+          "eyelid_R",
+          "eyelid_L",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L1",
+          "brow_L2",
+          "body",
+          "tears_L2",
+          "tears_L3",
+          "tears_L4",
+          "tears_L5",
+          "tears_L6",
+          "tears_L7",
+          "tears_L8",
+          "tears_L9",
+          "tears_L10",
+          "tears_L11",
+          "tears_R2",
+          "tears_R3",
+          "tears_R4",
+          "tears_R5",
+          "tears_R6",
+          "tears_R7",
+          "tears_R8",
+          "tears_R9",
+          "tears_R10",
+          "tears_R11",
+          "pelvis",
+          "chest",
+          "collarbone_R",
+          "collarbone_L",
+          "hand_R2",
+          "hand_L2",
+          "hand_R",
+          "hand_L",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 4",
+          "tears 5",
+          "tears 6",
+          "tears 7",
+          "tears 8",
+          "tears 9",
+          "tears 10",
+          "tears 11",
+          "tears 12",
+          "tears 13",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "tears 18",
+          "tears 19",
+          "tears 20",
+          "tears 21",
+          "tears 22",
+          "tears 23",
+          "tears 24",
+          "tears 25",
+          "tears 26",
+          "tears 27",
+          "tongue",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "tongue_devil",
+          "tongue_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "lose_loop": {
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "bottom teeth",
+          "top teeth",
+          "tongue",
+          "jaw",
+          "face_cntrl",
+          "lips_R",
+          "lips_L",
+          "eyelid_R",
+          "eyelid_L",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L1",
+          "brow_L2",
+          "pupil_R",
+          "pupil_L",
+          "tears_L2",
+          "tears_L3",
+          "tears_L4",
+          "tears_L5",
+          "tears_L6",
+          "tears_L7",
+          "tears_L8",
+          "tears_L9",
+          "tears_L10",
+          "tears_L11",
+          "tears_R2",
+          "tears_R3",
+          "tears_R4",
+          "tears_R5",
+          "tears_R6",
+          "tears_R7",
+          "tears_R8",
+          "tears_R9",
+          "tears_R10",
+          "tears_R11",
+          "pelvis",
+          "chest",
+          "collarbone_R",
+          "collarbone_L",
+          "hand_R2",
+          "hand_L2",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7",
+          "hand_R3"
+        ],
+        "slots": [
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 4",
+          "tears 5",
+          "tears 6",
+          "tears 7",
+          "tears 8",
+          "tears 9",
+          "tears 10",
+          "tears 11",
+          "tears 12",
+          "tears 13",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "tears 18",
+          "tears 19",
+          "tears 20",
+          "tears 21",
+          "tears 22",
+          "tears 23",
+          "tears 24",
+          "tears 25",
+          "tears 26",
+          "tears 27",
+          "tongue",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "tongue_devil",
+          "tongue_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "lose_start": {
+        "seconds": 1.16667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "bottom teeth",
+          "top teeth",
+          "tongue",
+          "jaw",
+          "face_cntrl",
+          "lips_R",
+          "lips_L",
+          "eyelid_R",
+          "eyelid_L",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L1",
+          "brow_L2",
+          "pupil_R",
+          "pupil_L",
+          "body",
+          "tears_L2",
+          "tears_L3",
+          "tears_L4",
+          "tears_L5",
+          "tears_L6",
+          "tears_L7",
+          "tears_L8",
+          "tears_L9",
+          "tears_L10",
+          "tears_L11",
+          "tears_R2",
+          "tears_R3",
+          "tears_R4",
+          "tears_R5",
+          "tears_R6",
+          "tears_R7",
+          "tears_R8",
+          "tears_R9",
+          "tears_R10",
+          "tears_R11",
+          "foot_L",
+          "foot_R",
+          "pelvis",
+          "chest",
+          "collarbone_R",
+          "collarbone_L",
+          "hand_R2",
+          "hand_L2",
+          "hand_R",
+          "hand_L",
+          "jacket_L1",
+          "jacket_R1",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7",
+          "hand_R3"
+        ],
+        "slots": [
+          "mouth_crying",
+          "mouth_crying_devil",
+          "mouth_crying_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "tears 0",
+          "tears 1",
+          "tears 2",
+          "tears 3",
+          "tears 4",
+          "tears 5",
+          "tears 6",
+          "tears 7",
+          "tears 8",
+          "tears 9",
+          "tears 10",
+          "tears 11",
+          "tears 12",
+          "tears 13",
+          "tears 14",
+          "tears 15",
+          "tears 16",
+          "tears 17",
+          "tears 18",
+          "tears 19",
+          "tears 20",
+          "tears 21",
+          "tears 22",
+          "tears 23",
+          "tears 24",
+          "tears 25",
+          "tears 26",
+          "tears 27",
+          "tongue",
+          "tongue_Crying",
+          "tongue_Crying_devil",
+          "tongue_Crying_rocker",
+          "tongue_devil",
+          "tongue_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker",
+          "sleeve_L_rocker"
+        ],
+        "events": []
+      },
+      "out_in_badge_happy": {
+        "seconds": 0.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "frame",
+          "head",
+          "scale_anim",
+          "face_cntrl",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "frame",
+          "frame_BG",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_L_part_rocker_cut",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "jacket_R_part_rocker_cut",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tile",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "face",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "out_in_badge_sad": {
+        "seconds": 0.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "frame",
+          "head",
+          "scale_anim",
+          "face_cntrl",
+          "lips_R",
+          "lips_L",
+          "top teeth",
+          "brow_R1",
+          "brow_L1",
+          "bpow_R2",
+          "brow_L2",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "abdomen",
+          "abdomen_cut",
+          "abdomen_devil",
+          "abdomen_devil_cut",
+          "abdomen_rocker",
+          "abdomen_rocker_cut",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "frame",
+          "frame_BG",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_R",
+          "hand_R_rocker",
+          "jacket_L_part",
+          "jacket_L_part_cut",
+          "jacket_L_part_devil",
+          "jacket_L_part_devil_cut",
+          "jacket_L_part_rocker",
+          "jacket_L_part_rocker_cut",
+          "jacket_R_part",
+          "jacket_R_part_cut",
+          "jacket_R_part_devil",
+          "jacket_R_part_devil_cut",
+          "jacket_R_part_rocker",
+          "jacket_R_part_rocker_cut",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "shine",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "tile",
+          "trident",
+          "trident_cut",
+          "watch_R",
+          "face",
+          "mouth_normal",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "win_end": {
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "eyelid_R",
+          "eyelid_L",
+          "jaw",
+          "body",
+          "brow_L1",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L2",
+          "face_cntrl",
+          "chest",
+          "collarbone_L",
+          "collarbone_R",
+          "pelvis",
+          "hand_R2",
+          "hand_L2",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "win_loop": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "eyelid_R",
+          "eyelid_L",
+          "jaw",
+          "lips_R",
+          "lips_L",
+          "brow_L1",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L2",
+          "face_cntrl",
+          "chest",
+          "collarbone_L",
+          "collarbone_R",
+          "pelvis",
+          "hand_R2",
+          "hand_L2",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "win_start": {
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "head",
+          "eyelid_R",
+          "eyelid_L",
+          "jaw",
+          "body",
+          "brow_L1",
+          "brow_R1",
+          "bpow_R2",
+          "brow_L2",
+          "face_cntrl",
+          "chest",
+          "collarbone_L",
+          "collarbone_R",
+          "pelvis",
+          "hand_R2",
+          "hand_L2",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7"
+        ],
+        "slots": [
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "face",
+          "shine",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/frame_foreground_0.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "landscape": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "portrait": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-H1.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Rotate",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "H1_AI",
+          "symbol",
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame3",
+          "symbol_frame_add",
+          "symbol_frame_add2",
+          "symbol_frame_add3"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame",
+          "symbol_frame2"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-H2.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Scale",
+          "Translate",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "H2_AI"
+        ],
+        "slots": [
+          "H2_AI",
+          "ornaments2",
+          "symbol",
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame3",
+          "symbol_frame_add",
+          "symbol_frame_add2",
+          "symbol_frame_add3"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame",
+          "symbol_frame2"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-H3.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Scale",
+          "Translate",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "H3_AI"
+        ],
+        "slots": [
+          "H3_AI",
+          "symbol",
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame3",
+          "symbol_frame_add",
+          "symbol_frame_add2"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame",
+          "symbol_frame2"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-H4.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Scale",
+          "Translate",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "H4_AI"
+        ],
+        "slots": [
+          "H4_AI",
+          "symbol",
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame3",
+          "symbol_frame_add",
+          "symbol_frame_add2"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame",
+          "symbol_frame2"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-L1.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "rotate"
+        ],
+        "slots": [
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame_add"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-L2.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "rotate"
+        ],
+        "slots": [
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame_add"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-L3.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "rotate"
+        ],
+        "slots": [
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame_add"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-L4.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "rotate"
+        ],
+        "slots": [
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame_add"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-L5.skel": {
+    "version": "4.2.43",
+    "bones": 11,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_activate_glow",
+          "symbol_frame",
+          "rotate"
+        ],
+        "slots": [
+          "symbol2",
+          "symbol_activate_glow_1",
+          "symbol_activate_glow_2",
+          "symbol_activate_glow_3",
+          "symbol_frame_add"
+        ],
+        "events": [
+          [
+            0,
+            "activate_start"
+          ],
+          [
+            0.33333,
+            "activate_mid"
+          ],
+          [
+            1,
+            "activate_end"
+          ]
+        ]
+      },
+      "destroy": {
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "symbol",
+          "symbol_destroy_glow",
+          "symbol_frame"
+        ],
+        "slots": [
+          "fire_destroy",
+          "symbol",
+          "symbol2",
+          "symbol_destroy_glow_1",
+          "symbol_destroy_glow_2",
+          "symbol_destroy_glow_3",
+          "symbol_frame"
+        ],
+        "events": [
+          [
+            0,
+            "destroy_start"
+          ],
+          [
+            0.26667,
+            "destroy_mid"
+          ],
+          [
+            0.66667,
+            "destroy_end"
+          ]
+        ]
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-MAX.skel": {
+    "version": "4.2.43",
+    "bones": 7,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main",
+          "hf_20261202_131529_e68b5646-1ee2-451c-9ca5-ee86b75d3385_00"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "hf_20261202_131529_e68b5646-1ee2-451c-9ca5-ee86b75d3385_00",
+          "multi2",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P1.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_add",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.73333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P2.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.73333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P3.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P4.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P5.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_middle",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_middle",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-P6.skel": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi",
+          "AI",
+          "main"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 1.7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "multi"
+        ],
+        "slots": [
+          "AI",
+          "fire",
+          "fire_L",
+          "fire_R",
+          "rocks"
+        ],
+        "events": []
+      },
+      "in": {
+        "seconds": 0.5,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "main"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "main",
+          "multi"
+        ],
+        "slots": [
+          "fire_add"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/symbol-S.skel": {
+    "version": "4.2.43",
+    "bones": 27,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "bones": [
+          "collarbone_L",
+          "arm_L",
+          "forearm_L",
+          "body",
+          "leg_1",
+          "leg_3",
+          "arm_R",
+          "head",
+          "text",
+          "main",
+          "fire_VFX",
+          "fire_VFX2",
+          "fire_VFX3",
+          "B",
+          "N",
+          "O",
+          "S",
+          "U",
+          "B2",
+          "U2",
+          "S2",
+          "O2",
+          "N2"
+        ],
+        "slots": [
+          "ark2",
+          "B2",
+          "fire_VFX",
+          "fire_VFX2",
+          "fire_VFX3",
+          "N2",
+          "O2",
+          "S2",
+          "symbol2",
+          "U2"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/win_popups.skel": {
+    "version": "4.2.43",
+    "bones": 79,
+    "measure": "runtime",
+    "clips": {
+      "big_win_in": {
+        "seconds": 0.66667,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8"
+        ],
+        "slots": [
+          "BW_text glow"
+        ],
+        "events": []
+      },
+      "big_win_loop": {
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "bones": [
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8"
+        ],
+        "slots": [
+          "BW_text glow",
+          "BW_flame_2",
+          "BW_flame_4"
+        ],
+        "events": []
+      },
+      "big_win_out": {
+        "seconds": 0.4,
+        "channels": [
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "bones": [
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_Frame",
+          "BW_text"
+        ],
+        "slots": [
+          "BW_flame_2",
+          "BW_flame_4"
+        ],
+        "events": []
+      },
+      "epic_win_in": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "EW_frame",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_14",
+          "BW_amber_20",
+          "Fire shockwave_00",
+          "MW_text2"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "BW_text glow",
+          "EW_frame",
+          "EW_skull",
+          "EW_skull_glow",
+          "EW_text",
+          "EW_text glow",
+          "Fire shockwave_00",
+          "MW_circle",
+          "MW_fire",
+          "MW_fire2",
+          "MW_fire3",
+          "MW_fire4",
+          "MW_fire5",
+          "MW_fire6",
+          "MW_fire7",
+          "MW_fire8",
+          "MW_fire9",
+          "MW_frame3",
+          "MW_text2",
+          "MW_text glow2"
+        ],
+        "events": []
+      },
+      "epic_win_loop": {
+        "seconds": 2.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "EW_text",
+          "Fire shockwave_00"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "EW_frame",
+          "EW_skull",
+          "EW_skull_glow",
+          "EW_text",
+          "EW_text glow",
+          "Fire shockwave_00",
+          "MW_fire4",
+          "MW_fire5",
+          "MW_fire6",
+          "MW_fire7",
+          "MW_fire8",
+          "MW_fire9"
+        ],
+        "events": []
+      },
+      "epic_win_out": {
+        "seconds": 0.4,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "EW_frame",
+          "Fire shockwave_00"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "EW_frame",
+          "EW_skull",
+          "EW_skull_glow",
+          "EW_text",
+          "EW_text glow",
+          "Fire shockwave_00",
+          "MW_fire4",
+          "MW_fire5",
+          "MW_fire6",
+          "MW_fire7",
+          "MW_fire8",
+          "MW_fire9"
+        ],
+        "events": []
+      },
+      "max_win_in": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "BW_amber_14",
+          "BW_amber_20",
+          "MaxW_frame",
+          "EW_fire5",
+          "EW_fire6",
+          "EW_fire7",
+          "EW_fire8",
+          "cloth bone L 1.1",
+          "cloth bone L 2.1",
+          "cloth bone L 4.1",
+          "cloth bone L 1.2",
+          "cloth bone L 2.4",
+          "cloth bone L 4.4",
+          "Fire shockwave_00"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "devil man",
+          "Fire shockwave_00",
+          "MAXW_cloth_bot_L_1",
+          "MAXW_cloth_bot_L_2",
+          "MAXW_cloth_bot_L_3",
+          "MAXW_cloth_bot_L_4",
+          "MAXW_cloth_top_R",
+          "MAXW_cloth_top_R2",
+          "MAXW_frame new",
+          "MAXW_shoulder_pad_L",
+          "MAXW_shoulder_pad_R",
+          "MAXW_text glow new",
+          "MAXW_text new",
+          "MW_fire10",
+          "MW_fire11",
+          "MW_fire12",
+          "MW_fire13",
+          "MW_fire14",
+          "MW_fire15"
+        ],
+        "events": []
+      },
+      "max_win_loop": {
+        "seconds": 2.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "BW_amber_14",
+          "BW_amber_20",
+          "Max Win_text",
+          "EW_fire5",
+          "EW_fire6",
+          "EW_fire7",
+          "EW_fire8",
+          "devil man",
+          "cloth bone L 3.1",
+          "cloth bone L 1.1",
+          "cloth bone L 2.1",
+          "cloth bone L 4.1",
+          "cloth bone L 1.2",
+          "cloth bone L 2.4",
+          "cloth bone L 3.4",
+          "cloth bone L 4.4",
+          "Fire shockwave_00"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "devil man",
+          "Fire shockwave_00",
+          "MAXW_cloth_bot_L_1",
+          "MAXW_cloth_bot_L_2",
+          "MAXW_cloth_bot_L_3",
+          "MAXW_cloth_bot_L_4",
+          "MAXW_cloth_top_R",
+          "MAXW_cloth_top_R2",
+          "MAXW_frame new",
+          "MAXW_shoulder_pad_L",
+          "MAXW_shoulder_pad_R",
+          "MAXW_text glow new",
+          "MAXW_text new",
+          "MW_fire10",
+          "MW_fire11",
+          "MW_fire12",
+          "MW_fire13",
+          "MW_fire14",
+          "MW_fire15"
+        ],
+        "events": []
+      },
+      "max_win_out": {
+        "seconds": 0.4,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "BW_amber_14",
+          "BW_amber_20",
+          "MaxW_frame",
+          "EW_fire5",
+          "EW_fire6",
+          "EW_fire7",
+          "EW_fire8",
+          "cloth bone L 1.1",
+          "cloth bone L 2.1",
+          "cloth bone L 4.1",
+          "cloth bone L 1.2",
+          "cloth bone L 2.4",
+          "cloth bone L 4.4",
+          "Fire shockwave_00"
+        ],
+        "slots": [
+          "BW_amber_1",
+          "BW_amber_2",
+          "BW_amber_3",
+          "BW_amber_4",
+          "BW_amber_5",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_flame_1",
+          "BW_flame_2",
+          "BW_flame_3",
+          "BW_flame_4",
+          "BW_Frame",
+          "BW_text",
+          "devil man",
+          "Fire shockwave_00",
+          "MAXW_cloth_bot_L_1",
+          "MAXW_cloth_bot_L_2",
+          "MAXW_cloth_bot_L_3",
+          "MAXW_cloth_bot_L_4",
+          "MAXW_cloth_top_R",
+          "MAXW_cloth_top_R2",
+          "MAXW_frame new",
+          "MAXW_shoulder_pad_L",
+          "MAXW_shoulder_pad_R",
+          "MAXW_text glow new",
+          "MAXW_text new",
+          "MW_fire10",
+          "MW_fire11",
+          "MW_fire12",
+          "MW_fire13",
+          "MW_fire14",
+          "MW_fire15"
+        ],
+        "events": []
+      },
+      "mega_win_in": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "MW_text2",
+          "MW_fire3",
+          "MW_circle"
+        ],
+        "slots": [
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "BW_Frame",
+          "BW_text",
+          "MW_circle",
+          "MW_fire",
+          "MW_fire2",
+          "MW_fire3",
+          "MW_frame3",
+          "MW_text2",
+          "MW_text glow2"
+        ],
+        "events": []
+      },
+      "mega_win_loop": {
+        "seconds": 2.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "MW_text2"
+        ],
+        "slots": [
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "BW_Frame",
+          "BW_text",
+          "BW_text glow",
+          "MW_circle",
+          "MW_fire",
+          "MW_fire2",
+          "MW_fire3",
+          "MW_frame3",
+          "MW_text2",
+          "MW_text glow2",
+          "BW_flame_6",
+          "Fire shockwave_00"
+        ],
+        "events": []
+      },
+      "mega_win_out": {
+        "seconds": 0.4,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "MW_text2"
+        ],
+        "slots": [
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "BW_Frame",
+          "BW_text",
+          "BW_text glow",
+          "MW_circle",
+          "MW_fire",
+          "MW_fire2",
+          "MW_fire3",
+          "MW_frame3",
+          "MW_text2",
+          "MW_text glow2"
+        ],
+        "events": []
+      },
+      "total_win_loop": {
+        "seconds": 2.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "BW_Frame",
+          "BW_text",
+          "BW_amber_5",
+          "BW_amber_4",
+          "BW_amber_2",
+          "BW_amber_1",
+          "BW_amber_3",
+          "BW_amber_6",
+          "BW_amber_7",
+          "BW_amber_8",
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "MW_text2"
+        ],
+        "slots": [
+          "BW_amber_13",
+          "BW_amber_14",
+          "BW_amber_19",
+          "BW_amber_20",
+          "BW_Frame",
+          "BW_text",
+          "BW_text glow",
+          "MW_circle",
+          "MW_fire",
+          "MW_fire2",
+          "MW_fire3",
+          "MW_frame3",
+          "MW_text2",
+          "MW_text glow2",
+          "BW_flame_6",
+          "Fire shockwave_00"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://titan.live.engine.io/underworld-2/v9/assets/regular/common/spine/symbol-BS.skel": {
+    "version": "4.2.43",
+    "bones": 77,
+    "measure": "runtime",
+    "clips": {
+      "activate": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Deform",
+          "Sequence"
+        ],
+        "bones": [
+          "body",
+          "pelvis",
+          "chest",
+          "collarbone_L",
+          "hand_L2",
+          "collarbone_R",
+          "hand_R2",
+          "head",
+          "brow_L1",
+          "brow_L2",
+          "brow_R1",
+          "bpow_R2",
+          "face_cntrl",
+          "jaw",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7",
+          "hand_R3",
+          "eyelid_L",
+          "eyelid_R",
+          "red lightning",
+          "BBB_Symbol",
+          "BBB_Symbol_top",
+          "Bonus_frame",
+          "shiny_bright"
+        ],
+        "slots": [
+          "Billy red lightning",
+          "Bonus_frame_glow",
+          "lightning",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "shiny_bright",
+          "face",
+          "face_devil",
+          "face_rocker"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "face",
+          "mouth_normal",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "init": {
+        "seconds": 0,
+        "channels": [
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "face",
+          "mouth_normal",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      },
+      "spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "abdomen",
+          "abdomen_devil",
+          "abdomen_rocker",
+          "Billy red lightning",
+          "blur_texture",
+          "blur_texture_devil",
+          "blur_texture_rocker",
+          "BN_B",
+          "BN_B_dropshadow",
+          "BN_B_gradient",
+          "BN_B_stroke",
+          "BN_N",
+          "BN_N_dropshadow",
+          "BN_N_gradient",
+          "BN_N_stroke",
+          "BN_O",
+          "BN_O_dropshadow",
+          "BN_O_ gradient",
+          "BN_O_ stroke",
+          "BN_S",
+          "BN_S_ dropshadow",
+          "BN_S_ gradient",
+          "BN_S_ stroke",
+          "BN_U",
+          "BN_U_dropshadow",
+          "BN_U_gradient",
+          "BN_U_stroke",
+          "body_yellow",
+          "Bonus_frame",
+          "Bonus_frame_glow",
+          "bottom teeth",
+          "bottom teeth_devil",
+          "bottom teeth_rocker",
+          "BT_A",
+          "BT_A_dropshadow",
+          "BT_A_gradient",
+          "BT_A_stroke",
+          "BT_B",
+          "BT_B_dropshadow",
+          "BT_B_gradient",
+          "BT_B_ stroke",
+          "BT_E",
+          "BT_E_dropshadow",
+          "BT_E_gradient",
+          "BT_E_stroke",
+          "BT_L",
+          "BT_L_dropshadow",
+          "BT_L_gradient",
+          "BT_L_ stroke",
+          "BT_TT",
+          "BT_TT_dropshadow",
+          "BT_TT_gradient",
+          "BT_TT_RedLightning",
+          "BT_TT_stroke",
+          "BU_B",
+          "BU_B_ dropshadow",
+          "BU_B_gradient",
+          "BU_B_stroke",
+          "BU_U",
+          "BU_U_ dropshadow",
+          "BU_U_gradient",
+          "BU_U_stroke",
+          "BU_Y",
+          "BU_Y_dropshadow",
+          "BU_Y_gradient",
+          "BU_Y_stroke",
+          "B_ear_L_yellow",
+          "B_ear_R_ yellow",
+          "B_foot_L1_yellow",
+          "B_foot_L2_yellow",
+          "B_foot_R1_yellow",
+          "B_foot_R2_yellow",
+          "B_forearm_L_yellow",
+          "B_forearm_R_yellow",
+          "B_hand_L_yellow",
+          "B_hand_R_yellow",
+          "B_hat_yellow",
+          "B_jacket_L_part_yellow",
+          "B_jacket_R_part_yellow",
+          "B_leg_L_yellow",
+          "B_leg_R_yellow",
+          "B_sleeve_L_yellow",
+          "B_sleeve_R_yellow",
+          "B_watch_R_yellow",
+          "devil_fist_L_yellow",
+          "devil_fist_R_yellow",
+          "devil_head_yellow",
+          "devil_jacket_part_L_yellow",
+          "devil_jacket_part_R_yellow",
+          "devil_shoe_L_yellow",
+          "devil_shoe_R_yellow",
+          "devil_sleeve_L_yellow",
+          "devil_sleeve_R_yellow",
+          "devil_trousers_yellow",
+          "ear_L",
+          "ear_L_devil",
+          "ear_L_rocker",
+          "ear_R",
+          "ear_R_devil",
+          "ear_R_rocker",
+          "eyebrow_L",
+          "eyebrow_L_devil",
+          "eyebrow_L_rocker",
+          "eyebrow_R",
+          "eyebrow_R_devil",
+          "eyebrow_R_rocker",
+          "eye_L",
+          "eye_L_devil",
+          "eye_L_rocker",
+          "eye_R",
+          "eye_R_devil",
+          "eye_R_rocker",
+          "face",
+          "face_devil",
+          "face_rocker",
+          "fist_R",
+          "foot_L1",
+          "foot_L1_devil",
+          "foot_L1_rocker",
+          "foot_L2",
+          "foot_R1",
+          "foot_R1_devil",
+          "foot_R1_rocker",
+          "foot_R2",
+          "forearm_L",
+          "forearm_R",
+          "glasses_rocker",
+          "hand_L",
+          "hand_L_devil",
+          "hand_L_rocker",
+          "hand_L_yellow",
+          "hand_R",
+          "hand_R_rocker",
+          "hand_R_yellow",
+          "hat",
+          "hat_rocker",
+          "hat_shadow",
+          "hat_shadow_rocker",
+          "horn_L_devil",
+          "horn_R_devil",
+          "jacket_L_part",
+          "jacket_L_part_devil",
+          "jacket_L_part_rocker",
+          "jacket_L_part _yellow",
+          "jacket_R_part",
+          "jacket_R_part_devil",
+          "jacket_R_part_rocker",
+          "jacket_R_part_yellow",
+          "leg_L",
+          "leg_L_devil",
+          "leg_L_rocker",
+          "leg_R",
+          "leg_R_devil",
+          "leg_R_rocker",
+          "mouth_normal",
+          "mouth_normal_devil",
+          "mouth_normal_rocker",
+          "nose",
+          "nose_devil",
+          "nose_rocker",
+          "Pants",
+          "Pants_devil",
+          "Pants_rocker",
+          "rocker_ear_L_yellow",
+          "rocker_ear_R_ yellow",
+          "rocker_hat_yellow",
+          "shiny_bright",
+          "sleeve R",
+          "sleeve_L",
+          "sleeve_L_devil",
+          "sleeve_L_mask_rocker",
+          "sleeve_L_rocker",
+          "sleeve_L_yellow",
+          "sleeve_R",
+          "sleeve_R_mask_rocker",
+          "sleeve_R_rocker",
+          "sleeve_R_yellow",
+          "tale",
+          "tale_yellow",
+          "throat",
+          "throat_devil",
+          "throat_rocker",
+          "TM_M",
+          "TM_M_drop_shadow",
+          "TM_M_gradient",
+          "TM_M_red_stroke",
+          "TM_T",
+          "TM_T_ drop_shadow",
+          "TM_T_gradient",
+          "TM_T_ red_stroke",
+          "tongue",
+          "tongue_devil",
+          "tongue_rocker",
+          "top teeth",
+          "top teeth_devil",
+          "top teeth_rocker",
+          "trident",
+          "trident_cut",
+          "trident_yellow",
+          "watch_R"
+        ],
+        "events": []
+      },
+      "spinEnd": {
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "Deform"
+        ],
+        "bones": [
+          "head",
+          "body",
+          "face_cntrl",
+          "collarbone_L",
+          "collarbone_R",
+          "pelvis",
+          "hand_R2",
+          "hand_L2",
+          "hand_R3",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4",
+          "tail_5",
+          "tail_6",
+          "tail_7",
+          "BBB_Symbol",
+          "BBB_Symbol_top"
+        ],
+        "slots": [
+          "Billy red lightning",
+          "face",
+          "mouth_normal",
+          "face_devil",
+          "mouth_normal_devil",
+          "face_rocker",
+          "mouth_normal_rocker"
+        ],
+        "events": []
+      }
+    }
+  }
+}

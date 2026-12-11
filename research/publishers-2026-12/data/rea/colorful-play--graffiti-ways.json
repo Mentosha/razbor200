@@ -1,0 +1,20 @@
+{
+  "versionUrl": "https://colorful-play.live.engine.io/graffiti-ways/v24/",
+  "assets": [
+    {
+      "url": "https://colorful-play.live.engine.io/graffiti-ways/v24/",
+      "path": "colorful-play/graffiti-ways/index.html",
+      "sha256": "d572a81279cc30e46b417b28d44f0b582e48c4b6a49532bf4971284b01448533",
+      "bytes": 1038634,
+      "coverage": "prefix",
+      "occurrenceId": "occ_c3521769fcc4a69aefdaa98945b0b82ce5395e9e9ae5a861dc6f168d67c2c9d8"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны.",
+    "HTML сохранён только до указанного числа байтов."
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "versionUrl": "https://paperclip.live.engine.io/private-jet/v2/",
+  "assets": [
+    {
+      "url": "https://paperclip.live.engine.io/private-jet/v2/assets/pj_character.skel",
+      "path": "paperclip/private-jet/pj_character.skel",
+      "sha256": "0d49ca1efc51983f8b669a7ae4974b07929378c14963b45926d60cbcf5208c68",
+      "bytes": 91955,
+      "occurrenceId": "occ_5c1286710c8336c1eb8d0896a995be2f3c7a8670c623eb137a33dfdd93f09903"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 51,
+    "slots": 35,
+    "clips": [
+      {
+        "name": "win2",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGB",
+          "Alpha",
+          "RGB2",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "TranslateX",
+          "TranslateY",
+          "Shear",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "timelineCount": 119,
+        "bones": [
+          "ch_arm_l_2",
+          "ch_arm_l_ex",
+          "ch_arm_l_ik",
+          "ch_arm_r_1_ex",
+          "ch_arm_r_1_ex2",
+          "ch_arm_r_1_ik",
+          "ch_arm_r_2",
+          "ch_arm_r_ik",
+          "ch_board",
+          "ch_body_01",
+          "ch_body_02",
+          "ch_cog",
+          "ch_glass",
+          "ch_hair_2",
+          "ch_head",
+          "ch_head_2.5"
+        ],
+        "slots": [
+          "ch_arm_l_1",
+          "ch_arm_l_1_shadow",
+          "ch_arm_l_2",
+          "ch_arm_l_ex",
+          "ch_arm_l_shadow",
+          "ch_arm_r_1",
+          "ch_arm_r_1_ex",
+          "ch_arm_r_1_ex_sh",
+          "ch_arm_r_1_shadow",
+          "ch_arm_r_2",
+          "ch_arm_r_2_ex",
+          "ch_arm_r_2_shadow",
+          "ch_arm_r_shadow",
+          "ch_board",
+          "ch_board_add",
+          "ch_body"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "ch_cog",
+            "keys": 11,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.2,
+              0.46667,
+              0.66667,
+              0.83333,
+              1,
+              1.16667,
+              1.33333
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "ch_cog",
+            "keys": 11,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.2,
+              0.46667,
+              0.66667,
+              0.83333,
+              1,
+              1.16667,
+              1.33333
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "ch_upperleg_l_ik",
+            "keys": 11,
+            "first": 0.2,
+            "last": 2,
+            "sample": [
+              0.2,
+              0.33333,
+              0.46667,
+              0.66667,
+              0.83333,
+              1,
+              1.16667,
+              1.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "win1",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "RGB2",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "TranslateX",
+          "TranslateY",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "timelineCount": 94,
+        "bones": [
+          "ch_arm_l_2",
+          "ch_arm_l_ik",
+          "ch_arm_r_2",
+          "ch_arm_r_ik",
+          "ch_body_01",
+          "ch_body_02",
+          "ch_bubble",
+          "ch_cog",
+          "ch_glass",
+          "ch_hair_2",
+          "ch_head",
+          "ch_head_2.5",
+          "ch_head_2.5_alt",
+          "ch_lowerleg",
+          "ch_lowerleg_l_ik",
+          "ch_lowerleg_r"
+        ],
+        "slots": [
+          "ch_arm_l_1",
+          "ch_arm_l_1_shadow",
+          "ch_arm_l_2",
+          "ch_arm_l_shadow",
+          "ch_arm_r_1",
+          "ch_arm_r_1_shadow",
+          "ch_arm_r_2",
+          "ch_arm_r_2_shadow",
+          "ch_arm_r_shadow",
+          "ch_body",
+          "ch_body_shadow",
+          "ch_bubble_txt",
+          "ch_bubble_txt_add",
+          "ch_glass",
+          "ch_glass_shadow",
+          "ch_hand_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "ch_cog",
+            "keys": 11,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.13333,
+              0.4,
+              0.6,
+              0.76667,
+              0.93333,
+              1.1,
+              1.33333
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "ch_cog",
+            "keys": 11,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.13333,
+              0.4,
+              0.6,
+              0.76667,
+              0.93333,
+              1.16667,
+              1.33333
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "ch_upperleg_l_ik",
+            "keys": 11,
+            "first": 0.13333,
+            "last": 2,
+            "sample": [
+              0.13333,
+              0.26667,
+              0.4,
+              0.6,
+              0.76667,
+              0.93333,
+              1.1,
+              1.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle2",
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY",
+          "Scale",
+          "Shear"
+        ],
+        "timelineCount": 36,
+        "bones": [
+          "ch_body_01",
+          "ch_body_02",
+          "ch_body_2.5",
+          "ch_cog",
+          "ch_glass",
+          "ch_hair_4",
+          "ch_head",
+          "ch_head_2.5",
+          "ch_neck",
+          "ch_shadow",
+          "ch_upperleg_l_ik",
+          "ch_upperleg_r_ik"
+        ],
+        "slots": [
+          "ch_arm_l_1",
+          "ch_arm_l_1_shadow",
+          "ch_arm_l_2",
+          "ch_arm_l_shadow",
+          "ch_arm_r_1",
+          "ch_arm_r_1_shadow",
+          "ch_arm_r_2",
+          "ch_arm_r_2_shadow",
+          "ch_arm_r_shadow",
+          "ch_body",
+          "ch_body_shadow",
+          "ch_glass",
+          "ch_glass_shadow",
+          "ch_hand_r",
+          "ch_head",
+          "ch_head_shadow"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateY",
+            "target": "ch_cog",
+            "keys": 9,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.5,
+              1,
+              1.5,
+              2,
+              2.5,
+              3,
+              3.5
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "ch_head_2.5",
+            "keys": 8,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.73333,
+              1,
+              1.73333,
+              2.23333,
+              2.73333,
+              3.73333,
+              4
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_body_01",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2,
+              2.5,
+              3.5,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle1",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY",
+          "Scale"
+        ],
+        "timelineCount": 34,
+        "bones": [
+          "ch_body_01",
+          "ch_body_02",
+          "ch_body_2.5",
+          "ch_cog",
+          "ch_glass",
+          "ch_hair_1",
+          "ch_head",
+          "ch_head_2.5",
+          "ch_shadow",
+          "ch_upperleg_l_ik",
+          "ch_upperleg_r_ik"
+        ],
+        "slots": [
+          "ch_arm_l_1",
+          "ch_arm_l_1_shadow",
+          "ch_arm_l_2",
+          "ch_arm_l_shadow",
+          "ch_arm_r_1",
+          "ch_arm_r_1_shadow",
+          "ch_arm_r_2",
+          "ch_arm_r_2_shadow",
+          "ch_arm_r_shadow",
+          "ch_body",
+          "ch_body_shadow",
+          "ch_glass",
+          "ch_glass_shadow",
+          "ch_hand_r",
+          "ch_head",
+          "ch_head_shadow"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateY",
+            "target": "ch_cog",
+            "keys": 5,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              1,
+              1.5,
+              2
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_body_01",
+            "keys": 4,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "ch_cog",
+            "keys": 4,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "paperclip/private-jet/pj_character.skel",
+    "sourceUrl": "https://paperclip.live.engine.io/private-jet/v2/assets/pj_character.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

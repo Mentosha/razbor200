@@ -1,0 +1,222 @@
+{
+  "versionUrl": "https://terminal-games.live.engine.io/immortal/v9/",
+  "assets": [
+    {
+      "url": "https://terminal-games.live.engine.io/immortal/v9/assets/I_character.skel",
+      "path": "terminal-games/immortal/I_character.skel",
+      "sha256": "d36359ff4155b9517cf33edda254998fd9b7c1ecbc6c055040d01f58b6809720",
+      "bytes": 100271,
+      "occurrenceId": "occ_58ab80d8ee1386c5e56ea86eb7b662ddc5ccdded08e79ae30a6ac50635a34b8f"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 133,
+    "slots": 42,
+    "clips": [
+      {
+        "name": "animation",
+        "seconds": 13.06667,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 418,
+        "bones": [
+          "01_00006",
+          "01_00078",
+          "01_00079",
+          "a_0",
+          "a_1",
+          "character",
+          "CHARACTER_beard_1",
+          "CHARACTER_beard_2",
+          "CHARACTER_beard_3",
+          "CHARACTER_beard_4",
+          "CHARACTER_beard_5",
+          "CHARACTER_beard_6",
+          "CHARACTER_beard_7",
+          "CHARACTER_beard_8",
+          "CHARACTER_beard_9",
+          "CHARACTER_beard_10"
+        ],
+        "slots": [
+          "01_00006",
+          "01_00078",
+          "01_00079",
+          "a_0",
+          "a_1",
+          "CHARACTER_eye_1",
+          "CHARACTER_eye_4",
+          "CHARACTER_sword2",
+          "radial"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_L3",
+            "keys": 20,
+            "first": 0,
+            "last": 13.06667,
+            "sample": [
+              0,
+              1,
+              2.66667,
+              3.66667,
+              5.33333,
+              6.66667,
+              7.63333,
+              8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "CHARACTER_head_4",
+            "keys": 19,
+            "first": 0,
+            "last": 13.06667,
+            "sample": [
+              0,
+              0.5,
+              2.16667,
+              2.66667,
+              3.16667,
+              4.83333,
+              5.33333,
+              5.83333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_L1",
+            "keys": 18,
+            "first": 0,
+            "last": 13.06667,
+            "sample": [
+              0,
+              0.66667,
+              2.33333,
+              2.66667,
+              3.33333,
+              5,
+              5.33333,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "active",
+        "seconds": 5,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 412,
+        "bones": [
+          "01_00006",
+          "01_00078",
+          "01_00079",
+          "a_0",
+          "a_1",
+          "character",
+          "CHARACTER_beard_1",
+          "CHARACTER_beard_2",
+          "CHARACTER_beard_3",
+          "CHARACTER_beard_4",
+          "CHARACTER_beard_5",
+          "CHARACTER_beard_6",
+          "CHARACTER_beard_7",
+          "CHARACTER_beard_8",
+          "CHARACTER_beard_9",
+          "CHARACTER_beard_10"
+        ],
+        "slots": [
+          "01_00006",
+          "01_00078",
+          "01_00079",
+          "a_0",
+          "a_1",
+          "CHARACTER_eye_4",
+          "CHARACTER_sword2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_L3",
+            "keys": 12,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.2,
+              0.33333,
+              0.4,
+              0.53333,
+              1.46667,
+              1.6,
+              2.16667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_body2",
+            "keys": 10,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              1.46667,
+              1.96667,
+              2.4,
+              3.36667,
+              4
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "CHARACTER_body2",
+            "keys": 10,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              1.46667,
+              1.96667,
+              2.4,
+              3.36667,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "terminal-games/immortal/I_character.skel",
+    "sourceUrl": "https://terminal-games.live.engine.io/immortal/v9/assets/I_character.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

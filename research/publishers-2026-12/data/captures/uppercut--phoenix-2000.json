@@ -1,0 +1,83 @@
+{
+  "key": "uppercut/phoenix-2000",
+  "build": "https://uppercut.live.engine.io/phoenix-2000/v3/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/uppercut/phoenix-2000",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.78,
+      "words": "2000"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 7.77,
+      "words": "ECHus REBIRTH \"HEEL FOR FREE SPINS ANU A WILD MUUIPLIER. 2000 IN FREE SPINS WILDS SIICK. AND EVERY BONUS SPINS THE MULTIPLIER HIGHER —PRESSETOICONTINUE oo,ooo UP TO 200,000K'"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 12.47,
+      "words": "01:08 PHOENIX 2000 BUY BONUS UPPERCUT GAMING BALANCE $1ßomoo $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 14.36,
+      "words": "01:08 PHOENIX 2000 BUY BONUS UPPERCUT GAMING BALANCE $1ßomoo $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 16.91,
+      "words": "01:08 PHOENIX 2000 2000 BUY BONUS UPPERCUT GAMING BONUS BALANCE $1ßomoo $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 19.61,
+      "words": "01:08 PHOENIX 2000 2000 BUY BONUS UPPERCUT GAMING BALANCE $999.00 $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 22.59,
+      "words": "01:08 PHOENIX 2000 BONLI? UPPERCUT GAMING BUY BONUS BALANCE $999.00 $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 26.72,
+      "words": "01:08 PHOENIX 2000 2000 BUY BONUS BALANCE $999.00 UPPERCUT GAMING BONUS $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 30.31,
+      "words": "01:08 PHOENIX 2000 2000 BUY BONUS BALANCE $999.00 UPPERCUT GAMING BONUS $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 18.14,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "s",
+        "reveal",
+        "totalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 10.73,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 16.69,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

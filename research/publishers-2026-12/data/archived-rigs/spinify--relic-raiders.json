@@ -1,0 +1,5876 @@
+{
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/FreespinIntroOutro/pop_up_fs.json": {
+    "version": "3.8.99",
+    "bones": 36,
+    "measure": "last_key",
+    "clips": {
+      "bonus_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "bandera_2",
+          "bandera_3",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas2b3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "FREE_spins"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "bonus_loop": {
+        "seconds": 2,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "solar_disk"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "bonus_out": {
+        "seconds": 1.6667,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "YOU WON",
+          "YOU WON2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "banderas",
+          "banderas3",
+          "bird",
+          "bird2",
+          "board",
+          "board2",
+          "board_2",
+          "board_3",
+          "emerald",
+          "emerald2",
+          "scarab",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "fs_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "bandera_2",
+          "bandera_3",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas2b3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "FREE_spins"
+        ],
+        "slots": [
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "fs_loop": {
+        "seconds": 2,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "solar_disk"
+        ],
+        "slots": [
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "fs_out": {
+        "seconds": 1.6667,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3"
+        ],
+        "slots": [
+          "YOU WON",
+          "YOU WON2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "banderas",
+          "banderas3",
+          "bird",
+          "bird2",
+          "board",
+          "board2",
+          "board_2",
+          "board_3",
+          "emerald",
+          "emerald2",
+          "scarab",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "hidden_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "bandera_2",
+          "bandera_3",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas2b3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "FREE_spins"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "hidden_loop": {
+        "seconds": 2,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "solar_disk"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "hidden_out": {
+        "seconds": 1.6667,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "YOU WON",
+          "YOU WON2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "banderas",
+          "banderas3",
+          "bird",
+          "bird2",
+          "board",
+          "board2",
+          "board_2",
+          "board_3",
+          "emerald",
+          "emerald2",
+          "scarab",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "bandera_2",
+          "bandera_3",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas2b3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "FREE_spins"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_loop": {
+        "seconds": 2,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3",
+          "solar_disk"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "board_2",
+          "board_3",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_out": {
+        "seconds": 1.6667,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d3",
+          "banderas2c3",
+          "banderas5",
+          "bandera_5d3",
+          "bandera_5c3",
+          "bandera_5b3",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "all_b3"
+        ],
+        "slots": [
+          "FREE",
+          "FREE_shine",
+          "SPINS",
+          "SPINS_shine",
+          "YOU WON",
+          "YOU WON2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "banderas",
+          "banderas3",
+          "bird",
+          "bird2",
+          "board",
+          "board2",
+          "board_2",
+          "board_3",
+          "emerald",
+          "emerald2",
+          "scarab",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/gearsTransition/WHEELS.json": {
+    "version": "4.3.26",
+    "bones": 26,
+    "measure": "last_key",
+    "clips": {
+      "IDLE": {
+        "seconds": 3.333333,
+        "bones": [
+          "C1",
+          "C4",
+          "C5",
+          "C7",
+          "c9",
+          "COG BIG",
+          "COG MEDIUM",
+          "COG MEDIUM2",
+          "COGSMALL2"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "IN": {
+        "seconds": 3.2,
+        "bones": [
+          "C1",
+          "C4",
+          "C5",
+          "C7",
+          "c9",
+          "COG BIG",
+          "COG MEDIUM",
+          "COG MEDIUM2",
+          "COGSMALL2"
+        ],
+        "slots": [
+          "eefa8260fcaefc3db3d9d331277fc639",
+          "eefa8260fcaefc3db3d9d331277fc640",
+          "eefa8260fcaefc3db3d9d331277fc641",
+          "eefa8260fcaefc3db3d9d331277fc642",
+          "eefa8260fcaefc3db3d9d331277fc643",
+          "eefa8260fcaefc3db3d9d331277fc644",
+          "eefa8260fcaefc3db3d9d331277fc645",
+          "eefa8260fcaefc3db3d9d331277fc646",
+          "eefa8260fcaefc3db3d9d331277fc647",
+          "eefa8260fcaefc3db3d9d331277fc648",
+          "eefa8260fcaefc3db3d9d331277fc649",
+          "eefa8260fcaefc3db3d9d331277fc650",
+          "eefa8260fcaefc3db3d9d331277fc651",
+          "eefa8260fcaefc3db3d9d331277fc652",
+          "eefa8260fcaefc3db3d9d331277fc653",
+          "eefa8260fcaefc3db3d9d331277fc654"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "OUT": {
+        "seconds": 3.4,
+        "bones": [
+          "C1",
+          "C4",
+          "C5",
+          "C7",
+          "c9",
+          "COG BIG",
+          "COG MEDIUM",
+          "COG MEDIUM2",
+          "COGSMALL2"
+        ],
+        "slots": [
+          "eefa8260fcaefc3db3d9d331277fc639",
+          "eefa8260fcaefc3db3d9d331277fc640",
+          "eefa8260fcaefc3db3d9d331277fc641",
+          "eefa8260fcaefc3db3d9d331277fc642",
+          "eefa8260fcaefc3db3d9d331277fc643",
+          "eefa8260fcaefc3db3d9d331277fc644",
+          "eefa8260fcaefc3db3d9d331277fc645",
+          "eefa8260fcaefc3db3d9d331277fc646",
+          "eefa8260fcaefc3db3d9d331277fc647",
+          "eefa8260fcaefc3db3d9d331277fc648",
+          "eefa8260fcaefc3db3d9d331277fc649",
+          "eefa8260fcaefc3db3d9d331277fc650",
+          "eefa8260fcaefc3db3d9d331277fc651",
+          "eefa8260fcaefc3db3d9d331277fc652",
+          "eefa8260fcaefc3db3d9d331277fc653",
+          "eefa8260fcaefc3db3d9d331277fc654"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/transition/transition_export.json": {
+    "version": "3.8.99",
+    "bones": 33,
+    "measure": "last_key",
+    "clips": {
+      "in": {
+        "seconds": 1.2667,
+        "bones": [
+          "coin_1",
+          "escarabajo_1",
+          "ray_1",
+          "ray_2",
+          "ray_3",
+          "ray_4",
+          "ray_5",
+          "ray_6",
+          "ray_7",
+          "sparks_1",
+          "sparks_2",
+          "sparks_3",
+          "sparks_4",
+          "sparks_5",
+          "sparks_6",
+          "sparks_7",
+          "sparks_8",
+          "coin_2",
+          "emerald_side",
+          "emerald_side2",
+          "coin_3",
+          "emerald_tilt_right",
+          "emerald_tilt_right2",
+          "emerald_tilt_right3",
+          "escarabajo_2",
+          "coin_4",
+          "escarabajo_3",
+          "emerald_tilt_right4",
+          "emerald_side3",
+          "emerald_side4",
+          "emerald_side5"
+        ],
+        "slots": [
+          "coin_1",
+          "coin_2",
+          "coin_3",
+          "coin_4",
+          "escarabajo_1",
+          "escarabajo_2",
+          "escarabajo_3",
+          "glow",
+          "glow22",
+          "sparks_1",
+          "sparks_2",
+          "sparks_3",
+          "sparks_4",
+          "sparks_5",
+          "sparks_6",
+          "sparks_7",
+          "sparks_8"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "out": {
+        "seconds": 1,
+        "bones": [
+          "coin_1",
+          "escarabajo_1",
+          "ray_1",
+          "ray_2",
+          "ray_3",
+          "ray_4",
+          "ray_5",
+          "ray_6",
+          "ray_7",
+          "sparks_1",
+          "sparks_2",
+          "sparks_3",
+          "sparks_4",
+          "sparks_5",
+          "sparks_6",
+          "sparks_7",
+          "sparks_8",
+          "coin_2",
+          "emerald_side",
+          "emerald_side2",
+          "coin_3",
+          "emerald_tilt_right",
+          "emerald_tilt_right2",
+          "emerald_tilt_right3",
+          "escarabajo_2",
+          "coin_4",
+          "escarabajo_3",
+          "emerald_tilt_right4",
+          "emerald_side3",
+          "emerald_side4",
+          "emerald_side5"
+        ],
+        "slots": [
+          "coin_1",
+          "coin_2",
+          "coin_3",
+          "coin_4",
+          "emerald_side4",
+          "escarabajo_1",
+          "escarabajo_2",
+          "escarabajo_3",
+          "glow",
+          "glow22",
+          "ray_1",
+          "ray_2",
+          "ray_3",
+          "ray_4",
+          "ray_5",
+          "ray_6",
+          "ray_7",
+          "sparks_1",
+          "sparks_2",
+          "sparks_3",
+          "sparks_4",
+          "sparks_5",
+          "sparks_6",
+          "sparks_7",
+          "sparks_8"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Backgrounds/BG/BG.json": {
+    "version": "4.2.43",
+    "bones": 29,
+    "measure": "last_key",
+    "clips": {
+      "bg_base_loop": {
+        "seconds": 8.3333,
+        "bones": [
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Coins Glow",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Coins Glow2",
+          "B_Beem Light",
+          "B_Coins Glow3",
+          "B_Dot4",
+          "W_Eye Glow 2",
+          "W_lady  Eyes Glow_",
+          "W_Beem Light 2",
+          "W_Dot 2",
+          "W_Dot 3",
+          "W_Dot 4"
+        ],
+        "slots": [
+          "B_Beem Light",
+          "B_Box Glow",
+          "B_Coins Glow",
+          "B_Coins Glow2",
+          "B_Coins Glow3",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Dot4",
+          "B_Eye Glow",
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Wheel Glow3",
+          "Default_Background d",
+          "default_frame_",
+          "default_underground_layer_",
+          "FS_Background d2",
+          "W_Beem Light 2",
+          "W_Bg Glow",
+          "W_Bg Glow2",
+          "W_Dot 2",
+          "W_Dot 3",
+          "W_Dot 4",
+          "W_Eye Glow 2",
+          "W_lady  Eyes Glow_"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bg_base_loop_mobile": {
+        "seconds": 8.3333,
+        "bones": [
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Coins Glow",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Coins Glow2",
+          "B_Beem Light",
+          "B_Coins Glow3",
+          "B_Dot4",
+          "W_Eye Glow 2",
+          "W_lady  Eyes Glow_",
+          "W_Beem Light 2",
+          "W_Dot 2",
+          "W_Dot 3",
+          "W_Dot 4"
+        ],
+        "slots": [
+          "B_Beem Light",
+          "B_Box Glow",
+          "B_Coins Glow",
+          "B_Coins Glow2",
+          "B_Coins Glow3",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Dot4",
+          "B_Eye Glow",
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Wheel Glow3",
+          "Default_Background",
+          "FS_Background d2",
+          "W_Beem Light 2",
+          "W_Bg Glow",
+          "W_Bg Glow2",
+          "W_Dot 2",
+          "W_Dot 3",
+          "W_Dot 4",
+          "W_Eye Glow 2",
+          "W_lady  Eyes Glow_"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bg_blue_loop": {
+        "seconds": 8.3333,
+        "bones": [
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Coins Glow",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Coins Glow2",
+          "B_Beem Light",
+          "B_Coins Glow3",
+          "B_Dot4"
+        ],
+        "slots": [
+          "B_Beem Light",
+          "B_Box Glow",
+          "B_Coins Glow",
+          "B_Coins Glow2",
+          "B_Coins Glow3",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Dot4",
+          "B_Eye Glow",
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Wheel Glow3",
+          "FS_Background d",
+          "FS_Background d2",
+          "fs_frame_",
+          "fs_underground_"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bg_blue_loop_mobile": {
+        "seconds": 8.3333,
+        "bones": [
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Coins Glow",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Coins Glow2",
+          "B_Beem Light",
+          "B_Coins Glow3",
+          "B_Dot4"
+        ],
+        "slots": [
+          "B_Beem Light",
+          "B_Box Glow",
+          "B_Coins Glow",
+          "B_Coins Glow2",
+          "B_Coins Glow3",
+          "B_Dot",
+          "B_Dot2",
+          "B_Dot3",
+          "B_Dot4",
+          "B_Eye Glow",
+          "B_Wheel Glow",
+          "B_Wheel Glow2",
+          "B_Wheel Glow3",
+          "FS_Background",
+          "FS_Background d2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/FreeSpinCoin/free_spin_coin.json": {
+    "version": "4.2.43",
+    "bones": 16,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "global",
+          "Spader",
+          "03_Ring_Inner",
+          "02_Ring_Middle",
+          "01_Ring_Outer"
+        ],
+        "slots": [
+          "00_Frame_Outer2",
+          "01_Ring_Outer2",
+          "02_Ring_Middle2",
+          "03_Ring_Inner2",
+          "04_Center_Fixed copy3",
+          "Spader2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.6667,
+        "bones": [
+          "Spader",
+          "03_Ring_Inner",
+          "02_Ring_Middle",
+          "01_Ring_Outer",
+          "00_Frame_Outer",
+          "center",
+          "global",
+          "fx2",
+          "fx6",
+          "fx3",
+          "fx4",
+          "fx5",
+          "fx01"
+        ],
+        "slots": [
+          "00_Frame_Outer2",
+          "01_Ring_Outer2",
+          "02_Ring_Middle2",
+          "03_Ring_Inner2",
+          "04_Center_Fixed copy2",
+          "04_Center_Fixed copy3",
+          "fx",
+          "fx01",
+          "fx2",
+          "fx02",
+          "fx3",
+          "Spader",
+          "Spader2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/RelicCollector/collector.json": {
+    "version": "4.2.43",
+    "bones": 13,
+    "measure": "last_key",
+    "clips": {
+      "bonus_1": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bonus_2": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bonus_3": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_getkey": {
+        "seconds": 1,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "light",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_win": {
+        "seconds": 1.2,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "light",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_win_DEMO": {
+        "seconds": 1.2,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0",
+          "collector_win_FX"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "collector_win_FX",
+          "light",
+          "Super_Key",
+          "Super_Key2",
+          "Super_Key3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_win_FX": {
+        "seconds": 1.2,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_win_FX"
+        ],
+        "slots": [
+          "bg",
+          "collector_win_FX",
+          "front",
+          "grad",
+          "light",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "hidden_1": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "hidden_2": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "hidden_3": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_1": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_2": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_3": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/RelicKeys/special_syms.json": {
+    "version": "4.2.43",
+    "bones": 9,
+    "measure": "last_key",
+    "clips": {
+      "bonus_outro": {
+        "seconds": 1.3333,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "special_sym_FX"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "bonus_reveal": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "Key"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "hidden_outro": {
+        "seconds": 1.3333,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "special_sym_FX"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "hidden_reveal": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "Key"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_outro": {
+        "seconds": 1.3333,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "special_sym_FX"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_reveal": {
+        "seconds": 1,
+        "bones": [
+          "Super_Key",
+          "wing_l",
+          "wing_r",
+          "Key"
+        ],
+        "slots": [
+          "glow",
+          "outer_glow",
+          "special_sym_FX",
+          "Super_Key"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/h1/h1.json": {
+    "version": "4.2.43",
+    "bones": 59,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1,
+        "bones": [
+          "F01",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "bone",
+          "Layer 1"
+        ],
+        "slots": [
+          "Body",
+          "Chin Beard",
+          "Crown",
+          "Diamond",
+          "Diamond2",
+          "Ear",
+          "F01",
+          "F02",
+          "Head",
+          "Layer 1",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 13",
+          "L_Eyeball",
+          "L_Side Crown",
+          "Necklace",
+          "Necklace2",
+          "R_Eyeball",
+          "R_Side Crown",
+          "Shdow",
+          "Sneck",
+          "Sneck Shadow"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "bone",
+          "bone2",
+          "bone3",
+          "bone4",
+          "Chin Beard",
+          "Crown",
+          "R_Side Crown3",
+          "L_Side Crown",
+          "L_Side Crown2",
+          "L_Side Crown3",
+          "Sneck",
+          "Sneck4",
+          "R_Eyeball",
+          "L_Eyeball",
+          "bone5",
+          "bone6",
+          "bone7",
+          "bone8",
+          "bone9",
+          "bone13",
+          "bone16",
+          "bone17",
+          "Sparkle Dot",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7",
+          "Sparkle Dot8"
+        ],
+        "slots": [
+          "Necklace2",
+          "Shdow",
+          "Sparkle Dot",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7",
+          "Sparkle Dot8"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "bone",
+          "bone2",
+          "bone3",
+          "bone4",
+          "Necklace",
+          "Necklace2",
+          "R_Side Crown2",
+          "R_Side Crown3",
+          "L_Side Crown2",
+          "L_Side Crown3",
+          "Sneck",
+          "Sneck2",
+          "Sneck3",
+          "Sneck4",
+          "R_Eyeball",
+          "L_Eyeball",
+          "bone5",
+          "bone6",
+          "bone7",
+          "bone8",
+          "bone9",
+          "bone13",
+          "bone16",
+          "bone17"
+        ],
+        "slots": [
+          "Necklace2",
+          "Shdow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/h2/h2.json": {
+    "version": "4.2.43",
+    "bones": 27,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1.1,
+        "bones": [
+          "Crown",
+          "Layer 1",
+          "F01",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11"
+        ],
+        "slots": [
+          "Crown",
+          "Crown2",
+          "Crown3",
+          "Crown4",
+          "Crown5",
+          "Crown6",
+          "Crown7",
+          "Crown8",
+          "Crown9",
+          "Crown10",
+          "Crown11",
+          "Diamond",
+          "Diamond2",
+          "Diamond 02",
+          "Diamond 02 Shadow",
+          "Diamond 03",
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Shadow",
+          "Sneck"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "Crown",
+          "Sparkle Dot",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6"
+        ],
+        "slots": [
+          "Crown2",
+          "Crown3",
+          "Crown4",
+          "Crown5",
+          "Crown6",
+          "Crown7",
+          "Crown8",
+          "Crown9",
+          "Crown10",
+          "Crown11",
+          "Diamond2",
+          "Diamond 03",
+          "Sparkle Dot",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7",
+          "Sparkle Dot8",
+          "Sparkle Dot9",
+          "Sparkle Dot10",
+          "Sparkle Dot11",
+          "Sparkle Dot12"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "Crown",
+          "Sneck",
+          "Sneck2",
+          "Sneck3",
+          "Sneck4",
+          "Sneck5"
+        ],
+        "slots": [
+          "Diamond2",
+          "Diamond 03"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/h3/h3.json": {
+    "version": "4.2.43",
+    "bones": 25,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1,
+        "bones": [
+          "Crown",
+          "Layer 1",
+          "F01",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11"
+        ],
+        "slots": [
+          "Diamond",
+          "Diamond2",
+          "Eye",
+          "Eye2",
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Locket",
+          "Ring"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "Crown",
+          "Sparkle Dot",
+          "Diamond2",
+          "Eye",
+          "Eye2",
+          "Eye3",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6"
+        ],
+        "slots": [
+          "Diamond2",
+          "Eye2",
+          "Sparkle Dot",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7",
+          "Sparkle Dot8",
+          "Sparkle Dot9",
+          "Sparkle Dot10",
+          "Sparkle Dot11",
+          "Sparkle Dot12"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "Crown",
+          "Diamond2",
+          "Eye"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/h4/h4.json": {
+    "version": "4.2.43",
+    "bones": 23,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1,
+        "bones": [
+          "Crown",
+          "Layer 1",
+          "F01",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11"
+        ],
+        "slots": [
+          "Diamond",
+          "Diamond2",
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Sign",
+          "Sign2",
+          "Trishul",
+          "Trishul Handle"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "Crown",
+          "Diamond2",
+          "Sparkle Dot2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7"
+        ],
+        "slots": [
+          "Sign2",
+          "Sparkle Dot3",
+          "Sparkle Dot4",
+          "Sparkle Dot5",
+          "Sparkle Dot6",
+          "Sparkle Dot7",
+          "Sparkle Dot8",
+          "Sparkle Dot9",
+          "Sparkle Dot10",
+          "Sparkle Dot11",
+          "Sparkle Dot12",
+          "Sparkle Dot13",
+          "Sparkle Dot14"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "Crown",
+          "Diamond2"
+        ],
+        "slots": [
+          "Diamond2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/l1/l1.json": {
+    "version": "4.2.43",
+    "bones": 19,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1,
+        "bones": [
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "center"
+        ],
+        "slots": [
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "l_1_ Character",
+          "l_1_ Character2",
+          "l_1_Coin",
+          "l_1_Coin2",
+          "L_l_1_Sign",
+          "L_l_1_Sign2",
+          "R_l_1_Sign",
+          "R_l_1_Sign2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "center",
+          "l_1_ Character"
+        ],
+        "slots": [
+          "l_1_ Character2",
+          "l_1_Coin2",
+          "L_l_1_Sign2",
+          "R_l_1_Sign2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "center",
+          "l_1_ Character"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/l2/l2.json": {
+    "version": "4.2.43",
+    "bones": 20,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1.1,
+        "bones": [
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "center"
+        ],
+        "slots": [
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "l_2_Base copy",
+          "l_2_Design 01",
+          "l_2_Design 02",
+          "l_2_Design 03",
+          "L_l_1_Sign2",
+          "R_l_1_Sign2",
+          "R_l_1_Sign3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "center",
+          "l_1_ Character"
+        ],
+        "slots": [
+          "L_l_1_Sign2",
+          "R_l_1_Sign2",
+          "R_l_1_Sign3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "center"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/l3/l3.json": {
+    "version": "4.2.43",
+    "bones": 34,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1.1,
+        "bones": [
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "center"
+        ],
+        "slots": [
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "l_3_Body",
+          "l_3_Body2",
+          "L_leg 01",
+          "L_leg 02",
+          "L_leg 03",
+          "L_leg 04",
+          "L_leg 05",
+          "L_leg 06",
+          "R_leg 01",
+          "R_leg 02",
+          "R_leg 03",
+          "R_leg 04",
+          "R_leg 05",
+          "R_leg 06"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "center",
+          "R_leg 03",
+          "L_leg 03",
+          "L_leg 02",
+          "L_leg 01",
+          "R_leg 02",
+          "R_leg 01"
+        ],
+        "slots": [
+          "l_3_Body2",
+          "L_leg 04",
+          "L_leg 05",
+          "L_leg 06",
+          "R_leg 04",
+          "R_leg 05",
+          "R_leg 06"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "center"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/Symbols/l4/l4.json": {
+    "version": "4.2.43",
+    "bones": 23,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1.1,
+        "bones": [
+          "root",
+          "Layer 1",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "center"
+        ],
+        "slots": [
+          "F01",
+          "F02",
+          "Layer 1",
+          "Layer 1 copy",
+          "Layer 1 copy2",
+          "Layer 2",
+          "Layer 3",
+          "Layer 4",
+          "Layer 5",
+          "Layer 6",
+          "Layer 7",
+          "Layer 8",
+          "Layer 9",
+          "Layer 10",
+          "Layer 11",
+          "Layer 12",
+          "snake",
+          "snake2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "highlight": {
+        "seconds": 1.1667,
+        "bones": [
+          "center",
+          "snake3",
+          "snake4",
+          "snake5",
+          "snake6",
+          "snake2"
+        ],
+        "slots": [
+          "Layer 1 copy2",
+          "snake2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "center",
+          "snake2",
+          "snake3",
+          "snake4",
+          "snake5",
+          "snake6"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/common/chest_common_high.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_green",
+          "glow_green2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "cracks_glow2",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_green",
+          "glow_green2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "cracks_glow2",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/common/chest_common_low.json": {
+    "version": "4.2.43",
+    "bones": 22,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star6",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "star6",
+          "star8",
+          "star9",
+          "star10",
+          "star11"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "glow1",
+          "glow3",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "lid",
+          "O_Radial_Light",
+          "star6",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/common/chest_common_mid.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_green",
+          "glow_green2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_green",
+          "glow_green2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/hidden/chest_hidden_high.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_green",
+          "glow_green2",
+          "BASE"
+        ],
+        "slots": [
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_green",
+          "glow_green2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/hidden/chest_hidden_low.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_yellow",
+          "glow_yellow2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_yellow",
+          "glow_yellow2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/hidden/chest_hidden_mid.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_yellow",
+          "glow_yellow2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_yellow",
+          "glow_yellow2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch3",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/super/chest_super_high.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_green",
+          "glow_green2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "cracks_glow2",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_green",
+          "glow_green2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "cracks_glow2",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/super/chest_super_low.json": {
+    "version": "4.2.43",
+    "bones": 29,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "glow3",
+          "glow1",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/super/chest_super_mid.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_yellow",
+          "glow_yellow2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_yellow",
+          "glow_yellow2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "Chest_Closed",
+          "Chest_Open",
+          "Chest_Open_front",
+          "glow1",
+          "glow3",
+          "lid",
+          "O_Radial_Light",
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light",
+          "Y_Radial_Light2",
+          "Y_Radial_Light3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/chests/underground/under_chests.json": {
+    "version": "4.2.43",
+    "bones": 2,
+    "measure": "last_key",
+    "clips": {
+      "Common_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Common_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Common_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Common_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Common_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Common_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Hidden_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Hidden_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Hidden_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Max_Win": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Super_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Super_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "FS_Super_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Hidden_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Hidden_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Hidden_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Max_Win": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Super_H": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Super_L": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Super_M": {
+        "seconds": 1,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [
+          "Underground_Chests"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/coins/special01/special01.json": {
+    "version": "4.2.43",
+    "bones": 15,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "fx01",
+          "emerald_ Star",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx02",
+          "emerald_ Star2",
+          "emerald_Dimond2"
+        ],
+        "slots": [
+          "emerald_coin 3",
+          "emerald_Dimond3",
+          "emerald_ Star",
+          "emerald_ Star2",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.5333,
+        "bones": [
+          "fx01",
+          "fx02",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "emerald_Dimond2",
+          "emerald_ Star2"
+        ],
+        "slots": [
+          "emerald_coin 2",
+          "emerald_coin 3",
+          "emerald_coin 4",
+          "emerald_coin 5",
+          "emerald_Dimond",
+          "emerald_Dimond2",
+          "emerald_Dimond3",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx08",
+          "fx09"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/coins/special02/special02.json": {
+    "version": "4.2.43",
+    "bones": 17,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "fx01",
+          "emerald_ Star",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx02",
+          "emerald_ Star2",
+          "emerald_Dimond2"
+        ],
+        "slots": [
+          "emerald_Dimond3",
+          "emerald_ Star",
+          "emerald_ Star2",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.5333,
+        "bones": [
+          "fx01",
+          "fx02",
+          "emerald_coin 2",
+          "emerald_Dimond",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "emerald_Dimond2",
+          "emerald_ Star2",
+          "fx011"
+        ],
+        "slots": [
+          "diamond_Dimond Holder",
+          "emerald_coin 2",
+          "emerald_coin 4",
+          "emerald_Dimond",
+          "emerald_Dimond2",
+          "emerald_Dimond3",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx08",
+          "fx09",
+          "fx011"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/coins/special03/special03.json": {
+    "version": "4.2.43",
+    "bones": 15,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "fx01",
+          "emerald_ Star",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx02",
+          "emerald_ Star2",
+          "emerald_Dimond2"
+        ],
+        "slots": [
+          "emerald_Dimond3",
+          "emerald_ Star",
+          "emerald_ Star2",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.5333,
+        "bones": [
+          "fx01",
+          "fx02",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "emerald_Dimond2",
+          "emerald_ Star2"
+        ],
+        "slots": [
+          "emerald_coin 2",
+          "emerald_coin 4",
+          "emerald_Dimond",
+          "emerald_Dimond2",
+          "emerald_Dimond3",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx08",
+          "fx09"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/coins/special04/special04.json": {
+    "version": "4.2.43",
+    "bones": 17,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "fx01",
+          "emerald_ Star",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx02",
+          "emerald_ Star2",
+          "emerald_Dimond2",
+          "emerald_ Star3",
+          "emerald_ Star4"
+        ],
+        "slots": [
+          "emerald_Dimond3",
+          "emerald_ Star",
+          "emerald_ Star2",
+          "emerald_ Star3",
+          "emerald_ Star4",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.5333,
+        "bones": [
+          "fx01",
+          "fx02",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "emerald_Dimond2",
+          "emerald_ Star2"
+        ],
+        "slots": [
+          "emerald_coin 2",
+          "emerald_coin 4",
+          "emerald_Dimond",
+          "emerald_Dimond2",
+          "emerald_Dimond3",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx08",
+          "fx09"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/gridDestruction/freespin/gridexplosion.json": {
+    "version": "4.2.43",
+    "bones": 18,
+    "measure": "last_key",
+    "clips": {
+      "gridexplosion": {
+        "seconds": 1.1667,
+        "bones": [
+          "cell_1",
+          "fx01",
+          "fx02",
+          "fx03",
+          "corner 1",
+          "corner 2",
+          "corner 3",
+          "corner 4",
+          "fragments 01",
+          "fragments 02",
+          "fragments 03",
+          "fragments 04",
+          "fragments 05",
+          "Side 1",
+          "Side 2",
+          "Side 3",
+          "Side 4"
+        ],
+        "slots": [
+          "cell_1",
+          "cell_2",
+          "corner 1",
+          "corner 2",
+          "corner 3",
+          "corner 4",
+          "fragments 01",
+          "fragments 02",
+          "fragments 03",
+          "fragments 04",
+          "fragments 05",
+          "fragments 06",
+          "fragments 07",
+          "fragments 08",
+          "fragments 09",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "Side 1",
+          "Side 2",
+          "Side 3",
+          "Side 4",
+          "S_Rock 1"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/gridDestruction/gridexplosion.json": {
+    "version": "4.2.43",
+    "bones": 18,
+    "measure": "last_key",
+    "clips": {
+      "gridexplosion": {
+        "seconds": 1.1667,
+        "bones": [
+          "cell_1",
+          "fx01",
+          "fx02",
+          "fx03",
+          "corner 1",
+          "corner 2",
+          "corner 3",
+          "corner 4",
+          "fragments 01",
+          "fragments 02",
+          "fragments 03",
+          "fragments 04",
+          "fragments 05",
+          "Side 1",
+          "Side 2",
+          "Side 3",
+          "Side 4"
+        ],
+        "slots": [
+          "cell_1",
+          "cell_2",
+          "corner 1",
+          "corner 2",
+          "corner 3",
+          "corner 4",
+          "fragments 01",
+          "fragments 02",
+          "fragments 03",
+          "fragments 04",
+          "fragments 05",
+          "fragments 06",
+          "fragments 07",
+          "fragments 08",
+          "fragments 09",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "Side 1",
+          "Side 2",
+          "Side 3",
+          "Side 4",
+          "S_Rock 1"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/spine/MaxWinChest/chest_max_win.json": {
+    "version": "4.2.43",
+    "bones": 31,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "star",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "lid_L",
+          "lid_R",
+          "lid_R3",
+          "lid_R2",
+          "lid_L2",
+          "glow3",
+          "glow1",
+          "glow_green",
+          "glow_green2",
+          "BASE"
+        ],
+        "slots": [
+          "Chest_Closed",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "intro": {
+        "seconds": 1.3,
+        "bones": [
+          "lid_R",
+          "BASE",
+          "lid_L",
+          "lid_L2",
+          "lid_R2",
+          "lid_R3",
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "star4",
+          "star7",
+          "glow1",
+          "glow3",
+          "glow_green",
+          "glow_green2",
+          "glow_intro",
+          "glow_intro2"
+        ],
+        "slots": [
+          "bunch1",
+          "bunch2",
+          "bunch3",
+          "Chest_Closed",
+          "Chest_Open",
+          "glow1",
+          "glow3",
+          "G_Radial_Light",
+          "G_Radial_Light2",
+          "lid",
+          "O_Radial_Light",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "star8",
+          "star9",
+          "star10",
+          "star11",
+          "star12",
+          "star13",
+          "star14",
+          "Y_Radial_Light"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/spine/MaxWinCoin/max_win_coin.json": {
+    "version": "4.2.43",
+    "bones": 18,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "fx01",
+          "emerald_ Star",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx02",
+          "emerald_ Star2",
+          "emerald_Dimond2",
+          "emerald_ Star3",
+          "emerald_ Star4",
+          "text2",
+          "fx07"
+        ],
+        "slots": [
+          "emerald_coin 4",
+          "emerald_Dimond3",
+          "emerald_ Star",
+          "emerald_ Star2",
+          "emerald_ Star3",
+          "emerald_ Star4",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "text3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.5333,
+        "bones": [
+          "fx01",
+          "fx02",
+          "center",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "emerald_Dimond2",
+          "emerald_ Star2",
+          "text2",
+          "fx07"
+        ],
+        "slots": [
+          "emerald_coin 2",
+          "emerald_coin 4",
+          "emerald_Dimond",
+          "emerald_Dimond2",
+          "emerald_Dimond3",
+          "fx01",
+          "fx02",
+          "fx03",
+          "fx04",
+          "fx05",
+          "fx06",
+          "fx07",
+          "fx08",
+          "fx09",
+          "text2",
+          "text3"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/spine/Symbols/WildCobra/sym_wild.json": {
+    "version": "4.2.43",
+    "bones": 19,
+    "measure": "last_key",
+    "clips": {
+      "projectile": {
+        "seconds": 1,
+        "bones": [
+          "fireball",
+          "fireball3",
+          "fireball4",
+          "fireball2",
+          "fireball_ghost2",
+          "fireball8",
+          "fireball7",
+          "fireball6",
+          "fireball_ghost",
+          "fireball12",
+          "fireball11",
+          "fireball10"
+        ],
+        "slots": [
+          "Cobra",
+          "cobra_glow",
+          "fireball",
+          "fireball2",
+          "fireball3",
+          "Inner_Flame",
+          "Outer_Flame",
+          "W",
+          "W_glow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal": {
+        "seconds": 1.2,
+        "bones": [
+          "cobra_base",
+          "W",
+          "Outer_Flame",
+          "Inner_Flame",
+          "Cobra"
+        ],
+        "slots": [
+          "cobra_glow",
+          "cobra_glow_overlay",
+          "W",
+          "W_glow",
+          "W_glow_overlay"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "throw": {
+        "seconds": 3,
+        "bones": [
+          "W",
+          "Inner_Flame",
+          "Outer_Flame",
+          "Cobra"
+        ],
+        "slots": [
+          "Cobra",
+          "cobra_glow",
+          "cobra_glow_overlay",
+          "Inner_Flame",
+          "W_glow",
+          "W_glow_overlay"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "W",
+          "Inner_Flame",
+          "Outer_Flame",
+          "Cobra",
+          "cobra_base"
+        ],
+        "slots": [
+          "cobra_glow",
+          "cobra_glow_overlay",
+          "W_glow",
+          "W_glow_overlay"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win_idle": {
+        "seconds": 2,
+        "bones": [
+          "W",
+          "Inner_Flame",
+          "Outer_Flame",
+          "Cobra"
+        ],
+        "slots": [
+          "cobra_glow",
+          "cobra_glow_overlay",
+          "W_glow",
+          "W_glow_overlay"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/relic-raiders/v74/spine/WinPopup/pop_up_win.json": {
+    "version": "3.8.99",
+    "bones": 66,
+    "measure": "last_key",
+    "clips": {
+      "big_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "YOU WON",
+          "shine_3",
+          "FREE_spins2",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "all_sides2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "canopic_horus",
+          "canopic_horus2",
+          "coins & emerald",
+          "coins & emerald2",
+          "emerald2",
+          "horus_statue",
+          "horus_statue2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "big_loop": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "all_sides2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "canopic_horus",
+          "canopic_horus2",
+          "coins & emerald",
+          "coins & emerald2",
+          "emerald2",
+          "horus_statue",
+          "horus_statue2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "big_out": {
+        "seconds": 1.2667,
+        "bones": [
+          "all",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "all_b",
+          "coins & emerald",
+          "all_sides",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "canopic_horus",
+          "canopic_horus2",
+          "coins & emerald",
+          "coins & emerald2",
+          "emerald2",
+          "horus_statue",
+          "horus_statue2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "epic_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "FREE_spins2",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "bird",
+          "pylon_left",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "bandera_7",
+          "horus_statue2",
+          "coins & emerald2",
+          "pylon_left2",
+          "canopic_horus2",
+          "all_sides2",
+          "bird2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "trail",
+          "trail2",
+          "trail3",
+          "trail4",
+          "trail_all2",
+          "trail_all",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "all",
+          "all2",
+          "all3",
+          "all4",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "epic_loop": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "pylon_left",
+          "canopic_horus",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "bandera_7",
+          "pylon_left2",
+          "canopic_horus2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "trail2",
+          "trail_all2",
+          "trail_all",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "all2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "epic_out": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "pylon_left",
+          "canopic_horus",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "bandera_7",
+          "pylon_left2",
+          "canopic_horus2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "trail2",
+          "trail_all2",
+          "trail_all",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "all2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "max_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "bandera_2",
+          "bandera_3",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "FREE_spins2",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "bird",
+          "pylon_left",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "banderas4",
+          "bandera_5d2",
+          "bandera_5c2",
+          "bandera_5b2",
+          "bandera_6",
+          "bandera_4",
+          "bandera_7",
+          "all_b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "pylon_left2",
+          "canopic_horus2",
+          "all_sides2",
+          "bird2",
+          "burst_gold2",
+          "burst_gold5",
+          "trail_all",
+          "trail",
+          "trail2",
+          "trail3",
+          "trail4",
+          "trail_all2",
+          "win_amount"
+        ],
+        "slots": [
+          "all",
+          "all2",
+          "all3",
+          "all4",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "cobra",
+          "cobra2",
+          "emerald2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "max_loop": {
+        "seconds": 2.1,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas4",
+          "bandera_5d2",
+          "bandera_5c2",
+          "bandera_5b2",
+          "bandera_6",
+          "bandera_4",
+          "bandera_7",
+          "all_b2",
+          "win_amount"
+        ],
+        "slots": [
+          "board_2",
+          "board_3",
+          "cobra",
+          "cobra2",
+          "emerald2",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "max_out": {
+        "seconds": 0.9667,
+        "bones": [
+          "all",
+          "bandera_5",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "bandera_2",
+          "bandera_3",
+          "solar_disk",
+          "emerald",
+          "spark_2",
+          "spark_3",
+          "banderas2",
+          "banderas2c",
+          "banderas2d",
+          "all_b",
+          "banderas4",
+          "banderas2d2",
+          "banderas2c2",
+          "bandera_6",
+          "bandera_5d2",
+          "bandera_5c2",
+          "bandera_5b2",
+          "bandera_4",
+          "bandera_7",
+          "all_b2",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "YOU WON",
+          "YOU WON2",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board",
+          "board2",
+          "board_2",
+          "board_3",
+          "cobra",
+          "cobra2",
+          "emerald",
+          "emerald2",
+          "scarab",
+          "scarab_shine",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "mega_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "solar_disk",
+          "YOU WON",
+          "shine_3",
+          "FREE_spins2",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "bird",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "all_sides2",
+          "bird2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "mega_loop": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "solar_disk",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "canopic_horus",
+          "coins & emerald",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "root",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "mega_out": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "solar_disk",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "canopic_horus",
+          "coins & emerald",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "root",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_in": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "scarab",
+          "board2",
+          "YOU WON",
+          "shine_3",
+          "FREE_spins2",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "horus_statue",
+          "canopic_horus",
+          "coins & emerald",
+          "all_sides",
+          "banderas2d2",
+          "banderas2c2",
+          "banderas2b2",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "all_sides2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_loop": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "canopic_horus",
+          "coins & emerald",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "super_out": {
+        "seconds": 2.9667,
+        "bones": [
+          "all",
+          "banderas2d",
+          "banderas2c",
+          "banderas2b",
+          "shine_3",
+          "emerald",
+          "sparks_1",
+          "spark_2",
+          "spark_3",
+          "bandera_5b",
+          "bandera_5c",
+          "bandera_5d",
+          "all_b",
+          "canopic_horus",
+          "coins & emerald",
+          "horus_statue2",
+          "coins & emerald2",
+          "canopic_horus2",
+          "burst_gold",
+          "burst_gold2",
+          "burst_gold3",
+          "burst_gold4",
+          "win_amount"
+        ],
+        "slots": [
+          "FREE_spins",
+          "FREE_spins_shine",
+          "bandera_1",
+          "bandera_2",
+          "bandera_3",
+          "bandera_4",
+          "bandera_5",
+          "bandera_6",
+          "bandera_7",
+          "bandera_8",
+          "bandera_9",
+          "bandera_10",
+          "banderas",
+          "banderas2",
+          "bird",
+          "bird2",
+          "board_2",
+          "board_3",
+          "burst_gold2",
+          "burst_gold4",
+          "burst_gold5",
+          "emerald2",
+          "pylon_left",
+          "pylon_left2",
+          "sarcophagus_left",
+          "sarcophagus_left2",
+          "scarab_shine",
+          "shine_1 2",
+          "shine_1 3",
+          "solar_disk",
+          "spark_2",
+          "spark_3",
+          "sparks_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "drawOrder",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      }
+    }
+  }
+}

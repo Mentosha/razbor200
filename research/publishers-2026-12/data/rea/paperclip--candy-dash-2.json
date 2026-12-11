@@ -1,0 +1,544 @@
+{
+  "versionUrl": "https://paperclip.live.engine.io/candy-dash-2/v8/",
+  "assets": [
+    {
+      "url": "https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_background.skel",
+      "path": "paperclip/candy-dash-2/cr_background.skel",
+      "sha256": "d8e18fa98ad5cb28cfe9ba0b4df785d9f4befea5f903d9ef466147899fb94471",
+      "bytes": 7207,
+      "occurrenceId": "occ_73dcd7c7f5620a5b7fc6ac579b6dd2520ec698fb22be4bfebbbf8cb6127d8cc3"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.23",
+    "bones": 20,
+    "slots": 19,
+    "clips": [
+      {
+        "name": "bonus_exit_intro",
+        "seconds": 1.16667,
+        "channels": [
+          "RGBA",
+          "RGB",
+          "Scale"
+        ],
+        "timelineCount": 18,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "bg_bonus",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGB",
+            "target": "p1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p2",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p3",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_enter_intro",
+        "seconds": 1.16667,
+        "channels": [
+          "RGB",
+          "Scale"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGB",
+            "target": "p1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p2",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p3",
+            "keys": 2,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.26667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 6.1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 64,
+        "bones": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "slots": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Alpha",
+            "target": "p1",
+            "keys": 6,
+            "first": 0,
+            "last": 6.1,
+            "sample": [
+              0,
+              0.26667,
+              0.63333,
+              0.7,
+              1,
+              6.1
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "p2",
+            "keys": 6,
+            "first": 0,
+            "last": 6.1,
+            "sample": [
+              0,
+              3.23333,
+              3.6,
+              3.66667,
+              3.96667,
+              6.1
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "p3",
+            "keys": 6,
+            "first": 0,
+            "last": 6.1,
+            "sample": [
+              0,
+              2.06667,
+              2.43333,
+              2.5,
+              2.8,
+              6.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_enter_outro",
+        "seconds": 0.76667,
+        "channels": [
+          "RGBA",
+          "RGB",
+          "Alpha",
+          "Scale"
+        ],
+        "timelineCount": 35,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "bg_base",
+          "bg_bonus",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bg_base",
+            "keys": 2,
+            "first": 0.5,
+            "last": 0.76667,
+            "sample": [
+              0.5,
+              0.76667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "bg_bonus",
+            "keys": 2,
+            "first": 0,
+            "last": 0.76667,
+            "sample": [
+              0,
+              0.76667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.2,
+            "sample": [
+              0,
+              0.2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_exit_outro",
+        "seconds": 0.76667,
+        "channels": [
+          "RGBA",
+          "RGB",
+          "Alpha",
+          "Scale"
+        ],
+        "timelineCount": 34,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "bg_bonus",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bg_bonus",
+            "keys": 2,
+            "first": 0,
+            "last": 0.76667,
+            "sample": [
+              0,
+              0.76667
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.2,
+            "sample": [
+              0,
+              0.2
+            ]
+          },
+          {
+            "channel": "RGB",
+            "target": "p2",
+            "keys": 2,
+            "first": 0,
+            "last": 0.2,
+            "sample": [
+              0,
+              0.2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "candy_idle",
+        "seconds": 85.8,
+        "channels": [
+          "Attachment",
+          "Scale"
+        ],
+        "timelineCount": 2,
+        "bones": [
+          "radial"
+        ],
+        "slots": [
+          "radial"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "radial",
+            "keys": 7,
+            "first": 0,
+            "last": 85.8,
+            "sample": [
+              0,
+              13.96667,
+              30.4,
+              48.7,
+              65.06667,
+              76.46667,
+              85.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_exit_idle",
+        "seconds": 0,
+        "channels": [
+          "RGBA",
+          "RGB",
+          "Scale"
+        ],
+        "timelineCount": 18,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "bg_bonus",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "bonus_enter_idle",
+        "seconds": 0,
+        "channels": [
+          "RGB",
+          "Scale"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "bonus",
+        "seconds": 0,
+        "channels": [
+          "Alpha",
+          "RGBA"
+        ],
+        "timelineCount": 2,
+        "bones": [],
+        "slots": [
+          "bg_base",
+          "bg_bonus"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "shake",
+        "seconds": 0.26667,
+        "channels": [
+          "Translate"
+        ],
+        "timelineCount": 1,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "bg_cont",
+            "keys": 5,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.03333,
+              0.1,
+              0.16667,
+              0.26667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle_clouds",
+        "seconds": 0,
+        "channels": [],
+        "timelineCount": 0,
+        "bones": [],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "paperclip/candy-dash-2/cr_background.skel",
+    "sourceUrl": "https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_background.skel",
+    "clipCount": 11,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

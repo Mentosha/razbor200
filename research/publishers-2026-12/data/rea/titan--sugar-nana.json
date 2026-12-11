@@ -1,0 +1,836 @@
+{
+  "versionUrl": "https://titan.live.engine.io/sugar-nana/v23/",
+  "assets": [
+    {
+      "url": "https://titan.live.engine.io/sugar-nana/v23/assets/default/common/spine/character.skel",
+      "path": "titan/sugar-nana/character.skel",
+      "sha256": "d91d6a398bb50f31e83add73ce161212832e1ad9be39cc69412f8f8a83245649",
+      "bytes": 446103,
+      "occurrenceId": "occ_57ce92f9f919bdd9222286be67b1acc97cb51307e1cb0869d05880311ff4dd22"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 131,
+    "slots": 56,
+    "clips": [
+      {
+        "name": "activate2_2",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 180,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_l",
+          "arm_r",
+          "candy_1",
+          "candy_2",
+          "candy_3",
+          "candy_4",
+          "candy_5",
+          "candy_6",
+          "candy_7",
+          "candy_8",
+          "candy_cane",
+          "candy_cane2",
+          "echo_blow_0001",
+          "glow70",
+          "glow71",
+          "lava explosion_FL_1_0001"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "lava explosion_FL_1_0001",
+            "keys": 18,
+            "first": 0.66667,
+            "last": 1.43333,
+            "sample": [
+              0.66667,
+              0.7,
+              0.73333,
+              0.76667,
+              0.8,
+              0.83333,
+              0.86667,
+              0.9
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_l",
+            "keys": 10,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.33333,
+              0.46667,
+              0.56667,
+              0.66667,
+              0.76667,
+              0.9,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "head",
+            "keys": 10,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.33333,
+              0.46667,
+              0.53333,
+              0.6,
+              0.73333,
+              0.9,
+              1.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate1_2",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 176,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_K_1",
+          "arm_K_2",
+          "body_K_1",
+          "candy_1",
+          "candy_2",
+          "candy_3",
+          "candy_4",
+          "candy_5",
+          "candy_6",
+          "candy_7",
+          "candy_8",
+          "candy_cane",
+          "candy_cane2",
+          "echo_blow_0001",
+          "glow70",
+          "glow71"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "lava explosion_FL_1_0001",
+            "keys": 18,
+            "first": 0.66667,
+            "last": 1.43333,
+            "sample": [
+              0.66667,
+              0.7,
+              0.73333,
+              0.76667,
+              0.8,
+              0.83333,
+              0.86667,
+              0.9
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_l",
+            "keys": 10,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.33333,
+              0.46667,
+              0.56667,
+              0.66667,
+              0.76667,
+              0.9,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "head",
+            "keys": 10,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.33333,
+              0.46667,
+              0.53333,
+              0.6,
+              0.73333,
+              0.9,
+              1.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate2_3",
+        "seconds": 3.16667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 154,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_l",
+          "arm_r",
+          "candy_cane",
+          "candy_cane2",
+          "candy_cane_b",
+          "forearm_l2",
+          "forearm_r",
+          "glow70",
+          "glow71",
+          "hand 2",
+          "hand 3",
+          "hand 3_2",
+          "leg_l",
+          "leg_r",
+          "movement-1",
+          "njhco)2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "candy_cane2",
+            "keys": 25,
+            "first": 0.36667,
+            "last": 2.5,
+            "sample": [
+              0.36667,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              0.6,
+              0.7,
+              0.83333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_l",
+            "keys": 22,
+            "first": 0,
+            "last": 3.16667,
+            "sample": [
+              0,
+              0.26667,
+              0.36667,
+              0.43333,
+              0.6,
+              0.7,
+              0.83333,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "hand 3_1",
+            "keys": 22,
+            "first": 0,
+            "last": 2.43333,
+            "sample": [
+              0,
+              0.56667,
+              0.6,
+              0.63333,
+              0.66667,
+              0.7,
+              0.8,
+              0.83333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate1_3",
+        "seconds": 3.16667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 151,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_K_1",
+          "arm_K_2",
+          "body_K_1",
+          "candy_cane",
+          "candy_cane2",
+          "candy_cane_b",
+          "forearm_l2",
+          "forearm_r",
+          "glow70",
+          "glow71",
+          "hand 2",
+          "hand 3",
+          "hand 3_2",
+          "leg_K_1",
+          "leg_K_2",
+          "movement-1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "candy_cane2",
+            "keys": 25,
+            "first": 0.36667,
+            "last": 2.5,
+            "sample": [
+              0.36667,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              0.6,
+              0.7,
+              0.83333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_l",
+            "keys": 22,
+            "first": 0,
+            "last": 3.16667,
+            "sample": [
+              0,
+              0.26667,
+              0.36667,
+              0.43333,
+              0.6,
+              0.7,
+              0.83333,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "hand 3_1",
+            "keys": 22,
+            "first": 0,
+            "last": 2.43333,
+            "sample": [
+              0,
+              0.56667,
+              0.6,
+              0.63333,
+              0.66667,
+              0.7,
+              0.8,
+              0.83333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate2_1",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 145,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_l",
+          "arm_r",
+          "forearm_l2",
+          "forearm_r",
+          "glasses",
+          "glasses2",
+          "glow70",
+          "glow71",
+          "hand 2",
+          "hand 3",
+          "hand 3_2",
+          "hand 4",
+          "leg_l",
+          "leg_r",
+          "njhco)2",
+          "pearls_sb"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "forearm_l2",
+            "keys": 16,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.43333,
+              0.46667,
+              0.5,
+              0.53333,
+              0.56667,
+              0.66667,
+              0.9
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "arm_r",
+            "keys": 14,
+            "first": 0.33333,
+            "last": 2,
+            "sample": [
+              0.33333,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              0.66667,
+              1,
+              1.3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "hand 3_1",
+            "keys": 13,
+            "first": 0.33333,
+            "last": 2,
+            "sample": [
+              0.33333,
+              0.36667,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              1.63333,
+              1.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate1_1",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 140,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_K_1",
+          "arm_K_2",
+          "body_K_1",
+          "forearm_l2",
+          "forearm_r",
+          "glasses",
+          "glasses2",
+          "glow70",
+          "glow71",
+          "hand 2",
+          "hand 3",
+          "hand 3_2",
+          "hand 4",
+          "leg_K_1",
+          "leg_K_2",
+          "arm_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "forearm_l2",
+            "keys": 16,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.43333,
+              0.46667,
+              0.5,
+              0.53333,
+              0.56667,
+              0.66667,
+              0.9
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "hand 3_1",
+            "keys": 14,
+            "first": 0.33333,
+            "last": 2,
+            "sample": [
+              0.33333,
+              0.36667,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              1.63333,
+              1.66667
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "arm_r",
+            "keys": 14,
+            "first": 0.33333,
+            "last": 2,
+            "sample": [
+              0.33333,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              0.66667,
+              1,
+              1.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle2",
+        "seconds": 3.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 89,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_l",
+          "arm_r",
+          "glow70",
+          "glow71",
+          "leg_l",
+          "leg_r",
+          "njhco)2",
+          "pearls_sb",
+          "skirt",
+          "forearm_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "O_leg_L_1",
+            "keys": 6,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.5,
+              1.33333,
+              2.23333,
+              2.73333,
+              3.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "basis20b",
+            "keys": 6,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.43333,
+              1,
+              1.46667,
+              2.46667,
+              3.33333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "breast_l",
+            "keys": 5,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.63333,
+              1.93333,
+              2.6,
+              3.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle1",
+        "seconds": 3.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Shear",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 85,
+        "bones": [
+          "eye_r2",
+          "glasses",
+          "eye_l2",
+          "head8",
+          "basis2",
+          "pelvis",
+          "torso",
+          "neck",
+          "collarbone_l",
+          "arm_l",
+          "forearm_l",
+          "hand_l",
+          "candy_cane_2",
+          "hand_l_1",
+          "O_leg_L_1",
+          "O_leg_R_1"
+        ],
+        "slots": [
+          "arm_K_1",
+          "arm_K_2",
+          "body_K_1",
+          "glow70",
+          "glow71",
+          "leg_K_1",
+          "leg_K_2",
+          "leg_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "O_leg_L_1",
+            "keys": 6,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.5,
+              1.33333,
+              2.23333,
+              2.73333,
+              3.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "basis20b",
+            "keys": 6,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.43333,
+              1,
+              1.46667,
+              2.46667,
+              3.33333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "breast_l",
+            "keys": 5,
+            "first": 0,
+            "last": 3.33333,
+            "sample": [
+              0,
+              0.63333,
+              1.93333,
+              2.6,
+              3.33333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "titan/sugar-nana/character.skel",
+    "sourceUrl": "https://titan.live.engine.io/sugar-nana/v23/assets/default/common/spine/character.skel",
+    "clipCount": 8,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

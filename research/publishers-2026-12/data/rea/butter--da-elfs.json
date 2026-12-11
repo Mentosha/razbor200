@@ -1,0 +1,1527 @@
+{
+  "versionUrl": "https://butter.live.engine.io/da-elfs/v13/",
+  "assets": [
+    {
+      "url": "https://butter.live.engine.io/da-elfs/v13/assets/spines/SCREENS/BIG%20WIN%20SCREENS/DA_ELFS_BigWin_NoElfs.json",
+      "path": "butter/da-elfs/DA_ELFS_BigWin_NoElfs.json",
+      "sha256": "3867f2477ecfb0dcb86efc6206bbb67f85ecc862aa363dab4d4b5a14f9176c3b",
+      "bytes": 952724,
+      "occurrenceId": "occ_35990a9d0e4c34fb9ed18b6af04b1bf7475856a825fd31a4e3d99dc7fd1bcc8d"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 500,
+    "slots": 462,
+    "clips": [
+      {
+        "name": "mega_win/intro",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 510,
+        "bones": [
+          "mega_01_letter_m_spk",
+          "mega_02_letter_e_spk",
+          "mega_03_letter_g_spk",
+          "mega_04_letter_a_spk",
+          "mega_05_letter_w_spk",
+          "mega_06_letter_i_spk",
+          "mega_07_letter_n_spk",
+          "mega_front_coin_01_gold",
+          "mega_front_coin_02_gold",
+          "mega_front_coin_03_silver",
+          "mega_front_coin_04_gold",
+          "mega_front_coin_05_gold",
+          "mega_front_coin_06_gold",
+          "mega_front_coin_07_silver",
+          "mega_front_coin_08_gold",
+          "mega_front_coin_09_gold"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "mega_flake_01",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.4,
+              0.6,
+              0.8333,
+              0.8667,
+              1.3333,
+              1.4,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "mega_flake_02",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.6,
+              0.9667,
+              1.4,
+              1.4,
+              1.4333,
+              1.9,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "mega_flake_05",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.2333,
+              0.6,
+              0.6667,
+              0.7,
+              1.1667,
+              1.4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mega_win/idle",
+        "seconds": 7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 499,
+        "bones": [
+          "mega_01_letter_m_spk",
+          "mega_02_letter_e_spk",
+          "mega_03_letter_g_spk",
+          "mega_04_letter_a_spk",
+          "mega_05_letter_w_spk",
+          "mega_06_letter_i_spk",
+          "mega_07_letter_n_spk",
+          "mega_front_coin_01_gold",
+          "mega_front_coin_02_gold",
+          "mega_front_coin_03_silver",
+          "mega_front_coin_04_gold",
+          "mega_front_coin_05_gold",
+          "mega_front_coin_06_gold",
+          "mega_front_coin_07_silver",
+          "mega_front_coin_08_gold",
+          "mega_front_coin_09_gold"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "mega_flake_01_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4,
+              1,
+              1.6,
+              2.1667,
+              2.7333,
+              3.3333,
+              3.9333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "mega_flake_02_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.5333,
+              1.1,
+              1.6667,
+              2.2667,
+              2.8667,
+              3.4333,
+              4
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "mega_flake_05_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4667,
+              1.0667,
+              1.6667,
+              2.2333,
+              2.8,
+              3.4,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "epic_win/intro",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 468,
+        "bones": [
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i_spk",
+          "epic_07_letter_n_spk",
+          "epic_front_coin_01",
+          "epic_front_coin_02",
+          "epic_front_coin_03",
+          "epic_front_coin_04",
+          "epic_front_coin_05",
+          "epic_front_coin_06",
+          "epic_front_coin_07",
+          "epic_front_coin_07_right_coins_sack",
+          "epic_payout_snow_left"
+        ],
+        "slots": [
+          "epic_01_letter_e",
+          "epic_01_letter_e_add",
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p",
+          "epic_02_letter_p_add",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i",
+          "epic_03_letter_i_add",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c",
+          "epic_04_letter_c_add",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w",
+          "epic_05_letter_w_add",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "epic_flake_04",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.6,
+              0.8,
+              1.2333,
+              1.2667,
+              1.4,
+              1.7333,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_12",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.6,
+              0.6667,
+              1.1,
+              1.1333,
+              1.4,
+              1.6,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_15",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.2,
+              0.6,
+              0.6333,
+              0.6667,
+              1.1333,
+              1.4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mega_win/outro",
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 455,
+        "bones": [
+          "mega_01_letter_m_spk",
+          "mega_02_letter_e_spk",
+          "mega_03_letter_g_spk",
+          "mega_04_letter_a_spk",
+          "mega_05_letter_w_spk",
+          "mega_06_letter_i_spk",
+          "mega_07_letter_n_spk",
+          "mega_front_coin_01_gold",
+          "mega_front_coin_02_gold",
+          "mega_front_coin_03_silver",
+          "mega_front_coin_04_gold",
+          "mega_front_coin_05_gold",
+          "mega_front_coin_06_gold",
+          "mega_front_coin_07_silver",
+          "mega_front_coin_08_gold",
+          "mega_front_coin_09_gold"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "mega_flake_12",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.0667,
+              0.4667,
+              0.5,
+              0.5333,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "mega_flake_12",
+            "keys": 5,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.0667,
+              0.4667,
+              0.5333,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "mega_01_letter_m_add",
+            "keys": 4,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "epic_win/idle",
+        "seconds": 7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 454,
+        "bones": [
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i_spk",
+          "epic_07_letter_n_spk",
+          "epic_front_coin_01",
+          "epic_front_coin_02",
+          "epic_front_coin_03",
+          "epic_front_coin_04",
+          "epic_front_coin_05",
+          "epic_front_coin_06",
+          "epic_front_coin_07",
+          "epic_front_coin_07_right_coins_sack",
+          "epic_payout_snow_left"
+        ],
+        "slots": [
+          "epic_01_letter_e",
+          "epic_01_letter_e_add",
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p",
+          "epic_02_letter_p_add",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i",
+          "epic_03_letter_i_add",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c",
+          "epic_04_letter_c_add",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w",
+          "epic_05_letter_w_add",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "epic_flake_04_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.1333,
+              0.7333,
+              1.3333,
+              1.9,
+              2.4667,
+              3.0667,
+              3.6667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_05_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4667,
+              1.0667,
+              1.6667,
+              2.2333,
+              2.8,
+              3.4,
+              4
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_06_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4667,
+              1.0667,
+              1.6333,
+              2.2,
+              2.8,
+              3.4,
+              3.9667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "epic_win/outro",
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 415,
+        "bones": [
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i_spk",
+          "epic_07_letter_n_spk",
+          "epic_front_coin_01",
+          "epic_front_coin_02",
+          "epic_front_coin_03",
+          "epic_front_coin_04",
+          "epic_front_coin_05",
+          "epic_front_coin_06",
+          "epic_front_coin_07",
+          "epic_front_coin_07_right_coins_sack",
+          "epic_payout_snow_left"
+        ],
+        "slots": [
+          "epic_01_letter_e",
+          "epic_01_letter_e_add",
+          "epic_01_letter_e_spk",
+          "epic_02_letter_p",
+          "epic_02_letter_p_add",
+          "epic_02_letter_p_spk",
+          "epic_03_letter_i",
+          "epic_03_letter_i_add",
+          "epic_03_letter_i_spk",
+          "epic_04_letter_c",
+          "epic_04_letter_c_add",
+          "epic_04_letter_c_spk",
+          "epic_05_letter_w",
+          "epic_05_letter_w_add",
+          "epic_05_letter_w_spk",
+          "epic_06_letter_i"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "epic_flake_03",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1333,
+              0.1667,
+              0.4667,
+              0.6333,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_09",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0,
+              0.0333,
+              0.4667,
+              0.5,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_flake_14",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1,
+              0.4667,
+              0.5333,
+              0.5667,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_win/idle",
+        "seconds": 7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 387,
+        "bones": [
+          "super_01_letter_s_spk",
+          "super_02_letter_u_spk",
+          "super_03_letter_p_spk",
+          "super_04_letter_e_spk",
+          "super_05_letter_r_spk",
+          "super_06_letter_w_spk",
+          "super_07_letter_i_spk",
+          "super_08_letter_n_spk",
+          "super_green_northern_lights",
+          "super_ground_snow_left",
+          "super_ground_snow_right",
+          "super_left_coin_front",
+          "super_left_coin_stack_bottom",
+          "super_left_coin_stack_top",
+          "super_payout_snow_left",
+          "super_payout_snow_right"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "super_flake_06_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.0667,
+              0.6667,
+              1.2667,
+              1.8333,
+              2.4,
+              3,
+              3.6
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "super_flake_09_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4,
+              1,
+              1.6,
+              2.1667,
+              2.7333,
+              3.3333,
+              3.9333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "super_flake_10_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.5,
+              1.0667,
+              1.6667,
+              2.2667,
+              2.8333,
+              3.4,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_win/intro",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 386,
+        "bones": [
+          "super_01_letter_s_spk",
+          "super_02_letter_u_spk",
+          "super_03_letter_p_spk",
+          "super_04_letter_e_spk",
+          "super_05_letter_r_spk",
+          "super_06_letter_w_spk",
+          "super_07_letter_i_spk",
+          "super_08_letter_n_spk",
+          "super_green_northern_lights",
+          "super_ground_snow_left",
+          "super_ground_snow_right",
+          "super_left_coin_front",
+          "super_left_coin_stack_bottom",
+          "super_left_coin_stack_top",
+          "super_payout_snow_left",
+          "super_payout_snow_right"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "super_flake_11",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5667,
+              0.6,
+              1,
+              1.0333,
+              1.4,
+              1.5,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "super_flake_11",
+            "keys": 7,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5667,
+              0.6,
+              1.0333,
+              1.4,
+              1.5,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "super_flake_03",
+            "keys": 7,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.6,
+              1.4,
+              1.5,
+              1.9333,
+              1.9667,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_win/outro",
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 362,
+        "bones": [
+          "super_01_letter_s_spk",
+          "super_02_letter_u_spk",
+          "super_03_letter_p_spk",
+          "super_04_letter_e_spk",
+          "super_05_letter_r_spk",
+          "super_06_letter_w_spk",
+          "super_07_letter_i_spk",
+          "super_08_letter_n_spk",
+          "super_green_northern_lights",
+          "super_ground_snow_left",
+          "super_ground_snow_right",
+          "super_left_coin_front",
+          "super_left_coin_stack_bottom",
+          "super_left_coin_stack_top",
+          "super_payout_snow_left",
+          "super_payout_snow_right"
+        ],
+        "slots": [
+          "max_01_letter_m",
+          "max_01_letter_m_add",
+          "max_01_letter_m_spk",
+          "max_02_letter_a",
+          "max_02_letter_a_add",
+          "max_02_letter_a_spk",
+          "max_03_letter_x",
+          "max_03_letter_x_add",
+          "max_03_letter_x_spk",
+          "max_04_letter_w",
+          "max_04_letter_w_add",
+          "max_04_letter_w_spk",
+          "max_05_letter_i",
+          "max_05_letter_i_add",
+          "max_05_letter_i_spk",
+          "max_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "super_flake_05",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.0667,
+              0.4667,
+              0.5,
+              0.5333,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "super_flake_10",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1667,
+              0.4667,
+              0.6,
+              0.6333,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "super_flake_14",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.4667,
+              0.6333,
+              0.6667,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "big_win/idle",
+        "seconds": 7,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 350,
+        "bones": [
+          "big_01_letter_b_spk",
+          "big_02_letter_i_spk",
+          "big_03_letter_g_spk",
+          "big_04_letter_w_spk",
+          "big_05_letter_i_spk",
+          "big_06_letter_n_spk",
+          "big_ground_snow_left",
+          "big_ground_snow_right",
+          "big_left_coin_bottom",
+          "big_left_coin_top",
+          "big_payout_snow_left",
+          "big_payout_snow_right",
+          "big_right_coin_bottom",
+          "big_right_coin_top",
+          "big_title",
+          "big_01_letter_b"
+        ],
+        "slots": [
+          "big_01_letter_b",
+          "big_01_letter_b_add",
+          "big_01_letter_b_spk",
+          "big_02_letter_i",
+          "big_02_letter_i_add",
+          "big_02_letter_i_spk",
+          "big_03_letter_g",
+          "big_03_letter_g_add",
+          "big_03_letter_g_spk",
+          "big_04_letter_w",
+          "big_04_letter_w_add",
+          "big_04_letter_w_spk",
+          "big_05_letter_i",
+          "big_05_letter_i_add",
+          "big_05_letter_i_spk",
+          "big_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "big_flake_04_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.2333,
+              0.8,
+              1.4,
+              2,
+              2.5667,
+              3.1333,
+              3.7333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_05_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4,
+              1,
+              1.5667,
+              2.1333,
+              2.7333,
+              3.3333,
+              3.9
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_08_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4667,
+              1.0667,
+              1.6333,
+              2.2,
+              2.8,
+              3.4,
+              3.9667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "big_win/intro",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 349,
+        "bones": [
+          "big_01_letter_b_spk",
+          "big_02_letter_i_spk",
+          "big_03_letter_g_spk",
+          "big_04_letter_w_spk",
+          "big_05_letter_i_spk",
+          "big_06_letter_n_spk",
+          "big_ground_snow_left",
+          "big_ground_snow_right",
+          "big_left_coin_bottom",
+          "big_left_coin_top",
+          "big_payout_snow_left",
+          "big_payout_snow_right",
+          "big_right_coin_bottom",
+          "big_right_coin_top",
+          "big_title",
+          "big_blank_payout_plate"
+        ],
+        "slots": [
+          "big_01_letter_b",
+          "big_01_letter_b_add",
+          "big_01_letter_b_spk",
+          "big_02_letter_i",
+          "big_02_letter_i_add",
+          "big_02_letter_i_spk",
+          "big_03_letter_g",
+          "big_03_letter_g_add",
+          "big_03_letter_g_spk",
+          "big_04_letter_w",
+          "big_04_letter_w_add",
+          "big_04_letter_w_spk",
+          "big_05_letter_i",
+          "big_05_letter_i_add",
+          "big_05_letter_i_spk",
+          "big_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "big_flake_06",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.2,
+              0.6,
+              0.6333,
+              0.6667,
+              1.1333,
+              1.4,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_14",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.6,
+              0.9,
+              1.3333,
+              1.3667,
+              1.4,
+              1.8333,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_16",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.4333,
+              0.6,
+              0.8667,
+              0.9,
+              1.3667,
+              1.4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "max_win/intro",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 337,
+        "bones": [
+          "max_base_coin_01_gold",
+          "max_base_coin_02_gold",
+          "max_base_coin_03_gold",
+          "max_base_coin_04_silver",
+          "max_base_coin_05_gold",
+          "max_base_coin_06_gold",
+          "max_base_coin_07_gold",
+          "max_base_coin_08_gold",
+          "max_base_coin_09_gold",
+          "max_base_coin_10_silver",
+          "max_base_coin_11_silver",
+          "max_base_coin_12_gold",
+          "max_base_coin_13_gold",
+          "max_base_coin_14_gold",
+          "max_base_coin_15_gold",
+          "max_base_coin_16_gold"
+        ],
+        "slots": [
+          "max_01_letter_m_add",
+          "max_02_letter_a_add",
+          "max_03_letter_x_add",
+          "max_04_letter_w_add",
+          "max_05_letter_i_add",
+          "max_06_letter_n_add",
+          "max_base_coin_01_gold_add",
+          "max_base_coin_02_gold_add",
+          "max_base_coin_03_gold_add",
+          "max_base_coin_04_silver_add",
+          "max_base_coin_05_gold_add",
+          "max_base_coin_06_gold_add",
+          "max_base_coin_07_gold_add",
+          "max_base_coin_08_gold_add",
+          "max_base_coin_09_gold_add",
+          "max_base_coin_10_silver_add"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "max_flake_07",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              0.6,
+              0.9333,
+              0.9667,
+              1.4,
+              1.4333,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "max_flake_12",
+            "keys": 8,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              0.6,
+              0.9333,
+              0.9667,
+              1.4,
+              1.4333,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "max_flake_07",
+            "keys": 7,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.5,
+              0.6,
+              0.9667,
+              1.4,
+              1.4333,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "big_win/outro",
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 333,
+        "bones": [
+          "big_01_letter_b_spk",
+          "big_02_letter_i_spk",
+          "big_03_letter_g_spk",
+          "big_04_letter_w_spk",
+          "big_05_letter_i_spk",
+          "big_06_letter_n_spk",
+          "big_ground_snow_left",
+          "big_ground_snow_right",
+          "big_left_coin_bottom",
+          "big_left_coin_top",
+          "big_payout_snow_left",
+          "big_payout_snow_right",
+          "big_right_coin_bottom",
+          "big_right_coin_top",
+          "big_01_letter_b",
+          "big_02_letter_i"
+        ],
+        "slots": [
+          "big_01_letter_b",
+          "big_01_letter_b_add",
+          "big_01_letter_b_spk",
+          "big_02_letter_i",
+          "big_02_letter_i_add",
+          "big_02_letter_i_spk",
+          "big_03_letter_g",
+          "big_03_letter_g_add",
+          "big_03_letter_g_spk",
+          "big_04_letter_w",
+          "big_04_letter_w_add",
+          "big_04_letter_w_spk",
+          "big_05_letter_i",
+          "big_05_letter_i_add",
+          "big_05_letter_i_spk",
+          "big_06_letter_n"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "big_flake_05",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1667,
+              0.4667,
+              0.6,
+              0.6333,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_13",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1667,
+              0.2,
+              0.4667,
+              0.6667,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "big_flake_18",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.4667,
+              0.6333,
+              0.6667,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "max_win/idle",
+        "seconds": 7,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix"
+        ],
+        "timelineCount": 323,
+        "bones": [
+          "max_base_coin_01_gold",
+          "max_base_coin_02_gold",
+          "max_base_coin_03_gold",
+          "max_base_coin_04_silver",
+          "max_base_coin_05_gold",
+          "max_base_coin_06_gold",
+          "max_base_coin_07_gold",
+          "max_base_coin_08_gold",
+          "max_base_coin_09_gold",
+          "max_base_coin_10_silver",
+          "max_base_coin_11_silver",
+          "max_base_coin_12_gold",
+          "max_base_coin_13_gold",
+          "max_base_coin_14_gold",
+          "max_base_coin_15_gold",
+          "max_base_coin_16_gold"
+        ],
+        "slots": [
+          "max_01_letter_m_add",
+          "max_02_letter_a_add",
+          "max_03_letter_x_add",
+          "max_04_letter_w_add",
+          "max_05_letter_i_add",
+          "max_06_letter_n_add",
+          "max_base_coin_01_gold_add",
+          "max_base_coin_02_gold_add",
+          "max_base_coin_03_gold_add",
+          "max_base_coin_04_silver_add",
+          "max_base_coin_05_gold_add",
+          "max_base_coin_06_gold_add",
+          "max_base_coin_07_gold_add",
+          "max_base_coin_08_gold_add",
+          "max_base_coin_09_gold_add",
+          "max_base_coin_10_silver_add"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "max_flake_04_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.3333,
+              0.9333,
+              1.5333,
+              2.1,
+              2.6667,
+              3.2667,
+              3.8667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "max_flake_05_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.3,
+              0.8667,
+              1.4667,
+              2.0667,
+              2.6333,
+              3.2,
+              3.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "max_flake_06_sway",
+            "keys": 14,
+            "first": 0,
+            "last": 7,
+            "sample": [
+              0,
+              0.4667,
+              1.0667,
+              1.6333,
+              2.2,
+              2.8,
+              3.4,
+              3.9667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "max_win/outro",
+        "seconds": 0.8,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "PhysicsConstraintMix"
+        ],
+        "timelineCount": 273,
+        "bones": [
+          "max_multicolor_northern_lights",
+          "max_star_01",
+          "max_star_02",
+          "max_star_03",
+          "max_star_05",
+          "max_star_06",
+          "max_star_07",
+          "max_star_08",
+          "max_star_09",
+          "max_base_coin_17_gold",
+          "max_base_coin_16_gold",
+          "max_base_coin_15_gold",
+          "max_base_coin_14_gold",
+          "max_base_coin_13_gold",
+          "max_base_coin_12_gold",
+          "max_base_coin_11_silver"
+        ],
+        "slots": [
+          "max_01_letter_m_add",
+          "max_02_letter_a_add",
+          "max_03_letter_x_add",
+          "max_04_letter_w_add",
+          "max_05_letter_i_add",
+          "max_06_letter_n_add",
+          "max_blank_payout_panel_add",
+          "max_flying_coin_01_add",
+          "max_flying_coin_02_add",
+          "max_flying_coin_03_add",
+          "max_flying_coin_04_add",
+          "max_gold_oak_crest",
+          "max_gold_oak_crest_add",
+          "max_ice_gem_01_add",
+          "max_ice_gem_02_add",
+          "max_ice_gem_03_add"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "max_flake_01",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.3,
+              0.4667,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "max_flake_05",
+            "keys": 6,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2333,
+              0.2667,
+              0.4667,
+              0.7333,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "max_flake_01",
+            "keys": 5,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.3,
+              0.4667,
+              0.7667,
+              0.8
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "butter/da-elfs/DA_ELFS_BigWin_NoElfs.json",
+    "sourceUrl": "https://butter.live.engine.io/da-elfs/v13/assets/spines/SCREENS/BIG%20WIN%20SCREENS/DA_ELFS_BigWin_NoElfs.json",
+    "clipCount": 15,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

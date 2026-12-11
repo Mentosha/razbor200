@@ -1,0 +1,104 @@
+{
+  "key": "massive/36_magicstacks",
+  "build": "https://games.juiceplay.com/massive/",
+  "source": "https://launcher.juiceplay.com/?game=g037&provider=massive",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 3.64,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 10.36,
+      "words": "1 S SIVE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 11.86,
+      "words": "AS SIVE"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 13.34,
+      "words": "DO NOT SHOW AGAIN CLICK ANYWHERE TO CONTINUE"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 26.8,
+      "words": "9.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 38.69,
+      "words": "srAclÉ) L D MOD AND BUY BONUS HERE BALANCE $20,000.00 WIN so.oo BET $2.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 55.33,
+      "words": "BALANCE $20,000.00 WIN so.oo $2.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 68.92,
+      "words": "BALANCE $19,998.00 WIN so.oo $2.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 82.03,
+      "words": "BALANCE $19,998.00 WIN so.oo $2.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 96.38,
+      "words": "srAQD BALANCE <19.998.00 WIN so.oo •SET $2.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 108.7,
+      "words": ""
+    }
+  ],
+  "rounds": [
+    {
+      "t": 61.27,
+      "payoutMultiplierRaw": 0.0,
+      "events": []
+    }
+  ],
+  "input": [
+    {
+      "t": 10.41,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 11.89,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 25.06,
+      "action": "click",
+      "xy": [
+        320,
+        505
+      ]
+    },
+    {
+      "t": 54.77,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

@@ -1,0 +1,126 @@
+{
+  "versionUrl": "https://terminal-games.live.engine.io/rivals/v6/",
+  "assets": [
+    {
+      "url": "https://terminal-games.live.engine.io/rivals/v6/assets/r_character.skel",
+      "path": "terminal-games/rivals/r_character.skel",
+      "sha256": "1fed27e55a4c91c6e9c2b17c66d078ae8262906f6d2d3a634ea4404e4f2972f0",
+      "bytes": 122641,
+      "occurrenceId": "occ_3e777fe91fadfd104b0a0a94d14a18394ee993ab947be2e0ddade8ef44f87eab"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 185,
+    "slots": 49,
+    "clips": [
+      {
+        "name": "animation",
+        "seconds": 6.76667,
+        "channels": [
+          "Attachment",
+          "RGBA2",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "TranslateX",
+          "TranslateY",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 558,
+        "bones": [
+          "a5",
+          "ad0",
+          "ad1",
+          "ad2",
+          "ad3",
+          "ad4",
+          "ad5",
+          "ad6",
+          "ad7",
+          "ad8",
+          "ad9",
+          "character",
+          "CHARACTER_belt_2",
+          "CHARACTER_belt_3",
+          "CHARACTER_belt_4",
+          "CHARACTER_belt_5"
+        ],
+        "slots": [
+          "a5",
+          "ad0",
+          "ad1",
+          "CHARACTER_eye_1",
+          "CHARACTER_eye_3",
+          "Elctrfx_1",
+          "radial",
+          "s5",
+          "s6"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "CHARACTER_hat_3",
+            "keys": 13,
+            "first": 0,
+            "last": 6.76667,
+            "sample": [
+              0,
+              0.43333,
+              0.76667,
+              1.76667,
+              2,
+              2.43333,
+              2.76667,
+              3.76667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_R2",
+            "keys": 11,
+            "first": 0,
+            "last": 6.76667,
+            "sample": [
+              0,
+              0.66667,
+              1.66667,
+              2,
+              2.66667,
+              3.66667,
+              4,
+              4.53333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_head",
+            "keys": 11,
+            "first": 0,
+            "last": 6.76667,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2,
+              2.5,
+              3.5,
+              4,
+              4.5
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "terminal-games/rivals/r_character.skel",
+    "sourceUrl": "https://terminal-games.live.engine.io/rivals/v6/assets/r_character.skel",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

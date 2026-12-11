@@ -1,0 +1,3583 @@
+{
+  "https://butter.live.engine.io/coasters/v75/spine/FreespinsIntroOutro/free_spins.json": {
+    "version": "4.2.43",
+    "bones": 49,
+    "measure": "last_key",
+    "clips": {
+      "free_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "vfx",
+          "balloon_1",
+          "balloon_2",
+          "balloon_3",
+          "balloon_4",
+          "wheel",
+          "Popcorn",
+          "cotton_candy",
+          "ticket_2",
+          "ticket",
+          "blue_lace_left",
+          "blue_lace_left2",
+          "flag",
+          "container",
+          "free_spins2",
+          "text_you_won",
+          "25"
+        ],
+        "slots": [
+          "25",
+          "balloon_1",
+          "balloon_2",
+          "balloon_3",
+          "balloon_4",
+          "blue_lace_left",
+          "blue_lace_left2",
+          "container",
+          "cotton_candy",
+          "flag",
+          "free_spins",
+          "gradient_yellow",
+          "light",
+          "light2",
+          "Popcorn",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "text_you_won",
+          "ticket",
+          "ticket_2",
+          "wheel",
+          "wheel_lights"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "free_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "balloon_1",
+          "balloon_2",
+          "balloon_3",
+          "balloon_4",
+          "wheel",
+          "Popcorn",
+          "cotton_candy",
+          "ticket_2",
+          "ticket",
+          "blue_lace_left",
+          "blue_lace_left2",
+          "flag",
+          "container",
+          "free_spins2",
+          "text_you_won",
+          "25"
+        ],
+        "slots": [
+          "25",
+          "balloon_1",
+          "balloon_2",
+          "balloon_3",
+          "balloon_4",
+          "blue_lace_left",
+          "blue_lace_left2",
+          "container",
+          "container2",
+          "cotton_candy",
+          "flag",
+          "free_spins",
+          "free_spins2",
+          "gradient_yellow",
+          "light",
+          "light2",
+          "Popcorn",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "text_you_won",
+          "text_you_won2",
+          "ticket",
+          "ticket_2",
+          "wheel",
+          "wheel_lights",
+          "wheel_lights2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "free_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "sparks",
+          "sparks2",
+          "vfx",
+          "free_spins"
+        ],
+        "slots": [
+          "25",
+          "balloon_1",
+          "balloon_2",
+          "balloon_3",
+          "balloon_4",
+          "blue_lace_left",
+          "blue_lace_left2",
+          "container",
+          "cotton_candy",
+          "flag",
+          "free_spins",
+          "gradient_yellow",
+          "light",
+          "light2",
+          "Popcorn",
+          "sparks",
+          "sparks2",
+          "text_you_won",
+          "ticket",
+          "ticket_2",
+          "wheel",
+          "wheel_lights"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Transition/skeleton.json": {
+    "version": "4.2.43",
+    "bones": 234,
+    "measure": "last_key",
+    "clips": {
+      "animation": {
+        "seconds": 3.3333,
+        "bones": [
+          "balloon_yellow_1",
+          "balloon_red_1",
+          "balloon_blue_1",
+          "balloon_red_2",
+          "balloon_yellow_2",
+          "balloon_blue_2",
+          "balloon_yellow_3",
+          "balloon_yellow_4",
+          "balloon_red_3",
+          "balloon_red_4",
+          "balloon_blue_3",
+          "balloon_blue_4",
+          "balloon_blue_5",
+          "balloon_blue_6",
+          "balloon_blue_7",
+          "balloon_blue_8",
+          "balloon_red_5",
+          "balloon_red_6",
+          "balloon_red_7",
+          "balloon_red_8",
+          "balloon_yellow_5",
+          "balloon_yellow_6",
+          "balloon_yellow_7",
+          "balloon_yellow_8",
+          "balloon_yellow_9",
+          "balloon_yellow_10",
+          "balloon_yellow_11",
+          "balloon_yellow_12",
+          "balloon_yellow_13",
+          "balloon_yellow_14",
+          "balloon_yellow_15",
+          "balloon_yellow_16",
+          "balloon_red_9",
+          "balloon_red_10",
+          "balloon_red_11",
+          "balloon_red_12",
+          "balloon_red_13",
+          "balloon_red_14",
+          "balloon_red_15",
+          "balloon_red_16",
+          "balloon_blue_10",
+          "balloon_blue_11",
+          "balloon_blue_12",
+          "balloon_blue_13",
+          "balloon_blue_14",
+          "balloon_blue_15",
+          "balloon_blue_16",
+          "balloon_blue_9",
+          "balloon_blue_17",
+          "balloon_blue_18",
+          "balloon_blue_19",
+          "balloon_blue_20",
+          "balloon_blue_21",
+          "balloon_blue_22",
+          "balloon_blue_23",
+          "balloon_yellow_17",
+          "balloon_yellow_18",
+          "balloon_yellow_19",
+          "balloon_yellow_20",
+          "balloon_yellow_21",
+          "balloon_red_17",
+          "balloon_red_18",
+          "balloon_red_19",
+          "balloon_red_20",
+          "balloon_red_21",
+          "balloon_red_22",
+          "balloon_red_23",
+          "balloon_red_24",
+          "balloon_red_25",
+          "balloon_yellow_22",
+          "balloon_yellow_23",
+          "balloon_yellow_24",
+          "balloon_yellow_25",
+          "balloon_yellow_26",
+          "balloon_blue_24",
+          "balloon_blue_25",
+          "balloon_blue_26",
+          "balloon_blue_27",
+          "balloon_blue_28",
+          "balloon_blue_29",
+          "balloon_blue_30",
+          "balloon_blue_31",
+          "balloon_red_26",
+          "balloon_blue_32",
+          "balloon_red_27",
+          "balloon_blue_33",
+          "balloon_blue_34",
+          "balloon_blue_35",
+          "balloon_blue_36",
+          "balloon_blue_37",
+          "balloon_blue_38",
+          "balloon_red_28",
+          "balloon_red_29",
+          "balloon_red_30",
+          "balloon_red_31",
+          "balloon_red_32",
+          "balloon_red_33",
+          "balloon_yellow_27",
+          "balloon_yellow_28",
+          "balloon_yellow_29",
+          "balloon_yellow_30",
+          "balloon_yellow_31",
+          "balloon_yellow_32",
+          "balloon_yellow_33",
+          "balloon_yellow_34",
+          "balloon_red_34",
+          "balloon_red_35",
+          "balloon_red_36",
+          "balloon_red_37",
+          "balloon_blue_39",
+          "balloon_blue_40",
+          "balloon_blue_41",
+          "balloon_blue_42",
+          "balloon_blue_43",
+          "balloon_red_38",
+          "balloon_red_39",
+          "balloon_yellow_35",
+          "balloon_yellow_36",
+          "balloon_yellow_37",
+          "balloon_red_40",
+          "balloon_yellow_38",
+          "balloon_blue_44",
+          "balloon_blue_45",
+          "balloon_yellow_39",
+          "balloon_red_41",
+          "balloon_yellow_40",
+          "balloon_yellow_41",
+          "balloon_yellow_42",
+          "balloon_red_42",
+          "balloon_red_43",
+          "balloon_blue_46",
+          "balloon_blue_47",
+          "balloon_blue_48",
+          "balloon_blue_49",
+          "balloon_blue_50",
+          "balloon_red_44",
+          "balloon_red_45",
+          "balloon_red_46",
+          "balloon_red_47",
+          "balloon_yellow_43",
+          "balloon_yellow_44",
+          "balloon_yellow_45",
+          "balloon_yellow_46",
+          "balloon_yellow_47",
+          "balloon_yellow_48",
+          "balloon_yellow_49",
+          "balloon_red_48",
+          "balloon_red_49",
+          "balloon_red_50",
+          "balloon_red_51",
+          "balloon_blue_51",
+          "balloon_blue_52",
+          "balloon_blue_53",
+          "balloon_blue_54",
+          "balloon_blue_55",
+          "balloon_red_52",
+          "balloon_blue_56",
+          "balloon_blue_57",
+          "balloon_blue_58",
+          "balloon_blue_59",
+          "balloon_blue_60",
+          "balloon_blue_61",
+          "balloon_blue_62",
+          "balloon_blue_63",
+          "balloon_yellow_50",
+          "balloon_yellow_51",
+          "balloon_yellow_52",
+          "balloon_yellow_53",
+          "balloon_yellow_54",
+          "balloon_red_53",
+          "balloon_red_54",
+          "balloon_red_55",
+          "balloon_blue_64",
+          "balloon_blue_65",
+          "balloon_blue_66",
+          "balloon_red_56",
+          "balloon_red_57",
+          "balloon_yellow_55",
+          "balloon_yellow_56",
+          "balloon_yellow_57",
+          "balloon_yellow_58",
+          "balloon_blue_67",
+          "balloon_red_58",
+          "balloon_yellow_59",
+          "balloon_yellow_60",
+          "balloon_red_59",
+          "balloon_red_60",
+          "balloon_yellow_61",
+          "balloon_yellow_62",
+          "balloon_blue_68",
+          "balloon_blue_69",
+          "balloon_blue_70",
+          "balloon_blue_71",
+          "balloon_red_61",
+          "balloon_red_62",
+          "balloon_yellow_63",
+          "balloon_red_63",
+          "balloon_blue_72",
+          "balloon_blue_73",
+          "balloon_blue_74",
+          "balloon_yellow_64",
+          "balloon_yellow_65",
+          "balloon_red_64",
+          "balloon_blue_75",
+          "balloon_yellow_66",
+          "balloon_yellow_67",
+          "balloon_yellow_68",
+          "balloon_yellow_69",
+          "balloon_yellow_70",
+          "balloon_red_65",
+          "balloon_blue_76",
+          "balloon_blue_77",
+          "balloon_blue_78",
+          "balloon_red_66",
+          "balloon_yellow_71",
+          "balloon_yellow_72",
+          "balloon_blue_79",
+          "balloon_red_67",
+          "balloon_blue_80",
+          "balloon_yellow_73",
+          "balloon_red_68",
+          "balloon_red_69",
+          "balloon_red_70",
+          "balloon_yellow_74",
+          "balloon_yellow_75",
+          "balloon_yellow_76",
+          "balloon_yellow_77",
+          "balloon_blue_81",
+          "balloon_blue_82",
+          "balloon_blue_83",
+          "balloon_blue_84",
+          "balloon_blue_85"
+        ],
+        "slots": [
+          "balloon_blue_1",
+          "balloon_blue_2",
+          "balloon_blue_3",
+          "balloon_blue_4",
+          "balloon_blue_5",
+          "balloon_blue_6",
+          "balloon_blue_7",
+          "balloon_blue_8",
+          "balloon_blue_9",
+          "balloon_blue_10",
+          "balloon_blue_11",
+          "balloon_blue_12",
+          "balloon_blue_13",
+          "balloon_blue_14",
+          "balloon_blue_15",
+          "balloon_blue_16",
+          "balloon_blue_17",
+          "balloon_blue_18",
+          "balloon_blue_19",
+          "balloon_blue_20",
+          "balloon_blue_21",
+          "balloon_blue_22",
+          "balloon_blue_23",
+          "balloon_blue_24",
+          "balloon_blue_25",
+          "balloon_blue_26",
+          "balloon_blue_27",
+          "balloon_blue_28",
+          "balloon_blue_29",
+          "balloon_blue_30",
+          "balloon_blue_31",
+          "balloon_blue_32",
+          "balloon_blue_33",
+          "balloon_blue_34",
+          "balloon_blue_35",
+          "balloon_blue_36",
+          "balloon_blue_37",
+          "balloon_blue_38",
+          "balloon_blue_39",
+          "balloon_blue_40",
+          "balloon_blue_41",
+          "balloon_blue_42",
+          "balloon_blue_43",
+          "balloon_blue_44",
+          "balloon_blue_45",
+          "balloon_blue_46",
+          "balloon_blue_47",
+          "balloon_blue_48",
+          "balloon_blue_49",
+          "balloon_blue_50",
+          "balloon_blue_51",
+          "balloon_blue_52",
+          "balloon_blue_53",
+          "balloon_blue_54",
+          "balloon_blue_55",
+          "balloon_blue_56",
+          "balloon_blue_57",
+          "balloon_blue_58",
+          "balloon_blue_59",
+          "balloon_blue_60",
+          "balloon_blue_61",
+          "balloon_blue_62",
+          "balloon_blue_63",
+          "balloon_blue_64",
+          "balloon_blue_65",
+          "balloon_blue_66",
+          "balloon_blue_67",
+          "balloon_blue_68",
+          "balloon_blue_69",
+          "balloon_blue_70",
+          "balloon_blue_71",
+          "balloon_blue_72",
+          "balloon_blue_73",
+          "balloon_blue_74",
+          "balloon_blue_75",
+          "balloon_blue_76",
+          "balloon_blue_77",
+          "balloon_blue_78",
+          "balloon_blue_79",
+          "balloon_blue_80",
+          "balloon_blue_81",
+          "balloon_blue_82",
+          "balloon_blue_83",
+          "balloon_blue_84",
+          "balloon_blue_85",
+          "balloon_red_1",
+          "balloon_red_2",
+          "balloon_red_3",
+          "balloon_red_4",
+          "balloon_red_5",
+          "balloon_red_6",
+          "balloon_red_7",
+          "balloon_red_8",
+          "balloon_red_9",
+          "balloon_red_10",
+          "balloon_red_11",
+          "balloon_red_12",
+          "balloon_red_13",
+          "balloon_red_14",
+          "balloon_red_15",
+          "balloon_red_16",
+          "balloon_red_17",
+          "balloon_red_18",
+          "balloon_red_19",
+          "balloon_red_20",
+          "balloon_red_21",
+          "balloon_red_22",
+          "balloon_red_23",
+          "balloon_red_24",
+          "balloon_red_25",
+          "balloon_red_26",
+          "balloon_red_27",
+          "balloon_red_28",
+          "balloon_red_29",
+          "balloon_red_30",
+          "balloon_red_31",
+          "balloon_red_32",
+          "balloon_red_33",
+          "balloon_red_34",
+          "balloon_red_35",
+          "balloon_red_36",
+          "balloon_red_37",
+          "balloon_red_38",
+          "balloon_red_39",
+          "balloon_red_40",
+          "balloon_red_41",
+          "balloon_red_42",
+          "balloon_red_43",
+          "balloon_red_44",
+          "balloon_red_45",
+          "balloon_red_46",
+          "balloon_red_47",
+          "balloon_red_48",
+          "balloon_red_49",
+          "balloon_red_50",
+          "balloon_red_51",
+          "balloon_red_52",
+          "balloon_red_53",
+          "balloon_red_54",
+          "balloon_red_55",
+          "balloon_red_56",
+          "balloon_red_57",
+          "balloon_red_58",
+          "balloon_red_59",
+          "balloon_red_60",
+          "balloon_red_61",
+          "balloon_red_62",
+          "balloon_red_63",
+          "balloon_red_64",
+          "balloon_red_65",
+          "balloon_red_66",
+          "balloon_red_67",
+          "balloon_red_68",
+          "balloon_red_69",
+          "balloon_red_70",
+          "balloon_yellow_1",
+          "balloon_yellow_2",
+          "balloon_yellow_3",
+          "balloon_yellow_4",
+          "balloon_yellow_5",
+          "balloon_yellow_6",
+          "balloon_yellow_7",
+          "balloon_yellow_8",
+          "balloon_yellow_9",
+          "balloon_yellow_10",
+          "balloon_yellow_11",
+          "balloon_yellow_12",
+          "balloon_yellow_13",
+          "balloon_yellow_14",
+          "balloon_yellow_15",
+          "balloon_yellow_16",
+          "balloon_yellow_17",
+          "balloon_yellow_18",
+          "balloon_yellow_19",
+          "balloon_yellow_20",
+          "balloon_yellow_21",
+          "balloon_yellow_22",
+          "balloon_yellow_23",
+          "balloon_yellow_24",
+          "balloon_yellow_25",
+          "balloon_yellow_26",
+          "balloon_yellow_27",
+          "balloon_yellow_28",
+          "balloon_yellow_29",
+          "balloon_yellow_30",
+          "balloon_yellow_31",
+          "balloon_yellow_32",
+          "balloon_yellow_33",
+          "balloon_yellow_34",
+          "balloon_yellow_35",
+          "balloon_yellow_36",
+          "balloon_yellow_37",
+          "balloon_yellow_38",
+          "balloon_yellow_39",
+          "balloon_yellow_40",
+          "balloon_yellow_41",
+          "balloon_yellow_42",
+          "balloon_yellow_43",
+          "balloon_yellow_44",
+          "balloon_yellow_45",
+          "balloon_yellow_46",
+          "balloon_yellow_47",
+          "balloon_yellow_48",
+          "balloon_yellow_49",
+          "balloon_yellow_50",
+          "balloon_yellow_51",
+          "balloon_yellow_52",
+          "balloon_yellow_53",
+          "balloon_yellow_54",
+          "balloon_yellow_55",
+          "balloon_yellow_56",
+          "balloon_yellow_57",
+          "balloon_yellow_58",
+          "balloon_yellow_59",
+          "balloon_yellow_60",
+          "balloon_yellow_61",
+          "balloon_yellow_62",
+          "balloon_yellow_63",
+          "balloon_yellow_64",
+          "balloon_yellow_65",
+          "balloon_yellow_66",
+          "balloon_yellow_67",
+          "balloon_yellow_68",
+          "balloon_yellow_69",
+          "balloon_yellow_70",
+          "balloon_yellow_71",
+          "balloon_yellow_72",
+          "balloon_yellow_73",
+          "balloon_yellow_74",
+          "balloon_yellow_75",
+          "balloon_yellow_76",
+          "balloon_yellow_77"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Provider/butter_logo_default.json": {
+    "version": "4.2.43",
+    "bones": 27,
+    "measure": "last_key",
+    "clips": {
+      "animation": {
+        "seconds": 1.5,
+        "bones": [
+          "b",
+          "u",
+          "t1",
+          "r",
+          "t2",
+          "e",
+          "Bbutter",
+          "liq",
+          "slots"
+        ],
+        "slots": [
+          "Bbutter",
+          "liq"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Bonus/bonus.json": {
+    "version": "4.2.43",
+    "bones": 22,
+    "measure": "last_key",
+    "clips": {
+      "bonus_win": {
+        "seconds": 1.5,
+        "bones": [
+          "big_star",
+          "tent",
+          "ticket_1",
+          "ticket_2",
+          "ticket_3",
+          "wheel",
+          "container",
+          "bonus",
+          "container2",
+          "container5"
+        ],
+        "slots": [
+          "big_star2",
+          "bonus2",
+          "light",
+          "light2",
+          "light3",
+          "light4",
+          "light5",
+          "light6",
+          "light7",
+          "light8",
+          "light9",
+          "light10",
+          "light11",
+          "light12",
+          "light13",
+          "light14",
+          "light15",
+          "light16",
+          "light17",
+          "light18",
+          "star"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/High/high_symbols.json": {
+    "version": "4.2.43",
+    "bones": 106,
+    "measure": "last_key",
+    "clips": {
+      "hot_dog_win": {
+        "seconds": 1.5,
+        "bones": [
+          "teddy_1",
+          "hot_dog2",
+          "hot_dog_1",
+          "hot_dog_4",
+          "hot_dog_5"
+        ],
+        "slots": [
+          "frame",
+          "frame2",
+          "hot_dog_1",
+          "hot_dog_2",
+          "hot_dog_2_sadow",
+          "hot_dog_3",
+          "hot_dog_4",
+          "hot_dog_5",
+          "hot_dog_sadow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "ice_cream_win": {
+        "seconds": 1.5,
+        "bones": [
+          "ice_cream2",
+          "ice_charry",
+          "teddy_1"
+        ],
+        "slots": [
+          "frame",
+          "frame2",
+          "ice_charry",
+          "ice_cream",
+          "ice_cream_shadow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "lollipop_win": {
+        "seconds": 1.5,
+        "bones": [
+          "lollipop_3",
+          "lollipop_4",
+          "lollipop_5"
+        ],
+        "slots": [
+          "frame",
+          "frame2",
+          "lollipop_1",
+          "lollipop_2",
+          "lollipop_3",
+          "lollipop_shadow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "pop_corn_win": {
+        "seconds": 1.5,
+        "bones": [
+          "corn_62",
+          "corn_61",
+          "corn_60",
+          "corn_59",
+          "corn_58",
+          "corn_57",
+          "corn_56",
+          "corn_55",
+          "corn_54",
+          "corn_53",
+          "corn_52",
+          "corn_51",
+          "corn_50",
+          "corn_49",
+          "corn_48",
+          "corn_47",
+          "corn_46",
+          "corn_45",
+          "corn_44",
+          "corn_43",
+          "corn_42",
+          "corn_41",
+          "corn_40",
+          "corn_39",
+          "corn_38",
+          "corn_37",
+          "corn_36",
+          "corn_34",
+          "corn_32",
+          "corn_31",
+          "corn_30",
+          "corn_29",
+          "corn_28",
+          "corn_27",
+          "corn_26",
+          "corn_25",
+          "corn_24",
+          "corn_23",
+          "corn_22",
+          "corn_21",
+          "corn_20",
+          "corn_19",
+          "corn_18",
+          "corn_17",
+          "corn_16",
+          "corn_15",
+          "corn_14",
+          "corn_13",
+          "corn_12",
+          "corn_11",
+          "corn_10",
+          "corn_9",
+          "corn_8",
+          "corn_7",
+          "corn_6",
+          "corn_5",
+          "corn_4",
+          "corn_3",
+          "corn_2",
+          "corn_1",
+          "corn_front",
+          "corn"
+        ],
+        "slots": [
+          "corn_1",
+          "corn_2",
+          "corn_3",
+          "corn_4",
+          "corn_5",
+          "corn_6",
+          "corn_7",
+          "corn_8",
+          "corn_9",
+          "corn_10",
+          "corn_11",
+          "corn_12",
+          "corn_13",
+          "corn_14",
+          "corn_15",
+          "corn_16",
+          "corn_17",
+          "corn_18",
+          "corn_19",
+          "corn_20",
+          "corn_21",
+          "corn_22",
+          "corn_23",
+          "corn_24",
+          "corn_25",
+          "corn_26",
+          "corn_27",
+          "corn_28",
+          "corn_29",
+          "corn_30",
+          "corn_31",
+          "corn_32",
+          "corn_34",
+          "corn_36",
+          "corn_37",
+          "corn_38",
+          "corn_39",
+          "corn_40",
+          "corn_41",
+          "corn_42",
+          "corn_43",
+          "corn_44",
+          "corn_45",
+          "corn_46",
+          "corn_47",
+          "corn_48",
+          "corn_49",
+          "corn_50",
+          "corn_51",
+          "corn_52",
+          "corn_53",
+          "corn_54",
+          "corn_55",
+          "corn_56",
+          "corn_57",
+          "corn_58",
+          "corn_59",
+          "corn_60",
+          "corn_61",
+          "corn_62",
+          "corn_back",
+          "corn_front",
+          "frame",
+          "frame2",
+          "pop_corn_shadow"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "teddy_win": {
+        "seconds": 1.5,
+        "bones": [
+          "teddy_5",
+          "teddy_1",
+          "teddy_17",
+          "teddy_2",
+          "teddy_3",
+          "teddy_6",
+          "teddy_7",
+          "teddy_10",
+          "teddy_11",
+          "teddy_12",
+          "teddy_13",
+          "teddy_14",
+          "teddy_15",
+          "teddy_16"
+        ],
+        "slots": [
+          "frame",
+          "frame2",
+          "teddy_1",
+          "teddy_2",
+          "teddy_3",
+          "teddy_4",
+          "teddy_5",
+          "teddy_6",
+          "teddy_shadow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Low/low_symbols.json": {
+    "version": "4.2.43",
+    "bones": 2,
+    "measure": "last_key",
+    "clips": {
+      "10": {
+        "seconds": 1.1667,
+        "bones": [
+          "all_symbols"
+        ],
+        "slots": [
+          "10",
+          "11"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "A": {
+        "seconds": 1.1667,
+        "bones": [
+          "all_symbols"
+        ],
+        "slots": [
+          "10",
+          "11"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "J": {
+        "seconds": 1.1667,
+        "bones": [
+          "all_symbols"
+        ],
+        "slots": [
+          "10",
+          "11"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "K": {
+        "seconds": 1.1667,
+        "bones": [
+          "all_symbols"
+        ],
+        "slots": [
+          "10",
+          "11"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "Q": {
+        "seconds": 1.1667,
+        "bones": [
+          "all_symbols"
+        ],
+        "slots": [
+          "10",
+          "11"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/Behemoth/feature_behemoth.json": {
+    "version": "4.2.43",
+    "bones": 6,
+    "measure": "last_key",
+    "clips": {
+      "line1": {
+        "seconds": 2.4667,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate",
+          "events",
+          "path"
+        ],
+        "events": [
+          [
+            0.5333,
+            "hit"
+          ],
+          [
+            0.7,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.7,
+            "hit"
+          ]
+        ]
+      },
+      "line2": {
+        "seconds": 2.4667,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate",
+          "events",
+          "path"
+        ],
+        "events": [
+          [
+            0.5333,
+            "hit"
+          ],
+          [
+            0.7,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.7,
+            "hit"
+          ]
+        ]
+      },
+      "line3": {
+        "seconds": 2.4667,
+        "bones": [
+          "MAIN"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate",
+          "events",
+          "path"
+        ],
+        "events": [
+          [
+            0.5333,
+            "hit"
+          ],
+          [
+            0.7,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.7,
+            "hit"
+          ]
+        ]
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/Rush/feature_car.json": {
+    "version": "4.2.43",
+    "bones": 6,
+    "measure": "last_key",
+    "clips": {
+      "line1": {
+        "seconds": 2,
+        "bones": [
+          "rail",
+          "weel1",
+          "weel2",
+          "car"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "events"
+        ],
+        "events": [
+          [
+            1.4,
+            "hit"
+          ],
+          [
+            1.4667,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.6,
+            "hit"
+          ],
+          [
+            1.6667,
+            "hit"
+          ],
+          [
+            1.7333,
+            "hit"
+          ]
+        ]
+      },
+      "line2": {
+        "seconds": 2,
+        "bones": [
+          "rail",
+          "weel1",
+          "weel2",
+          "car"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "events"
+        ],
+        "events": [
+          [
+            1.4,
+            "hit"
+          ],
+          [
+            1.4667,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.6,
+            "hit"
+          ],
+          [
+            1.6667,
+            "hit"
+          ],
+          [
+            1.7333,
+            "hit"
+          ]
+        ]
+      },
+      "line3": {
+        "seconds": 2,
+        "bones": [
+          "rail",
+          "weel1",
+          "weel2",
+          "car"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "events"
+        ],
+        "events": [
+          [
+            1.4,
+            "hit"
+          ],
+          [
+            1.4667,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.6,
+            "hit"
+          ],
+          [
+            1.6667,
+            "hit"
+          ],
+          [
+            1.7333,
+            "hit"
+          ]
+        ]
+      },
+      "line4": {
+        "seconds": 2,
+        "bones": [
+          "rail",
+          "weel1",
+          "weel2",
+          "car"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "events"
+        ],
+        "events": [
+          [
+            1.4,
+            "hit"
+          ],
+          [
+            1.4667,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.6,
+            "hit"
+          ],
+          [
+            1.6667,
+            "hit"
+          ]
+        ]
+      },
+      "line5": {
+        "seconds": 2,
+        "bones": [
+          "rail",
+          "weel1",
+          "weel2",
+          "car"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "events"
+        ],
+        "events": [
+          [
+            1.4,
+            "hit"
+          ],
+          [
+            1.4667,
+            "hit"
+          ],
+          [
+            1.5333,
+            "hit"
+          ],
+          [
+            1.6,
+            "hit"
+          ],
+          [
+            1.6667,
+            "hit"
+          ],
+          [
+            1.7333,
+            "hit"
+          ]
+        ]
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/Sweeper/feature_sweeper.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "line1": {
+        "seconds": 2.4,
+        "bones": [
+          "wheel",
+          "arm",
+          "base"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "events"
+        ],
+        "events": [
+          [
+            1,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.2,
+            "hit"
+          ],
+          [
+            1.3,
+            "hit"
+          ],
+          [
+            1.4,
+            "hit"
+          ]
+        ]
+      },
+      "line2": {
+        "seconds": 2.4,
+        "bones": [
+          "wheel",
+          "arm",
+          "base"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "events"
+        ],
+        "events": [
+          [
+            1,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.2,
+            "hit"
+          ],
+          [
+            1.3,
+            "hit"
+          ],
+          [
+            1.4,
+            "hit"
+          ]
+        ]
+      },
+      "line3": {
+        "seconds": 2.4,
+        "bones": [
+          "wheel",
+          "arm",
+          "base"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "events"
+        ],
+        "events": [
+          [
+            1,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.2,
+            "hit"
+          ],
+          [
+            1.3,
+            "hit"
+          ],
+          [
+            1.4,
+            "hit"
+          ]
+        ]
+      },
+      "line4": {
+        "seconds": 2.4,
+        "bones": [
+          "wheel",
+          "arm",
+          "base"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "events"
+        ],
+        "events": [
+          [
+            1,
+            "hit"
+          ],
+          [
+            1.1,
+            "hit"
+          ],
+          [
+            1.2,
+            "hit"
+          ],
+          [
+            1.3,
+            "hit"
+          ],
+          [
+            1.4,
+            "hit"
+          ]
+        ]
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/special_syms.json": {
+    "version": "4.2.43",
+    "bones": 10,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 1,
+        "bones": [
+          "MAIN",
+          "label",
+          "rotare_1",
+          "piiler",
+          "frame_bg3"
+        ],
+        "slots": [
+          "drop2",
+          "drop_shadow",
+          "frame",
+          "frame2",
+          "frame_bg",
+          "frame_bg2",
+          "label",
+          "light_1",
+          "light_2",
+          "light_3",
+          "light_4",
+          "light_5",
+          "light_6",
+          "light_7",
+          "light_8",
+          "light_9",
+          "light_10",
+          "light_11",
+          "light_12",
+          "light_13",
+          "light_14",
+          "light_15",
+          "light_16",
+          "light_17",
+          "light_18",
+          "light_19",
+          "light_20",
+          "light_21",
+          "light_22",
+          "light_23",
+          "light_24",
+          "light_25",
+          "light_26",
+          "light_27",
+          "light_28",
+          "light_29",
+          "light_30",
+          "light_31",
+          "light_32",
+          "light_33",
+          "light_34",
+          "light_35",
+          "light_36",
+          "light_37",
+          "light_38",
+          "light_39",
+          "light_40",
+          "piiler",
+          "piiler2",
+          "rotare_1",
+          "rotare_2",
+          "rotare_3",
+          "rotare_4"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.5,
+        "bones": [
+          "label",
+          "frame_bg",
+          "rotare_1",
+          "frame_bg2",
+          "MAIN"
+        ],
+        "slots": [
+          "drop2",
+          "drop_shadow",
+          "frame",
+          "frame2",
+          "frame_bg",
+          "frame_bg2",
+          "label",
+          "light_1",
+          "light_2",
+          "light_3",
+          "light_4",
+          "light_5",
+          "light_6",
+          "light_7",
+          "light_8",
+          "light_9",
+          "light_10",
+          "light_11",
+          "light_12",
+          "light_13",
+          "light_14",
+          "light_15",
+          "light_16",
+          "light_17",
+          "light_18",
+          "light_19",
+          "light_20",
+          "light_21",
+          "light_22",
+          "light_23",
+          "light_24",
+          "light_25",
+          "light_26",
+          "light_27",
+          "light_28",
+          "light_29",
+          "light_30",
+          "light_31",
+          "light_32",
+          "light_33",
+          "light_34",
+          "light_35",
+          "light_36",
+          "light_37",
+          "light_38",
+          "light_39",
+          "light_40",
+          "piiler",
+          "piiler2",
+          "rotare_1",
+          "rotare_2",
+          "rotare_3",
+          "rotare_4"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win_expend": {
+        "seconds": 2,
+        "bones": [
+          "MAIN",
+          "frame_bg",
+          "rotare_1",
+          "piiler"
+        ],
+        "slots": [
+          "drop_shadow",
+          "frame",
+          "frame_bg",
+          "piiler",
+          "piiler2",
+          "rotare_1",
+          "rotare_2",
+          "rotare_3",
+          "rotare_4"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "bones.translate",
+          "events",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": [
+          [
+            0,
+            "row1"
+          ],
+          [
+            0,
+            "row2"
+          ],
+          [
+            0,
+            "row3"
+          ],
+          [
+            0,
+            "row4"
+          ],
+          [
+            0,
+            "row5"
+          ],
+          [
+            0.8333,
+            "row1"
+          ],
+          [
+            1,
+            "row2"
+          ],
+          [
+            1.1333,
+            "row3"
+          ],
+          [
+            1.2667,
+            "row4"
+          ],
+          [
+            1.4333,
+            "row5"
+          ]
+        ]
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/sym_behemoth.json": {
+    "version": "4.2.43",
+    "bones": 8,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 1,
+        "bones": [
+          "label",
+          "bg",
+          "car",
+          "MAIN"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "out": {
+        "seconds": 2,
+        "bones": [
+          "car",
+          "car2",
+          "label",
+          "bg_overlay",
+          "MAIN"
+        ],
+        "slots": [
+          "bg_overlay",
+          "car",
+          "frame_overlay",
+          "label_overlay",
+          "light_2",
+          "light_3",
+          "light_4",
+          "light_5",
+          "light_6",
+          "light_7",
+          "light_8",
+          "light_9",
+          "light_10",
+          "light_11",
+          "light_12",
+          "light_13",
+          "light_14",
+          "light_15",
+          "light_16",
+          "light_17",
+          "light_18",
+          "light_19",
+          "light_20",
+          "light_21",
+          "light_22",
+          "light_23",
+          "light_24",
+          "light_25",
+          "light_26",
+          "light_27",
+          "light_28",
+          "light_29",
+          "light_30",
+          "light_31",
+          "light_32",
+          "light_33",
+          "light_34",
+          "light_35",
+          "light_36",
+          "light_37",
+          "light_38",
+          "light_39",
+          "light_40",
+          "light_41"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/sym_car.json": {
+    "version": "4.2.43",
+    "bones": 9,
+    "measure": "last_key",
+    "clips": {
+      "car_out": {
+        "seconds": 1.8,
+        "bones": [
+          "car",
+          "car_container",
+          "label",
+          "MAIN",
+          "bg_overlay"
+        ],
+        "slots": [
+          "bg_overlay",
+          "car",
+          "frame_overlay",
+          "frame_patch_overlay",
+          "light_2",
+          "light_3",
+          "light_4",
+          "light_5",
+          "light_6",
+          "light_7",
+          "light_8",
+          "light_9",
+          "light_10",
+          "light_11",
+          "light_12",
+          "light_13",
+          "light_14",
+          "light_15",
+          "light_16",
+          "light_17",
+          "light_18",
+          "light_19",
+          "light_20",
+          "light_21",
+          "light_22",
+          "light_23",
+          "light_24",
+          "light_25",
+          "light_26",
+          "light_27",
+          "light_28",
+          "light_29",
+          "light_30",
+          "light_31",
+          "light_32",
+          "light_33",
+          "light_34",
+          "light_35",
+          "light_36",
+          "light_37",
+          "light_38",
+          "light_39",
+          "light_40",
+          "light_41",
+          "sign_letter_overlay"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "landing": {
+        "seconds": 1,
+        "bones": [
+          "car",
+          "car_container",
+          "MAIN",
+          "bg",
+          "label"
+        ],
+        "slots": [
+          "sign_letter"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Special/sym_sweeper.json": {
+    "version": "4.2.43",
+    "bones": 13,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 1.6,
+        "bones": [
+          "arm",
+          "wheel",
+          "base",
+          "bg",
+          "sun",
+          "label",
+          "MAIN"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder"
+        ],
+        "events": []
+      },
+      "out": {
+        "seconds": 1.4,
+        "bones": [
+          "arm",
+          "wheel",
+          "base",
+          "bg",
+          "sun",
+          "label",
+          "bg_overlay",
+          "MAIN"
+        ],
+        "slots": [
+          "bg_overlay",
+          "frame_overlay",
+          "light_2",
+          "light_3",
+          "light_4",
+          "light_5",
+          "light_6",
+          "light_7",
+          "light_8",
+          "light_9",
+          "light_10",
+          "light_11",
+          "light_12",
+          "light_13",
+          "light_14",
+          "light_15",
+          "light_16",
+          "light_17",
+          "light_18",
+          "light_19",
+          "light_20",
+          "light_21",
+          "light_22",
+          "light_23",
+          "light_24",
+          "light_25",
+          "light_26",
+          "light_27",
+          "light_28",
+          "light_29",
+          "light_30",
+          "light_31",
+          "light_32",
+          "light_33",
+          "light_34",
+          "light_35",
+          "light_36",
+          "light_37",
+          "light_38",
+          "light_39",
+          "light_40",
+          "light_41"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/Symbols/Wild/wild.json": {
+    "version": "4.2.43",
+    "bones": 8,
+    "measure": "last_key",
+    "clips": {
+      "dimmed": {
+        "seconds": 0.6667,
+        "bones": [],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "fade_in": {
+        "seconds": 0.6667,
+        "bones": [],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "fade_out": {
+        "seconds": 0.6667,
+        "bones": [],
+        "slots": [
+          "image (5)",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal_Dim": {
+        "seconds": 0.8333,
+        "bones": [
+          "blast"
+        ],
+        "slots": [
+          "1",
+          "2",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "reveal_normal": {
+        "seconds": 0.5667,
+        "bones": [
+          "blast"
+        ],
+        "slots": [
+          "1",
+          "2",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "wild_text",
+          "ticket_main",
+          "number",
+          "wild_bg_1"
+        ],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_bg_3",
+          "wild_text",
+          "wild_text2",
+          "_1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win_multiplier": {
+        "seconds": 0.6667,
+        "bones": [
+          "number"
+        ],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/TommyFeature/sym_a.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 0.9667,
+        "bones": [
+          "letter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "letter",
+          "frame",
+          "letter_container"
+        ],
+        "slots": [
+          "frame_shine",
+          "glow",
+          "letter_shine"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/TommyFeature/sym_f.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 0.9667,
+        "bones": [
+          "letter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "letter",
+          "frame",
+          "letter_container"
+        ],
+        "slots": [
+          "frame_shine",
+          "glow",
+          "letter_shine"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/TommyFeature/sym_h.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 0.9667,
+        "bones": [
+          "letter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "letter",
+          "frame",
+          "letter_container"
+        ],
+        "slots": [
+          "frame_shine",
+          "glow",
+          "letter_shine"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/TommyFeature/sym_l.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 0.9667,
+        "bones": [
+          "letter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "letter",
+          "frame",
+          "letter_container"
+        ],
+        "slots": [
+          "frame_shine",
+          "glow",
+          "letter_shine"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/TommyFeature/sym_s.json": {
+    "version": "4.2.43",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "landing": {
+        "seconds": 0.9667,
+        "bones": [
+          "letter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 2,
+        "bones": [
+          "letter",
+          "frame",
+          "letter_container"
+        ],
+        "slots": [
+          "frame_shine",
+          "glow",
+          "letter_shine"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://butter.live.engine.io/coasters/v75/spine/WinPopup/win_popups.json": {
+    "version": "4.2.43",
+    "bones": 192,
+    "measure": "last_key",
+    "clips": {
+      "big_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_69",
+          "max_coins_71",
+          "max_coins_72",
+          "max_coins_74",
+          "max_coins_75",
+          "max_coins_76",
+          "max_coins_77",
+          "max_coins_78",
+          "max_coins_79",
+          "max_coins_80",
+          "max_coins_83",
+          "max_coins_81",
+          "max_coins_82",
+          "max_coins_84",
+          "max_coins_73",
+          "max_coins_70",
+          "icecream_bigwin",
+          "big_bear",
+          "big_container",
+          "big_win_text",
+          "$2504",
+          "big_bear3",
+          "vfx"
+        ],
+        "slots": [
+          "$2504",
+          "big_bear",
+          "big_container",
+          "big_win_text",
+          "gradient",
+          "icecream_bigwin",
+          "light",
+          "light2",
+          "max_coins_69",
+          "max_coins_70",
+          "max_coins_71",
+          "max_coins_72",
+          "max_coins_73",
+          "max_coins_74",
+          "max_coins_75",
+          "max_coins_76",
+          "max_coins_77",
+          "max_coins_78",
+          "max_coins_79",
+          "max_coins_80",
+          "max_coins_81",
+          "max_coins_82",
+          "max_coins_83",
+          "max_coins_84",
+          "mega_win_text2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "big_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_69",
+          "max_coins_71",
+          "max_coins_72",
+          "max_coins_74",
+          "max_coins_75",
+          "max_coins_76",
+          "max_coins_77",
+          "max_coins_78",
+          "max_coins_79",
+          "max_coins_80",
+          "max_coins_83",
+          "max_coins_81",
+          "max_coins_82",
+          "max_coins_84",
+          "max_coins_73",
+          "max_coins_70",
+          "icecream_bigwin",
+          "big_bear",
+          "big_container",
+          "big_win_text",
+          "$2504",
+          "big_bear2",
+          "big_bear6",
+          "big_bear7",
+          "big_bear3",
+          "big_bear8",
+          "big_bear9",
+          "big_bear5",
+          "big_bear4"
+        ],
+        "slots": [
+          "$2504",
+          "big_bear",
+          "big_container",
+          "big_container2",
+          "big_win_text",
+          "big_win_text2",
+          "gradient",
+          "icecream_bigwin",
+          "light",
+          "light2",
+          "max_coins_69",
+          "max_coins_70",
+          "max_coins_71",
+          "max_coins_72",
+          "max_coins_73",
+          "max_coins_74",
+          "max_coins_75",
+          "max_coins_76",
+          "max_coins_77",
+          "max_coins_78",
+          "max_coins_79",
+          "max_coins_80",
+          "max_coins_81",
+          "max_coins_82",
+          "max_coins_83",
+          "max_coins_84",
+          "mega_win_text2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "big_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "sparks",
+          "sparks2",
+          "big_win",
+          "vfx"
+        ],
+        "slots": [
+          "$2504",
+          "big_bear",
+          "big_container",
+          "big_win_text",
+          "big_win_text2",
+          "gradient",
+          "icecream_bigwin",
+          "light",
+          "light2",
+          "max_coins_69",
+          "max_coins_70",
+          "max_coins_71",
+          "max_coins_72",
+          "max_coins_73",
+          "max_coins_74",
+          "max_coins_75",
+          "max_coins_76",
+          "max_coins_77",
+          "max_coins_78",
+          "max_coins_79",
+          "max_coins_80",
+          "max_coins_81",
+          "max_coins_82",
+          "max_coins_83",
+          "max_coins_84",
+          "mega_win_text2",
+          "sparks",
+          "sparks2"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "epic_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "max_coins_43",
+          "max_coins_44",
+          "max_coins_53",
+          "max_coins_34",
+          "max_coins_56",
+          "max_coins_54",
+          "max_coins_55",
+          "max_popcorn2",
+          "max_coins_45",
+          "max_coins_39",
+          "max_coins_37",
+          "max_coins_36",
+          "max_coins_35",
+          "max_coins_40",
+          "max_cotton_candy2",
+          "epic_bear",
+          "max_coins_29",
+          "max_lolly2",
+          "max_coins_28",
+          "max_coins_27",
+          "max_money14",
+          "max_money21",
+          "max_money12",
+          "max_money11",
+          "epic_container",
+          "epic_win_text",
+          "$2501",
+          "vfx",
+          "gradient",
+          "light",
+          "light2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "slots": [
+          "$2501",
+          "epic_bear",
+          "epic_container",
+          "epic_win_text",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_27",
+          "max_coins_28",
+          "max_coins_29",
+          "max_coins_34",
+          "max_coins_35",
+          "max_coins_36",
+          "max_coins_37",
+          "max_coins_39",
+          "max_coins_40",
+          "max_coins_43",
+          "max_coins_44",
+          "max_coins_45",
+          "max_coins_53",
+          "max_coins_54",
+          "max_coins_55",
+          "max_coins_56",
+          "max_cotton_candy2",
+          "max_lolly2",
+          "max_money11",
+          "max_money12",
+          "max_money14",
+          "max_money21",
+          "max_popcorn2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "epic_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_43",
+          "max_coins_44",
+          "max_coins_53",
+          "max_coins_34",
+          "max_coins_56",
+          "max_coins_54",
+          "max_coins_55",
+          "max_popcorn2",
+          "max_coins_45",
+          "max_coins_39",
+          "max_coins_37",
+          "max_coins_36",
+          "max_coins_35",
+          "max_coins_40",
+          "max_cotton_candy2",
+          "epic_bear",
+          "max_coins_29",
+          "max_lolly2",
+          "max_coins_28",
+          "max_coins_27",
+          "max_money14",
+          "max_money21",
+          "max_money12",
+          "max_money11",
+          "epic_container",
+          "epic_win_text",
+          "$2501",
+          "epic_bear8",
+          "epic_bear7",
+          "epic_bear3",
+          "epic_bear6",
+          "epic_bear5",
+          "epic_bear4"
+        ],
+        "slots": [
+          "$2501",
+          "epic_bear",
+          "epic_container",
+          "epic_container2",
+          "epic_win_text",
+          "epic_win_text2",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_27",
+          "max_coins_28",
+          "max_coins_29",
+          "max_coins_34",
+          "max_coins_35",
+          "max_coins_36",
+          "max_coins_37",
+          "max_coins_39",
+          "max_coins_40",
+          "max_coins_43",
+          "max_coins_44",
+          "max_coins_45",
+          "max_coins_53",
+          "max_coins_54",
+          "max_coins_55",
+          "max_coins_56",
+          "max_cotton_candy2",
+          "max_lolly2",
+          "max_money11",
+          "max_money12",
+          "max_money14",
+          "max_money21",
+          "max_popcorn2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "epic_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "vfx",
+          "sparks",
+          "sparks2",
+          "epic_win"
+        ],
+        "slots": [
+          "$2501",
+          "epic_bear",
+          "epic_container",
+          "epic_win_text",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_27",
+          "max_coins_28",
+          "max_coins_29",
+          "max_coins_34",
+          "max_coins_35",
+          "max_coins_36",
+          "max_coins_37",
+          "max_coins_39",
+          "max_coins_40",
+          "max_coins_43",
+          "max_coins_44",
+          "max_coins_45",
+          "max_coins_53",
+          "max_coins_54",
+          "max_coins_55",
+          "max_coins_56",
+          "max_cotton_candy2",
+          "max_lolly2",
+          "max_money11",
+          "max_money12",
+          "max_money14",
+          "max_money21",
+          "max_popcorn2",
+          "sparks",
+          "sparks2"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "max_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "max_container",
+          "max_coins_8",
+          "max_coins_14",
+          "max_coins_16",
+          "max_coins_17",
+          "max_coins_18",
+          "max_coins_10",
+          "max_coins_19",
+          "max_coins_20",
+          "max_coins_12",
+          "max_coins_13",
+          "max_icecream",
+          "max_coins_11",
+          "max_coins_15",
+          "max_coins_9",
+          "max_popcorn",
+          "max_coins_23",
+          "max_coins_21",
+          "max_coins_24",
+          "max_coins_25",
+          "max_coins_26",
+          "max_coins_22",
+          "max_cotton_candy",
+          "max_lolly",
+          "max_money",
+          "max_money4",
+          "max_money5",
+          "max_money6",
+          "max_money7",
+          "max_money8",
+          "max_money9",
+          "max_money10",
+          "max_coins_1",
+          "max_coins_7",
+          "max_coins_4",
+          "max_coins_2",
+          "max_coins_6",
+          "max_coins_3",
+          "max_coins_5",
+          "max_hotdog",
+          "max_money2",
+          "max_money3",
+          "max_bear",
+          "gold_dimma_2",
+          "gold_dimma_3",
+          "max_win_text",
+          "$2500",
+          "gradient",
+          "light",
+          "light2",
+          "sparks",
+          "sparks2",
+          "vfx",
+          "mega_win_text",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "slots": [
+          "$2500",
+          "gold_dimma_2",
+          "gold_dimma_3",
+          "gradient",
+          "light",
+          "light2",
+          "max_bear",
+          "max_coins_1",
+          "max_coins_2",
+          "max_coins_3",
+          "max_coins_4",
+          "max_coins_5",
+          "max_coins_6",
+          "max_coins_7",
+          "max_coins_8",
+          "max_coins_9",
+          "max_coins_10",
+          "max_coins_11",
+          "max_coins_12",
+          "max_coins_13",
+          "max_coins_14",
+          "max_coins_15",
+          "max_coins_16",
+          "max_coins_17",
+          "max_coins_18",
+          "max_coins_19",
+          "max_coins_20",
+          "max_coins_21",
+          "max_coins_22",
+          "max_coins_23",
+          "max_coins_24",
+          "max_coins_25",
+          "max_coins_26",
+          "max_container",
+          "max_cotton_candy",
+          "max_hotdog",
+          "max_icecream",
+          "max_lolly",
+          "max_money",
+          "max_money2",
+          "max_money3",
+          "max_money4",
+          "max_money5",
+          "max_money6",
+          "max_money7",
+          "max_money8",
+          "max_money9",
+          "max_money10",
+          "max_popcorn",
+          "max_win_text",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "max_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "max_container",
+          "max_coins_8",
+          "max_coins_14",
+          "max_coins_16",
+          "max_coins_17",
+          "max_coins_18",
+          "max_coins_10",
+          "max_coins_19",
+          "max_coins_20",
+          "max_coins_12",
+          "max_coins_13",
+          "max_icecream",
+          "max_coins_11",
+          "max_coins_15",
+          "max_coins_9",
+          "max_popcorn",
+          "max_coins_23",
+          "max_coins_21",
+          "max_coins_24",
+          "max_coins_25",
+          "max_coins_26",
+          "max_coins_22",
+          "max_cotton_candy",
+          "max_lolly",
+          "max_money",
+          "max_money4",
+          "max_money5",
+          "max_money6",
+          "max_money7",
+          "max_money8",
+          "max_money9",
+          "max_money10",
+          "max_coins_1",
+          "max_coins_7",
+          "max_coins_4",
+          "max_coins_2",
+          "max_coins_6",
+          "max_coins_3",
+          "max_coins_5",
+          "max_hotdog",
+          "max_money2",
+          "max_money3",
+          "max_bear",
+          "gold_dimma_2",
+          "gold_dimma_3",
+          "max_win_text",
+          "$2500",
+          "max_bear3",
+          "max_bear4",
+          "max_bear5",
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_bear7",
+          "max_bear8"
+        ],
+        "slots": [
+          "$2500",
+          "gold_dimma_2",
+          "gold_dimma_3",
+          "gradient",
+          "light",
+          "light2",
+          "max_bear",
+          "max_coins_1",
+          "max_coins_2",
+          "max_coins_3",
+          "max_coins_4",
+          "max_coins_5",
+          "max_coins_6",
+          "max_coins_7",
+          "max_coins_8",
+          "max_coins_9",
+          "max_coins_10",
+          "max_coins_11",
+          "max_coins_12",
+          "max_coins_13",
+          "max_coins_14",
+          "max_coins_15",
+          "max_coins_16",
+          "max_coins_17",
+          "max_coins_18",
+          "max_coins_19",
+          "max_coins_20",
+          "max_coins_21",
+          "max_coins_22",
+          "max_coins_23",
+          "max_coins_24",
+          "max_coins_25",
+          "max_coins_26",
+          "max_container",
+          "max_container2",
+          "max_cotton_candy",
+          "max_hotdog",
+          "max_icecream",
+          "max_lolly",
+          "max_money",
+          "max_money2",
+          "max_money3",
+          "max_money4",
+          "max_money5",
+          "max_money6",
+          "max_money7",
+          "max_money8",
+          "max_money9",
+          "max_money10",
+          "max_popcorn",
+          "max_win_text",
+          "max_win_text2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "max_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "max_win",
+          "sparks",
+          "sparks2",
+          "vfx"
+        ],
+        "slots": [
+          "$2500",
+          "gold_dimma_2",
+          "gold_dimma_3",
+          "gradient",
+          "light",
+          "light2",
+          "max_bear",
+          "max_coins_1",
+          "max_coins_2",
+          "max_coins_3",
+          "max_coins_4",
+          "max_coins_5",
+          "max_coins_6",
+          "max_coins_7",
+          "max_coins_8",
+          "max_coins_9",
+          "max_coins_10",
+          "max_coins_11",
+          "max_coins_12",
+          "max_coins_13",
+          "max_coins_14",
+          "max_coins_15",
+          "max_coins_16",
+          "max_coins_17",
+          "max_coins_18",
+          "max_coins_19",
+          "max_coins_20",
+          "max_coins_21",
+          "max_coins_22",
+          "max_coins_23",
+          "max_coins_24",
+          "max_coins_25",
+          "max_coins_26",
+          "max_container",
+          "max_cotton_candy",
+          "max_hotdog",
+          "max_icecream",
+          "max_lolly",
+          "max_money",
+          "max_money2",
+          "max_money3",
+          "max_money4",
+          "max_money5",
+          "max_money6",
+          "max_money7",
+          "max_money8",
+          "max_money9",
+          "max_money10",
+          "max_popcorn",
+          "max_win_text",
+          "sparks",
+          "sparks2"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "mega_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_30",
+          "max_coins_31",
+          "max_coins_32",
+          "max_coins_33",
+          "max_coins_38",
+          "max_coins_41",
+          "max_coins_42",
+          "max_coins_46",
+          "max_coins_49",
+          "max_coins_50",
+          "max_coins_51",
+          "max_coins_52",
+          "max_coins_47",
+          "max_coins_48",
+          "max_popcorn3",
+          "mega_bear",
+          "max_cotton_candy3",
+          "max_icecream2",
+          "max_hotdog2",
+          "mega_container",
+          "mega_win_text",
+          "$2502",
+          "max_coins_53",
+          "vfx",
+          "mega_bear3",
+          "mega_bear9",
+          "mega_bear7"
+        ],
+        "slots": [
+          "$2502",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_30",
+          "max_coins_31",
+          "max_coins_32",
+          "max_coins_33",
+          "max_coins_38",
+          "max_coins_41",
+          "max_coins_42",
+          "max_coins_46",
+          "max_coins_47",
+          "max_coins_48",
+          "max_coins_49",
+          "max_coins_50",
+          "max_coins_51",
+          "max_coins_52",
+          "max_cotton_candy3",
+          "max_hotdog2",
+          "max_icecream2",
+          "max_popcorn3",
+          "mega_bear",
+          "mega_container",
+          "mega_win_text",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "mega_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_30",
+          "max_coins_31",
+          "max_coins_32",
+          "max_coins_33",
+          "max_coins_38",
+          "max_coins_41",
+          "max_coins_42",
+          "max_coins_46",
+          "max_coins_49",
+          "max_coins_50",
+          "max_coins_51",
+          "max_coins_52",
+          "max_coins_47",
+          "max_coins_48",
+          "max_popcorn3",
+          "mega_bear",
+          "max_cotton_candy3",
+          "max_icecream2",
+          "max_hotdog2",
+          "mega_container",
+          "mega_win_text",
+          "$2502",
+          "mega_bear7",
+          "mega_bear8",
+          "mega_bear9",
+          "mega_bear10",
+          "mega_bear4",
+          "mega_bear5",
+          "mega_bear6",
+          "mega_bear3"
+        ],
+        "slots": [
+          "$2502",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_30",
+          "max_coins_31",
+          "max_coins_32",
+          "max_coins_33",
+          "max_coins_38",
+          "max_coins_41",
+          "max_coins_42",
+          "max_coins_46",
+          "max_coins_47",
+          "max_coins_48",
+          "max_coins_49",
+          "max_coins_50",
+          "max_coins_51",
+          "max_coins_52",
+          "max_cotton_candy3",
+          "max_hotdog2",
+          "max_icecream2",
+          "max_popcorn3",
+          "mega_bear",
+          "mega_container",
+          "mega_container2",
+          "mega_win_text",
+          "mega_win_text2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "mega_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "sparks",
+          "sparks2",
+          "mega_win",
+          "vfx"
+        ],
+        "slots": [
+          "$2502",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_30",
+          "max_coins_31",
+          "max_coins_32",
+          "max_coins_33",
+          "max_coins_38",
+          "max_coins_41",
+          "max_coins_42",
+          "max_coins_46",
+          "max_coins_47",
+          "max_coins_48",
+          "max_coins_49",
+          "max_coins_50",
+          "max_coins_51",
+          "max_coins_52",
+          "max_cotton_candy3",
+          "max_hotdog2",
+          "max_icecream2",
+          "max_popcorn3",
+          "mega_bear",
+          "mega_container",
+          "mega_win_text",
+          "sparks",
+          "sparks2"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_win_intro": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_57",
+          "max_coins_58",
+          "max_coins_61",
+          "max_coins_62",
+          "max_coins_63",
+          "max_coins_64",
+          "max_coins_65",
+          "max_coins_66",
+          "max_coins_67",
+          "max_coins_68",
+          "max_coins_59",
+          "max_coins_60",
+          "max_popcorn4",
+          "max_cotton_candy4",
+          "super_container",
+          "super_bear",
+          "super_text",
+          "$2503",
+          "vfx",
+          "super_bear3"
+        ],
+        "slots": [
+          "$2503",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_57",
+          "max_coins_58",
+          "max_coins_59",
+          "max_coins_60",
+          "max_coins_61",
+          "max_coins_62",
+          "max_coins_63",
+          "max_coins_64",
+          "max_coins_65",
+          "max_coins_66",
+          "max_coins_67",
+          "max_coins_68",
+          "max_cotton_candy4",
+          "max_popcorn4",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "super_bear",
+          "super_container",
+          "super_text"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_win_loop": {
+        "seconds": 2,
+        "bones": [
+          "gradient",
+          "light",
+          "sparks",
+          "light2",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "max_coins_57",
+          "max_coins_58",
+          "max_coins_61",
+          "max_coins_62",
+          "max_coins_63",
+          "max_coins_64",
+          "max_coins_65",
+          "max_coins_66",
+          "max_coins_67",
+          "max_coins_68",
+          "max_coins_59",
+          "max_coins_60",
+          "max_popcorn4",
+          "max_cotton_candy4",
+          "super_container",
+          "super_bear",
+          "super_text",
+          "$2503",
+          "super_bear3",
+          "super_bear7",
+          "super_bear8",
+          "super_bear9",
+          "super_bear10",
+          "super_bear4",
+          "super_bear6",
+          "super_bear5"
+        ],
+        "slots": [
+          "$2503",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_57",
+          "max_coins_58",
+          "max_coins_59",
+          "max_coins_60",
+          "max_coins_61",
+          "max_coins_62",
+          "max_coins_63",
+          "max_coins_64",
+          "max_coins_65",
+          "max_coins_66",
+          "max_coins_67",
+          "max_coins_68",
+          "max_cotton_candy4",
+          "max_popcorn4",
+          "mega_win_text2",
+          "sparks",
+          "sparks2",
+          "sparks3",
+          "sparks4",
+          "sparks5",
+          "sparks6",
+          "super_bear",
+          "super_container",
+          "super_container2",
+          "super_text",
+          "super_text2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "super_win_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "sparks",
+          "sparks2",
+          "super_win",
+          "vfx"
+        ],
+        "slots": [
+          "$2503",
+          "gradient",
+          "light",
+          "light2",
+          "max_coins_57",
+          "max_coins_58",
+          "max_coins_59",
+          "max_coins_60",
+          "max_coins_61",
+          "max_coins_62",
+          "max_coins_63",
+          "max_coins_64",
+          "max_coins_65",
+          "max_coins_66",
+          "max_coins_67",
+          "max_coins_68",
+          "max_cotton_candy4",
+          "max_popcorn4",
+          "sparks",
+          "sparks2",
+          "super_bear",
+          "super_container",
+          "super_text"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  }
+}

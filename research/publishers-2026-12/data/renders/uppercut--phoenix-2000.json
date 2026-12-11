@@ -1,0 +1,19 @@
+{
+  "game": "uppercut/phoenix-2000",
+  "source": "https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_phoenix.skel",
+  "atlas": "https://uppercut.live.engine.io/phoenix-2000/v3/assets/hd/p2_phoenix.atlas",
+  "version": "4.3.26",
+  "clip": "launch",
+  "duration": 0.3009999990463257,
+  "fps": 60,
+  "samples": 20,
+  "speed": [
+    1,
+    0.125
+  ],
+  "resourcesMax": [
+    33.7,
+    79.9,
+    2
+  ]
+}

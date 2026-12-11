@@ -1,0 +1,657 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Candy Dash 2 · razbor200</title><link rel="stylesheet" href="../reader.css"></head><body><header class="mast"><a href="../index.html"><b>RAZBOR<span>200</span></b></a><nav><a href="../index.html">Каталог</a><a href="../motion-study.html">Приёмы движения</a><a href="../method.html">Методика</a></nav></header><main class="layout"><article><p><a href="../publishers/paperclip.html">← Paperclip Gaming</a> · <a href="../index.html">Все издатели</a></p>
+<h1>Candy Dash 2</h1>
+<p><strong>Paperclip Gaming</strong> · №2 среди слотов издателя · №14 в общей таблице Engine по обороту.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th style="text-align:right">Оборот, USD</th>
+<th style="text-align:right">Ставки</th>
+<th style="text-align:right">Игроки</th>
+<th style="text-align:right">Ставка в среднем, USD</th>
+<th style="text-align:right">RTP, поле facts</th>
+<th style="text-align:right">maxWin, поле facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">26 282 445</td>
+<td style="text-align:right">7 598 347</td>
+<td style="text-align:right">27 652</td>
+<td style="text-align:right">3.46</td>
+<td style="text-align:right">96.00 %</td>
+<td style="text-align:right">50000×</td>
+</tr>
+</tbody>
+</table></div>
+<p>Окно 11 ноября — 10 декабря 2026 года, UTC. Доля игры в обороте издателя 10,2 %. За предшествующее окно оборот составил 21 537 080 USD, изменение 22,0 %. <a href="../data/games/paperclip/candy-dash-2.json">Снимок карточки</a> · <a href="https://studio.engine.io/insights/games/paperclip/candy-dash-2?range=30d">Engine Insights</a> · <a href="https://affiliate.engine.io/v1/game/url/studio/paperclip/candy-dash-2">Демо</a></p>
+<p>Разбор сцен опирается на конкретные сборки из предыдущего атласа. Его рыночный срез охватывал 5 ноября — 4 декабря. Версии и типы свидетельств указаны у наблюдений. <a href="https://github.com/Mentosha/razbor200/blob/4853f96/catalog/cards/011-candy-dash-2.md">Исходное досье razbor200</a></p>
+<h2 id="s1">Эпизод для просмотра</h2>
+<p>Ряд мелких чисел остаётся виден в затемнённых клетках. Затем отдельная группа справа становится ярче, а после заполнения возвращаются насыщенные конфеты по всему полю. Даже пустая клетка способна передавать накопленное состояние.</p>
+<p><figure class="video"><video preload="none" controls playsinline poster="../media/paperclip/candy-dash-2/episode.jpg" aria-label="Посмотреть фрагмент"><source src="../media/paperclip/candy-dash-2/episode.mp4"></video><figcaption><a href="../media/paperclip/candy-dash-2/episode.mp4">Посмотреть фрагмент</a></figcaption></figure></p>
+<p>Фрагмент исходной записи с отметки 42,14 с. Открытие и просмотр повтора · видео без звука. <a href="https://github.com/Mentosha/razbor200/releases/download/atlas-2026-12-v1/67da8feaf2084b684e9a.webm">Полная запись в релизе</a></p>
+<h2 id="s2">Статический разбор клиента</h2>
+<p><a href="../data/rea/paperclip--candy-dash-2.json">Артефакты, SHA-256 и результаты</a></p>
+<p>Выбранный риг <strong>cr_background.skel</strong> · Spine 4.3.23 · костей 20 · анимаций 11. Приведены длительности файлов при 1×. <a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_background.skel">Файл сборки</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Клип</th>
+<th style="text-align:right">Длительность, с</th>
+<th>Каналы</th>
+<th>Метки событий</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bonus_exit_intro</code></td>
+<td style="text-align:right">1.16667</td>
+<td>RGBA, RGB, Scale</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>bonus_enter_intro</code></td>
+<td style="text-align:right">1.16667</td>
+<td>RGB, Scale</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>idle</code></td>
+<td style="text-align:right">6.1</td>
+<td>Alpha, Attachment, TranslateX, TranslateY</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>bonus_enter_outro</code></td>
+<td style="text-align:right">0.76667</td>
+<td>RGBA, RGB, Alpha, Scale</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>bonus_exit_outro</code></td>
+<td style="text-align:right">0.76667</td>
+<td>RGBA, RGB, Alpha, Scale</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>candy_idle</code></td>
+<td style="text-align:right">85.8</td>
+<td>Attachment, Scale</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>bonus_exit_idle</code></td>
+<td style="text-align:right">0</td>
+<td>RGBA, RGB, Scale</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s3">Рисовка и читаемость · Плоская заливка, Объём и блики</h2>
+<p><em>Опубликованный кадр · архив razbor200</em></p>
+<p>Мелкие сладости расставлены на чёрном прямоугольнике с тонкой светлой рамой. У отдельной конфеты видны края обёртки, у коробки — полоски и бант. За полем радуга и сладкие горы нарочно мягкие и крупные по сравнению с чёткими иконками.</p>
+<p><a href="https://bonustiime.com/slots/all-slots/candy-dash-2/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/766ec1a6db.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/766ec1a6db.jpg" alt="Игровое поле · опубликованный экран"></a></p>
+<p>Игровое поле · опубликованный экран</p>
+<h2 id="s4">Множитель сегодняшнего кластера и следующего</h2>
+<p><em>Справка · архив razbor200</em></p>
+<p>На 7×7 оплачивается связная по сторонам группа от пяти. Стоимость группы умножается на сумму коэффициентов её позиций. После выплаты пустая позиция получает ×2, старая удваивается до ×4 096. Символ с усилением при участии в группе взрывает зону 3×3.</p>
+<p><a href="https://studio.engine.io/insights/games/paperclip/candy-dash-2?range=30d">Источник</a></p>
+<h2 id="s5">Режимы и условия</h2>
+<p><em>Справка · архив razbor200</em></p>
+<p>Ante 3× и 6×. Special, Super, Epic, Mystery и Mystery Royale лежат в диапазоне 100–1 000×. В бесплатных играх множители закреплены.</p>
+<p><a href="https://studio.engine.io/insights/games/paperclip/candy-dash-2?range=30d">Источник</a></p>
+<h2 id="s6">Проверка для своего прототипа</h2>
+<p><em>Гипотеза · архив razbor200</em></p>
+<p>Разведите во времени сумму коэффициентов для текущей группы и появление новых значений. Проверьте на двух пересекающихся кластерах.</p>
+<h2 id="s7">Подарки остаются яркими, пока вся остальная доска гаснет</h2>
+<p><em>Серия кадров · архив razbor200</em></p>
+<p>На втором кадре после подтверждения режима выделяются три коробки с разноцветными лентами. За ними проявились приглушённые клетки, правая часть доски ещё пуста. Затем видна полностью заполненная сетка. На последнем кадре пять коробок увеличены поверх своих клеток, а конфеты и медвежата затемнены. Радужный фон, нижняя панель и белая стрелка не меняют цвет, поэтому акцент остаётся внутри сетки.</p>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/cbf87acb52.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/cbf87acb52.jpg" alt="Три коробки, полная сетка и пять выделенных подарков"></a></p>
+<p>Три коробки, полная сетка и пять выделенных подарков</p>
+<h2 id="s8">Публичный повтор максимального выигрыша · BASE</h2>
+<p><em>Источник повтора · архив razbor200</em></p>
+<p>На карточке Candy Dash 2 кнопка Watch the max win replay вернула прямой адрес официального игрового клиента. Сохранена ссылка на конкретный публичный исход 278437 в режиме BASE, клиент v8, версия математики 1. Кнопка вернула для этого исхода максимум 50 000×. При повторном запросе сайт может выбрать другой исход. Экранные события и их длительность по ответу кнопки не определены.</p>
+<p><a href="https://paperclip.live.stake-engine.com/candy-dash-2/v8/?replay=true&amp;game=019ff3c7-70ac-7201-948e-335b5e39c10d&amp;version=1&amp;mode=BASE&amp;event=278437&amp;currency=USD&amp;amount=1000000&amp;lang=en&amp;device=desktop&amp;social=false&amp;demo=true&amp;rgs_url=rgsd.stake-engine.com">Источник</a></p>
+<h2 id="s9">Пять добавочных вращений доводят Epic-серию до пятнадцати</h2>
+<p><em>Данные повтора · архив razbor200</em></p>
+<p>Шесть стартовых позиций дают 10 вращений Epic. На первом бонусном поле уже записаны множители для 49 клеток и два усилителя. Например, кластер из пяти символов c превращает базовые 0,15 в 144 при множителе 960. Три позиции в середине добавляют пять вращений. На последнем каскаде до ограничения посчитано 121 536, но bonusExit фиксирует 15 сыгранных вращений и 50 000 общей выплаты.</p>
+<p>Итог раунда 278437 — 50 000× базовой ставки.</p>
+<p><a href="https://rgsd.stake-engine.com/bet/replay/019ff3c7-70ac-7201-948e-335b5e39c10d/1/BASE/278437">Источник</a></p>
+<h2 id="s10">Механика опубликованного исхода · пошаговый расчёт</h2>
+<p><em>Данные публичного повтора · архив razbor200</em></p>
+<p>Раунд из официального повтора, режим <code>BASE</code>, версия математики 1, ID исхода 278437. В ответе Engine указан множитель выплаты 50000×. Множитель стоимости режима 1×. В списке состояния 72 событий. Номера ниже обозначают порядок в ответе Engine. Экранный темп исследуется отдельно по записи.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th style="text-align:right">Шаг</th>
+<th>Фаза</th>
+<th>Событие</th>
+<th>Параметры ответа</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">3</td>
+<td>Запуск или шаг бонуса</td>
+<td><code>bonusEnter</code></td>
+<td>тип бонуса = epic, позиций в списке 6</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td>Поле и особые события</td>
+<td><code>tumbleWin</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td>Завершение расчёта</td>
+<td><code>totalWin</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td style="text-align:right">34</td>
+<td>Продление</td>
+<td><code>bonusRetrigger</code></td>
+<td>позиций в списке 3</td>
+</tr>
+<tr>
+<td style="text-align:right">69</td>
+<td>Поле и особые события</td>
+<td><code>cumulativeTumbleWin</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td style="text-align:right">72</td>
+<td>Завершение расчёта</td>
+<td><code>finalWin</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>По порядку первого появления типы событий шли так: <code>s</code> → <code>reveal</code> → <code>bonusEnter</code> → <code>bonusReveal</code> (15×) → <code>tumbleWin</code> (13×) → <code>tumbleBoard</code> (13×) → <code>cumulativeTumbleWin</code> (10×) → <code>totalWin</code> (15×) → <code>bonusRetrigger</code> → <code>bonusExit</code> → <code>finalWin</code>. Полный порядок с повторами, координатами и исходными значениями сохранён в файле. Поля amount и total внутри отдельных событий приведены в единицах этой сборки.</p>
+<p><a href="https://rgsd.stake-engine.com/bet/replay/019ff3c7-70ac-7201-948e-335b5e39c10d/1/BASE/278437">Источник</a></p>
+<h2 id="s11">От пустой клетки до полного поля</h2>
+<p><em>Серия кадров · архив razbor200</em></p>
+<p>Слева за маленькой доской видна радуга, справа снег и конфетные деревья. На исходной раскладке есть обёрнутые коробки и цветные сладости. В спине доска полностью освобождается, но тонкие линии клеток остаются, затем появляется другой набор символов. Большая кнопка справа в той же плоскости, что и узкая строка ставки.</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/10fdd997e1.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/10fdd997e1.jpg" alt="7.11–7.61 с от открытия демо"></a></p>
+<p>7.11–7.61 с от открытия демо</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/e5e102accd.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/e5e102accd.jpg" alt="5.78–5.84 с после команды спина"></a></p>
+<p>5.78–5.84 с после команды спина</p>
+<h2 id="s12">Подарки отмечают выигранную фичу</h2>
+<p><em>Серия кадров · архив razbor200</em></p>
+<p>В меню семь вариантов: верхние карты подписаны Extra Chance, Super Chance, Sugar Blast и Sugar Storm, ниже Candy Bonus, Mystery Bonus и Mystery Royal. В захваченном состоянии фичи всё поле приглушено, пять светлых подарков остаются яркими и выходят выше своих клеток. Над ними ещё нет итоговой карточки с числом FS.</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/1c3833f44a.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/1c3833f44a.jpg" alt="14.67–14.77 с от открытия демо"></a></p>
+<p>14.67–14.77 с от открытия демо</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/4da3bc138e.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/4da3bc138e.jpg" alt="10.50–10.53 с после действия на подтверждении"></a></p>
+<p>10.50–10.53 с после действия на подтверждении</p>
+<h2 id="s13">Расчёт спина · события демораунда</h2>
+<p><em>Журнал демо · архив razbor200</em></p>
+<p>Типы событий в порядке первого появления. Число в скобках — сколько раз тип встретился. Серверный ответ подтверждает состав результата. Кадры и звук служат отдельным свидетельством его показа.</p>
+<ul>
+<li>Ответ 1, нулевая выплата. <code>s</code> → <code>reveal</code> → <code>finalWin</code>.</li>
+<li>Ответ 2, есть выплата. <code>s</code> → <code>reveal</code> → <code>bonusEnter</code> → <code>bonusReveal</code> → <code>tumbleWin</code> → <code>tumbleBoard</code> → <code>cumulativeTumbleWin</code> → <code>totalWin</code> → <code>bonusExit</code> → <code>finalWin</code>.</li>
+</ul>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/">Источник</a></p>
+<h2 id="s14">После команды спина · кадры по времени</h2>
+<p><em>Кадры демо · архив razbor200</em></p>
+<p>В одной серии собраны 4 последовательных снимка из сеанса с подтверждённым демораундом. Метка под каждым снимком показывает начало и конец захвата относительно ввода. Между снимками есть пропуски. По ним можно сопоставить раскладку, акценты и положение суммы.</p>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/5f7dedb28d.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/5f7dedb28d.jpg" alt="После команды спина · последовательность кадров"></a></p>
+<p>После команды спина · последовательность кадров</p>
+<h2 id="s15">После подтверждения режима · кадры по времени</h2>
+<p><em>Кадры демо · архив razbor200</em></p>
+<p>В одной серии собраны 4 последовательных снимка из сеанса с подтверждённым демораундом. Метка под каждым снимком показывает начало и конец захвата относительно ввода. Между снимками есть пропуски. По ним можно сопоставить раскладку, акценты и положение суммы.</p>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/cbf87acb52.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/cbf87acb52.jpg" alt="После подтверждения режима · последовательность кадров"></a></p>
+<p>После подтверждения режима · последовательность кадров</p>
+<h2 id="s16">Рисовка обложки</h2>
+<p><em>Обложка · архив razbor200</em></p>
+<p>Группа мармеладных мишек вокруг одного большого</p>
+<p><a href="https://studio.engine.io/api/asset/image/019ff3c8-dd7d-72de-ace5-0481101f3e7f">Источник</a></p>
+<h2 id="s17">Шесть маленьких подарков становятся одной коробкой с десятью спинами</h2>
+<p><em>Кадры публичного повтора · архив razbor200</em></p>
+<p>В Candy Dash 2 на сетке 7×7 шесть полосатых коробок с золотыми бантами, включая одну в правом нижнем углу. Затем поле исчезает, а в центре тёмной сцены остаётся одна крупная красная коробка. Когда крышка оказывается рядом, из коробки поднимается 10 между YOU WON и EPIC FREE SPINS. После подтверждения пёстрая доска и нижняя панель возвращаются, справа внизу виден счётчик оставшихся спинов.</p>
+<p><a href="https://paperclip.live.stake-engine.com/candy-dash-2/v8/?replay=true&amp;game=019ff3c7-70ac-7201-948e-335b5e39c10d&amp;version=1&amp;mode=BASE&amp;event=278437&amp;currency=USD&amp;amount=1000000&amp;lang=en&amp;device=desktop&amp;social=false&amp;demo=true&amp;rgs_url=rgsd.stake-engine.com">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/e15c98158e.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/e15c98158e.jpg" alt="Кадр повтора · 16,98 с"></a></p>
+<p>Кадр повтора · 16,98 с</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/15a9df22cf.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/15a9df22cf.jpg" alt="Кадр повтора · 37,69 с"></a></p>
+<p>Кадр повтора · 37,69 с</p>
+<h2 id="s18">Два кластера считают параллельно при пяти оставшихся спинах</h2>
+<p><em>Кадры публичного повтора · архив razbor200</em></p>
+<p>На затемнённом поле две отдельные группы обведены тонким цветным контуром: вверху справа — бело-голубые сладости, внизу — группа лаймов. Множители наложены прямо на клетки, включая 1024× на правом краю. После очистки поверх тех же двух областей видны бирюзовые суммы 2,465.96 и 20.59. В крайней правой клетке уже 2048×. Нижние надписи отдельно показывают текущий WIN $3 484.80, TOTAL WIN $144.00 и FREE SPINS 5.</p>
+<p><a href="https://paperclip.live.stake-engine.com/candy-dash-2/v8/?replay=true&amp;game=019ff3c7-70ac-7201-948e-335b5e39c10d&amp;version=1&amp;mode=BASE&amp;event=278437&amp;currency=USD&amp;amount=1000000&amp;lang=en&amp;device=desktop&amp;social=false&amp;demo=true&amp;rgs_url=rgsd.stake-engine.com">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/8723f01ece.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/8723f01ece.jpg" alt="Кадр повтора · 120,20 с"></a></p>
+<p>Кадр повтора · 120,20 с</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/4cd3391503.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/4cd3391503.jpg" alt="Кадр повтора · 125,55 с"></a></p>
+<p>Кадр повтора · 125,55 с</p>
+<h2 id="s19">Для каждой ступени выплаты меняются сладости вокруг цифр</h2>
+<p><em>Кадры публичного повтора · архив razbor200</em></p>
+<p>Во время отчёта о предыдущем выигрыше голубая надпись BIG WIN сопровождается рассыпающимися светлыми рулетами. На зелёной SUPER WIN появляется число 23.88. У фиолетовой MEGA WIN при 46.03 вокруг надписи видны бело-розовые зефирки, у красной EPIC WIN при 54.42 — кусочки торта. Сетка остаётся различима за цветным слоем; число и название занимают одно и то же место.</p>
+<p><a href="https://paperclip.live.stake-engine.com/candy-dash-2/v8/?replay=true&amp;game=019ff3c7-70ac-7201-948e-335b5e39c10d&amp;version=1&amp;mode=BASE&amp;event=278437&amp;currency=USD&amp;amount=1000000&amp;lang=en&amp;device=desktop&amp;social=false&amp;demo=true&amp;rgs_url=rgsd.stake-engine.com">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/18695f8963.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/18695f8963.jpg" alt="Кадр повтора · 60,23 с"></a></p>
+<p>Кадр повтора · 60,23 с</p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/2d6d01b59e.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/2d6d01b59e.jpg" alt="Кадр повтора · 92,33 с"></a></p>
+<p>Кадр повтора · 92,33 с</p>
+<h2 id="s20">Граница видеозаписи повтора · Виден ход игры</h2>
+<p><em>Проверка воспроизведения · архив razbor200</em></p>
+<p>Запись охватывает игровые события этого исхода. Итоговый экран остаётся за пределами подтверждённого фрагмента.</p>
+<p><a href="https://paperclip.live.stake-engine.com/candy-dash-2/v8/?replay=true&amp;game=019ff3c7-70ac-7201-948e-335b5e39c10d&amp;version=1&amp;mode=BASE&amp;event=278437&amp;currency=USD&amp;amount=1000000&amp;lang=en&amp;device=desktop&amp;social=false&amp;demo=true&amp;rgs_url=rgsd.stake-engine.com">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/4cd3391503.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/4cd3391503.jpg" alt="Виден ход игры"></a></p>
+<p>Виден ход игры</p>
+<h2 id="s21">Анимации ригов · кости, слоты скелета и события</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>Файлов ригов в этой версии — 4, именованных клипов — 78. В справочнике доступны анимируемые кости, слоты скелета, каналы и метки событий.</p>
+<p>Выборка из дорожек этой версии. Время события отсчитано от начала клипа. Скорость показа и момент вызова в игре проверяются по записи.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Файл и клип</th>
+<th>Время в сборке</th>
+<th>Что можно проверить на дорожке</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../data/archived-rigs/paperclip--candy-dash-2.json">cr_screens.skel · epicwin</a></td>
+<td>Длительность 7,26667 с</td>
+<td>Метки 0,93333 с — <code>big</code> / 2,43333 с — <code>super</code> / 3,9 с — <code>mega</code> / 5,66667 с — <code>epic</code>. Кости <code>bigwin</code>, <code>bonusp_13</code>, <code>bonusp_14</code>, <code>bonusp_15</code>.</td>
+</tr>
+<tr>
+<td><a href="../data/archived-rigs/paperclip--candy-dash-2.json">cr_symbols.skel · bonus_land</a></td>
+<td>Длительность 0,7 с</td>
+<td>Кости <code>bonus</code>, <code>bonus2</code>, <code>bonus3</code>, <code>bonus4</code>.</td>
+</tr>
+<tr>
+<td><a href="../data/archived-rigs/paperclip--candy-dash-2.json">cr_background.skel · bonus_enter_intro</a></td>
+<td>Длительность 1,16667 с</td>
+<td>Кости <code>bg_cont</code>.</td>
+</tr>
+<tr>
+<td><a href="../data/archived-rigs/paperclip--candy-dash-2.json">cr_reelhouse.skel · bonus_enter_intro</a></td>
+<td>Длительность 0,3 с</td>
+<td>Кости <code>reelhouse</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s22">Опубликованные экраны поля, интерфейса и режимов</h2>
+<p><em>Опубликованный кадр · архив razbor200</em></p>
+<p>Центральная область конфетной сетки обведена золотой границей, внутри видно значение ×16. Знаки подарка остаются в отдельных угловых клетках.</p>
+<p>Семь режимов собраны в два ряда над размытой сеткой. Последняя карточка снизу подписана Royal, а цена и действие остаются под иллюстрацией.</p>
+<p>Скриншоты самой игры, размещённые в сторонней галерее BonusTiime. Дата съёмки, версия, движение между кадрами и звук неизвестны.</p>
+<p><a href="https://bonustiime.com/slots/all-slots/candy-dash-2/">Источник</a></p>
+<h2 id="s23">Игровое поле · опубликованный экран</h2>
+<p><em>Опубликованный кадр · архив razbor200</em></p>
+<p>Опубликованный снимок, независимая галерея. <a href="https://bonustiime.com/wp-content/uploads/2026/08/paperclip-candy-dash-2-slot-game-preview.webp">Оригинал 1</a></p>
+<p><a href="https://bonustiime.com/slots/all-slots/candy-dash-2/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/766ec1a6db.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/766ec1a6db.jpg" alt="Candy Dash 2 · игровое поле"></a></p>
+<p>Candy Dash 2 · игровое поле</p>
+<h2 id="s24">Меню покупки · опубликованный экран</h2>
+<p><em>Опубликованный кадр · архив razbor200</em></p>
+<p>Опубликованный снимок, независимая галерея. <a href="https://bonustiime.com/wp-content/uploads/2026/08/paperclip-candy-dash-2-bonus-buy.webp">Оригинал 1</a></p>
+<p><a href="https://bonustiime.com/slots/all-slots/candy-dash-2/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/c66508f1a0.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/c66508f1a0.jpg" alt="Candy Dash 2 · меню покупки"></a></p>
+<p>Candy Dash 2 · меню покупки</p>
+<h2 id="s25">Заставка · опубликованный экран</h2>
+<p><em>Опубликованный кадр · архив razbor200</em></p>
+<p>Опубликованный снимок, независимая галерея. <a href="https://bonustiime.com/wp-content/uploads/2026/08/paperclip-candy-dash-2-intro-screen.webp">Оригинал 1</a></p>
+<p><a href="https://bonustiime.com/slots/all-slots/candy-dash-2/">Источник</a></p>
+<p><a class="still" href="../media/paperclip/candy-dash-2/2c104f2651.jpg"><img loading="lazy" decoding="async" src="../media/paperclip/candy-dash-2/2c104f2651.jpg" alt="Candy Dash 2 · заставка"></a></p>
+<p>Candy Dash 2 · заставка</p>
+<h2 id="s26">Задний план и оформление поля · ресурсы сборки</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>В перечне ресурсов сборки указаны <code>cr_reelhouse.skel</code>, <code>cr_reelhouse.atlas</code>, <code>cr_background.skel</code>, <code>cr_background.atlas</code>. Это подтверждает состав клиента. Привязка ресурса к показу или вводу проверяется по эпизоду демо.</p>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/index-Bn_Sx2sd.js">Источник</a></p>
+<h2 id="s27">Символы, эффекты и движение · ресурсы сборки</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>В перечне ресурсов сборки указаны <code>cr_symbols.skel</code>, <code>cr_symbols.atlas</code>. Это подтверждает состав клиента. Привязка ресурса к показу или вводу проверяется по эпизоду демо.</p>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/index-Bn_Sx2sd.js">Источник</a></p>
+<h2 id="s28">Звуки и музыка · карта клиента</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>Имена взяты из звуковой карты этой версии. Они позволяют найти дорожки остановки, расчёта или перехода. Синхронность с жестом и слышимая громкость требуют записи.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Группа</th>
+<th>Идентификаторы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Посадка и остановки</td>
+<td><code>cada2_reel_stop_0</code>, <code>cada2_reel_stop_1</code>, <code>cada2_reel_stop_2</code>, <code>cada2_reel_stop_3</code>, <code>cada2_reel_stop_4</code>, <code>cada2_reel_stop_5</code>, <code>cada2_reel_stop_6</code></td>
+</tr>
+<tr>
+<td>Выигрыш и счёт</td>
+<td><code>cada2_backer_win</code>, <code>cada2_fs_win</code>, <code>cada2_totalwin_end</code>, <code>cada2_totalwin_start</code>, <code>cada2_wincap_bigwin</code>, <code>cada2_wincap_end</code>, <code>cada2_wincap_epicwin</code>, <code>cada2_wincap_maxwin</code></td>
+</tr>
+<tr>
+<td>Ожидание</td>
+<td><code>p_anticipation</code></td>
+</tr>
+<tr>
+<td>Бонус</td>
+<td><code>cada2_bgm_bonus_l0</code>, <code>cada2_bgm_bonus_l1</code>, <code>cada2_bgm_bonus_l2</code>, <code>cada2_fs_intro_end</code>, <code>cada2_fs_intro_start</code></td>
+</tr>
+<tr>
+<td>scene</td>
+<td><code>cada2_bgm_base_l0</code>, <code>cada2_bgm_base_l1</code>, <code>cada2_bgm_base_l2</code>, <code>cada2_bgm_bonus_l0</code>, <code>cada2_bgm_bonus_l1</code>, <code>cada2_bgm_bonus_l2</code>, <code>cada2_bgm_fanfare</code></td>
+</tr>
+<tr>
+<td>mechanic</td>
+<td><code>cada2_backer_multiple_2x</code>, <code>cada2_backer_multiple_4x</code>, <code>cada2_backer_multiple_8x</code>, <code>cada2_backer_multiple_royal</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/cd2_sounds.json">Источник</a></p>
+<h2 id="s29">Скелетная анимация · длительности клипов</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>Риг <code>cr_screens.skel</code>, версия формата Spine 4.3.23, костей: 37. Длины клипов считаны из файла. Скорость воспроизведения, смешивание и прерывания меняют экранное время.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Клип</th>
+<th style="text-align:right">Длина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>addfs</td>
+<td style="text-align:right">2.167 с</td>
+</tr>
+<tr>
+<td>bigwin</td>
+<td style="text-align:right">2.333 с</td>
+</tr>
+<tr>
+<td>bonus_enter_idle</td>
+<td style="text-align:right">2.367 с</td>
+</tr>
+<tr>
+<td>bonus_enter_intro</td>
+<td style="text-align:right">1.167 с</td>
+</tr>
+<tr>
+<td>bonus_enter_outro</td>
+<td style="text-align:right">0.400 с</td>
+</tr>
+<tr>
+<td>bonus_epic</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_exit_idle</td>
+<td style="text-align:right">2.367 с</td>
+</tr>
+<tr>
+<td>bonus_exit_intro</td>
+<td style="text-align:right">1.167 с</td>
+</tr>
+<tr>
+<td>bonus_exit_outro</td>
+<td style="text-align:right">0.400 с</td>
+</tr>
+<tr>
+<td>bonus_royal</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_super</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>epicwin</td>
+<td style="text-align:right">7.267 с</td>
+</tr>
+<tr>
+<td>maxwin</td>
+<td style="text-align:right">10.533 с</td>
+</tr>
+<tr>
+<td>megawin</td>
+<td style="text-align:right">5.400 с</td>
+</tr>
+<tr>
+<td>smallwin</td>
+<td style="text-align:right">2.000 с</td>
+</tr>
+<tr>
+<td>superwin</td>
+<td style="text-align:right">4.100 с</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_screens.skel">Источник</a></p>
+<h2 id="s30">Задний план и оформление поля · длительности клипов</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>Риг <code>cr_background.skel</code>, версия формата Spine 4.3.23, костей: 20. Длины клипов считаны из файла. Скорость воспроизведения, смешивание и прерывания меняют экранное время.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Клип</th>
+<th style="text-align:right">Длина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bonus</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_enter_idle</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_enter_intro</td>
+<td style="text-align:right">1.167 с</td>
+</tr>
+<tr>
+<td>bonus_enter_outro</td>
+<td style="text-align:right">0.767 с</td>
+</tr>
+<tr>
+<td>bonus_exit_idle</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_exit_intro</td>
+<td style="text-align:right">1.167 с</td>
+</tr>
+<tr>
+<td>bonus_exit_outro</td>
+<td style="text-align:right">0.767 с</td>
+</tr>
+<tr>
+<td>candy_idle</td>
+<td style="text-align:right">85.800 с</td>
+</tr>
+<tr>
+<td>idle</td>
+<td style="text-align:right">6.100 с</td>
+</tr>
+<tr>
+<td>idle_clouds</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>shake</td>
+<td style="text-align:right">0.267 с</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_background.skel">Источник</a></p>
+<h2 id="s31">Символы, эффекты и движение · длительности клипов</h2>
+<p><em>Настройки клиента · архив razbor200</em></p>
+<p>Риг <code>cr_symbols.skel</code>, версия формата Spine 4.3.23, костей: 68. Длины клипов считаны из файла. Скорость воспроизведения, смешивание и прерывания меняют экранное время.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Клип</th>
+<th style="text-align:right">Длина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bonus_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>bonus_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>bonus_win</td>
+<td style="text-align:right">1.333 с</td>
+</tr>
+<tr>
+<td>dissolve</td>
+<td style="text-align:right">0.400 с</td>
+</tr>
+<tr>
+<td>h1_land</td>
+<td style="text-align:right">1.000 с</td>
+</tr>
+<tr>
+<td>h1_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>h1_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>h2_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>h2_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>h2_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>h3_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>h3_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>h3_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>l1_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>l1_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>l1_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>l2_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>l2_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>l2_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>l3_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>l3_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>l3_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>l4_land</td>
+<td style="text-align:right">0.700 с</td>
+</tr>
+<tr>
+<td>l4_static</td>
+<td style="text-align:right">0.000 с</td>
+</tr>
+<tr>
+<td>l4_win</td>
+<td style="text-align:right">0.667 с</td>
+</tr>
+<tr>
+<td>powerup</td>
+<td style="text-align:right">1.000 с</td>
+</tr>
+<tr>
+<td>powerup_rainbow</td>
+<td style="text-align:right">1.000 с</td>
+</tr>
+<tr>
+<td>powerup_rainbow_idle</td>
+<td style="text-align:right">1.833 с</td>
+</tr>
+<tr>
+<td>spawn_x2</td>
+<td style="text-align:right">0.300 с</td>
+</tr>
+<tr>
+<td>spawn_x4</td>
+<td style="text-align:right">0.300 с</td>
+</tr>
+<tr>
+<td>spawn_x8</td>
+<td style="text-align:right">0.300 с</td>
+</tr>
+<tr>
+<td>spawn_x16</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x32</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x64</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x128</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x256</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x512</td>
+<td style="text-align:right">0.500 с</td>
+</tr>
+<tr>
+<td>spawn_x1024</td>
+<td style="text-align:right">0.567 с</td>
+</tr>
+<tr>
+<td>spawn_x2048</td>
+<td style="text-align:right">0.567 с</td>
+</tr>
+<tr>
+<td>spawn_x4096</td>
+<td style="text-align:right">0.567 с</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://paperclip.live.engine.io/candy-dash-2/v8/assets/cr_symbols.skel">Источник</a></p>
+</article><aside><details class="contents" open><summary>На странице</summary><a href="#s1">Эпизод для просмотра</a><a href="#s2">Статический разбор клиента</a><a href="#s3">Рисовка и читаемость · Плоская заливка, Объём и блики</a><a href="#s4">Множитель сегодняшнего кластера и следующего</a><a href="#s5">Режимы и условия</a><a href="#s6">Проверка для своего прототипа</a><a href="#s7">Подарки остаются яркими, пока вся остальная доска гаснет</a><a href="#s8">Публичный повтор максимального выигрыша · BASE</a><a href="#s9">Пять добавочных вращений доводят Epic-серию до пятнадцати</a><a href="#s10">Механика опубликованного исхода · пошаговый расчёт</a><a href="#s11">От пустой клетки до полного поля</a><a href="#s12">Подарки отмечают выигранную фичу</a><a href="#s13">Расчёт спина · события демораунда</a><a href="#s14">После команды спина · кадры по времени</a><a href="#s15">После подтверждения режима · кадры по времени</a><a href="#s16">Рисовка обложки</a><a href="#s17">Шесть маленьких подарков становятся одной коробкой с десятью спинами</a><a href="#s18">Два кластера считают параллельно при пяти оставшихся спинах</a><a href="#s19">Для каждой ступени выплаты меняются сладости вокруг цифр</a><a href="#s20">Граница видеозаписи повтора · Виден ход игры</a><a href="#s21">Анимации ригов · кости, слоты скелета и события</a><a href="#s22">Опубликованные экраны поля, интерфейса и режимов</a><a href="#s23">Игровое поле · опубликованный экран</a><a href="#s24">Меню покупки · опубликованный экран</a><a href="#s25">Заставка · опубликованный экран</a><a href="#s26">Задний план и оформление поля · ресурсы сборки</a><a href="#s27">Символы, эффекты и движение · ресурсы сборки</a><a href="#s28">Звуки и музыка · карта клиента</a><a href="#s29">Скелетная анимация · длительности клипов</a><a href="#s30">Задний план и оформление поля · длительности клипов</a><a href="#s31">Символы, эффекты и движение · длительности клипов</a></details></aside></main></body></html>

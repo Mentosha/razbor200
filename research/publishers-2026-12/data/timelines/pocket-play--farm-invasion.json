@@ -1,0 +1,141 @@
+[
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_background.skel",
+    "sha256": "5380c99392ae9a3e965b08b85f09d7e7f6ef9a35fdac30ba294b420a0afe7e5e",
+    "version": "4.3.26",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "1_zoom_in": 1.5,
+      "1_zoom_out": 0.96667,
+      "2_base_enter": 0.66667,
+      "2_bonus_enter": 0.66667,
+      "3_shake": 0.26667
+    }
+  },
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_beam.skel",
+    "sha256": "be326414f2ee38cfccb418cc2b835da676b48716a2eede6f086e6862bdb0dad8",
+    "version": "4.3.26",
+    "spine_bones": 4,
+    "clip_duration_s": {
+      "beam_abduct": 1,
+      "beam_in": 0.25,
+      "beam_loop": 0.8,
+      "beam_out": 0.3
+    }
+  },
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_reelhouse.skel",
+    "sha256": "277b452ebef045b31684c9a7a03ed09641fa4c3fcbb4e4660a41b16fc5d1c9d0",
+    "version": "4.3.26",
+    "spine_bones": 50,
+    "clip_duration_s": {
+      "0_particles": 6.12707,
+      "1_mobile": 0,
+      "2_base": 0,
+      "2_bonus": 0,
+      "2_game_enter": 1.63333,
+      "2_game_enter_mobile": 1.63333,
+      "3_push": 0.46667,
+      "3_shake": 0.26667,
+      "3_skip": 0,
+      "3_spin_start": 0.73333,
+      "4_fade": 0
+    }
+  },
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_screens.skel",
+    "sha256": "aacefe3bfc68aa850266b3642ece6a4f4b6c2848b4948f58b3c07400b315c3e8",
+    "version": "4.3.26",
+    "spine_bones": 84,
+    "clip_duration_s": {
+      "bigwin": 2.26667,
+      "bonus_intro": 1.16667,
+      "bonus_outro": 1.63333,
+      "epicwin": 7.13333,
+      "epic_intro": 1.16667,
+      "epic_outro": 1.63333,
+      "maxwin": 8.63333,
+      "megawin": 5.16667,
+      "smallwin": 2.26667,
+      "superwin": 3.7,
+      "super_intro": 1.16667,
+      "super_outro": 1.63333,
+      "totalwin_idle": 2.23333,
+      "totalwin_intro": 1.1,
+      "totalwin_outro": 1.63333,
+      "transition": 1.63333
+    }
+  },
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/pp_coin.skel",
+    "sha256": "0178e7aebceb916322f76e8ca497aafc9e277a712d4ebfc33504d3c85724c8c2",
+    "version": "4.3.08",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "idle": 0.8
+    }
+  },
+  {
+    "source": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_symbols.skel",
+    "sha256": "85de30294d27ae829dddd071a41b822fe608d2073b3640151348029d01cf19c8",
+    "version": "4.3.26",
+    "spine_bones": 75,
+    "clip_duration_s": {
+      "bonus_idle": 2,
+      "bonus_land": 0.6,
+      "bonus_static": 0,
+      "bonus_win": 1.33333,
+      "bonus_win_bonus": 1.33333,
+      "coin_bronze_collect": 0.96667,
+      "coin_bronze_land": 0.5,
+      "coin_bronze_spawn": 1.05,
+      "coin_bronze_static": 0,
+      "coin_bronze_win": 1,
+      "coin_gold_collect": 0.96667,
+      "coin_gold_land": 0.5,
+      "coin_gold_spawn": 1.05,
+      "coin_gold_static": 0,
+      "coin_gold_win": 1,
+      "coin_silver_collect": 0.96667,
+      "coin_silver_land": 0.5,
+      "coin_silver_spawn": 1.05,
+      "coin_silver_static": 0,
+      "coin_silver_win": 1,
+      "dissolve_1x1": 0.73333,
+      "dissolve_value_1x1": 0.73333,
+      "h1_land": 0.5,
+      "h1_static": 0,
+      "h1_win": 0.97,
+      "h2_land": 0.5,
+      "h2_static": 0,
+      "h2_win": 0.97,
+      "h3_land": 0.5,
+      "h3_static": 0,
+      "h3_win": 0.97,
+      "h4_land": 0.5,
+      "h4_static": 0,
+      "h4_win": 0.97,
+      "l1_land": 0.5,
+      "l1_static": 0,
+      "l1_win": 0.96667,
+      "l2_land": 0.5,
+      "l2_static": 0,
+      "l2_win": 0.96667,
+      "l3_land": 0.5,
+      "l3_static": 0,
+      "l3_win": 0.96667,
+      "l4_land": 0.5,
+      "l4_static": 0,
+      "l4_win": 0.96667,
+      "ufo_abduct": 1.25,
+      "ufo_collect": 1.4,
+      "ufo_idle": 2,
+      "ufo_land": 1,
+      "ufo_settle": 0.5,
+      "ufo_static": 0,
+      "ufo_sticky": 1,
+      "ufo_win": 1
+    }
+  }
+]

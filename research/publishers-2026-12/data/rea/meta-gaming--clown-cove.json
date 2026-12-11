@@ -1,0 +1,353 @@
+{
+  "versionUrl": "https://meta-gaming.live.engine.io/clown-cove/v19/",
+  "assets": [
+    {
+      "url": "https://meta-gaming.live.engine.io/clown-cove/v19/images/spine/CHARACTER.json",
+      "path": "meta-gaming/clown-cove/CHARACTER.json",
+      "sha256": "5ddd2db747616c2db8ee1811b7302f2a68d3b3857edd98b6e6139a461ab7e1f6",
+      "bytes": 160520,
+      "occurrenceId": "occ_38e2a1b7133e31d93cb630206e5765c3db6b5095c37ffb1ce20b21114ced43b8"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 63,
+    "slots": 30,
+    "clips": [
+      {
+        "name": "idle3",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 33,
+        "bones": [
+          "ch_body",
+          "ch_body2",
+          "wld_m-chest",
+          "wld_m-neck",
+          "ch-ctrl",
+          "ch_armR",
+          "ch_handR",
+          "ch_forearmR",
+          "ch_armL",
+          "ch_handL",
+          "ch_forearmL",
+          "ch-chest-ctrl",
+          "wld_m-head",
+          "ch_tail",
+          "ch_tail4",
+          "ch_cloth"
+        ],
+        "slots": [
+          "ch_armL",
+          "ch_forearmL",
+          "ch_handL",
+          "ch_handR",
+          "ch_pinkyL"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateY",
+            "target": "ch_body",
+            "keys": 13,
+            "first": 0,
+            "last": 2.6667,
+            "sample": [
+              0,
+              0.2,
+              0.4,
+              0.5667,
+              0.7333,
+              1,
+              1.4,
+              1.7667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_handL",
+            "keys": 11,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.1333,
+              0.3333,
+              0.6,
+              1,
+              1.6,
+              2,
+              2.1333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_body2",
+            "keys": 10,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.2,
+              0.5333,
+              0.8333,
+              1.2333,
+              1.6333,
+              2,
+              2.2333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle2",
+        "seconds": 1.3333,
+        "channels": [
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "ch_body",
+          "ch_body2",
+          "wld_m-chest",
+          "wld_m-neck",
+          "ch-ctrl",
+          "ch_armR",
+          "ch_handR",
+          "ch_forearmR",
+          "ch_armL",
+          "ch_handL",
+          "ch_forearmL",
+          "ch-chest-ctrl",
+          "wld_m-head",
+          "ch_tail",
+          "ch_tail4",
+          "ch_cloth"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "wld_m-ring",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3333,
+            "sample": [
+              0,
+              0.1667,
+              0.4333,
+              0.6667,
+              0.9,
+              1.1333,
+              1.3333
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "ch_body",
+            "keys": 6,
+            "first": 0,
+            "last": 1.3333,
+            "sample": [
+              0,
+              0.1667,
+              0.5,
+              0.8333,
+              1.1667,
+              1.3333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_body2",
+            "keys": 4,
+            "first": 0,
+            "last": 1.3333,
+            "sample": [
+              0,
+              0.3333,
+              0.8,
+              1.3333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 1,
+        "channels": [
+          "Translate",
+          "Rotate",
+          "Scale",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "ch_body",
+          "ch_body2",
+          "wld_m-chest",
+          "wld_m-neck",
+          "ch-ctrl",
+          "ch_armR",
+          "ch_handR",
+          "ch_forearmR",
+          "ch_armL",
+          "ch_handL",
+          "ch_forearmL",
+          "ch-chest-ctrl",
+          "wld_m-head",
+          "ch_tail",
+          "ch_tail4",
+          "ch_cloth"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "ch_handL",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.6,
+              1
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "ch-chest-ctrl",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2667,
+              0.7667,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "wld_m-head",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3333,
+              0.6667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle4",
+        "seconds": 3.8667,
+        "channels": [
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Translate",
+          "DrawOrder"
+        ],
+        "timelineCount": 28,
+        "bones": [
+          "ch_body",
+          "ch_body2",
+          "wld_m-chest",
+          "wld_m-neck",
+          "ch-ctrl",
+          "ch_armR",
+          "ch_handR",
+          "ch_forearmR",
+          "ch_armL",
+          "ch_handL",
+          "ch_forearmL",
+          "wld_m-head",
+          "ch_tail",
+          "ch_tail4",
+          "ch_legR3",
+          "ch_legL3"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateY",
+            "target": "ch_body",
+            "keys": 16,
+            "first": 0,
+            "last": 3.6667,
+            "sample": [
+              0,
+              0.2,
+              0.4333,
+              0.6667,
+              0.9,
+              1.1333,
+              1.3667,
+              1.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_legL3",
+            "keys": 16,
+            "first": 0.2,
+            "last": 3.5333,
+            "sample": [
+              0.2,
+              0.3,
+              0.6667,
+              0.9333,
+              1.0667,
+              1.2,
+              1.4,
+              1.6667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_legR3",
+            "keys": 14,
+            "first": 0.2,
+            "last": 3.6,
+            "sample": [
+              0.2,
+              0.6,
+              0.8667,
+              1.1333,
+              1.4333,
+              1.6667,
+              1.8667,
+              2.0667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "meta-gaming/clown-cove/CHARACTER.json",
+    "sourceUrl": "https://meta-gaming.live.engine.io/clown-cove/v19/images/spine/CHARACTER.json",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,327 @@
+{
+  "versionUrl": "https://meta-gaming.live.engine.io/hidden-pond/v18/",
+  "assets": [
+    {
+      "url": "https://meta-gaming.live.engine.io/hidden-pond/v18/images/spine/CHARACTER.json",
+      "path": "meta-gaming/hidden-pond/CHARACTER.json",
+      "sha256": "cabefd719f2e5658d1685aed8fb59643c4310c7a4106409682fb90494a4ae9ea",
+      "bytes": 129891,
+      "occurrenceId": "occ_4cd515b5a57f0cdc09634b9b1641b37b6950e26fe3cc754b38134a7cfce869a5"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 37,
+    "slots": 31,
+    "clips": [
+      {
+        "name": "shoot",
+        "seconds": 1.6667,
+        "channels": [
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Event"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "ch_pelvis",
+          "ch_scarfU",
+          "ch_capeD",
+          "ch_chest",
+          "ch_body",
+          "ch_legR",
+          "ch_shinR",
+          "ch_shinR2",
+          "ch_legL",
+          "ch_shinL",
+          "ch_shinL2",
+          "ch_sword",
+          "ch_head-ctrl",
+          "ch_pray",
+          "ch_head",
+          "ch_tongue-target"
+        ],
+        "slots": [
+          "ch_head",
+          "ch_head2",
+          "w14_tongue",
+          "ch_eyelidL",
+          "ch_eyelidR",
+          "ch_scarf"
+        ],
+        "events": [
+          {
+            "t": 0.3333,
+            "name": "move"
+          },
+          {
+            "t": 0.5,
+            "name": "reach"
+          },
+          {
+            "t": 0.6667,
+            "name": "return"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "ch_chest",
+            "keys": 7,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.2667,
+              0.3333,
+              0.5667,
+              0.7333,
+              1.2,
+              1.6667
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "ch_pelvis",
+            "keys": 6,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.2667,
+              0.3333,
+              0.5,
+              0.8333,
+              1.6667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_body",
+            "keys": 6,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.2667,
+              0.4,
+              0.8333,
+              1.2667,
+              1.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle2",
+        "seconds": 5,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "Deform"
+        ],
+        "timelineCount": 45,
+        "bones": [
+          "ch_pelvis",
+          "ch_scarfU",
+          "ch_capeD",
+          "ch_chest",
+          "ch_body",
+          "ch_legR",
+          "ch_shinR",
+          "ch_shinR2",
+          "ch_legL",
+          "ch_shinL",
+          "ch_shinL2",
+          "ch_sword",
+          "ch_head-ctrl",
+          "ch_pray",
+          "ch_pupilR",
+          "ch_pupilL"
+        ],
+        "slots": [
+          "1firefly-off",
+          "1firefly-on",
+          "ch_head",
+          "ch_head2",
+          "fx-glow",
+          "w14_tongue",
+          "ch_eyelidL",
+          "ch_eyelidR",
+          "ch_scarf"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "fx-glow",
+            "keys": 13,
+            "first": 0.5,
+            "last": 3.8667,
+            "sample": [
+              0.5,
+              0.6667,
+              1,
+              1.1667,
+              1.5,
+              1.6667,
+              2,
+              2.1667
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "1firefly-off",
+            "keys": 12,
+            "first": 0,
+            "last": 3.7667,
+            "sample": [
+              0,
+              0.5,
+              0.6667,
+              1,
+              1.1667,
+              1.5,
+              1.6667,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "ch_chest",
+            "keys": 11,
+            "first": 1.6667,
+            "last": 5,
+            "sample": [
+              1.6667,
+              1.8,
+              2.0667,
+              2.3333,
+              3.3333,
+              3.6,
+              3.6667,
+              3.9
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 1.6667,
+        "channels": [
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 15,
+        "bones": [
+          "ch_pelvis",
+          "ch_scarfU",
+          "ch_capeD",
+          "ch_chest",
+          "ch_body",
+          "ch_legR",
+          "ch_shinR",
+          "ch_shinR2",
+          "ch_legL",
+          "ch_shinL",
+          "ch_shinL2",
+          "ch_sword",
+          "ch_head-ctrl",
+          "ch_pray"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "ch_pelvis",
+            "keys": 4,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.4,
+              1.2333,
+              1.6667
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "ch_pelvis",
+            "keys": 3,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.8333,
+              1.6667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ch_scarfU",
+            "keys": 3,
+            "first": 0,
+            "last": 1.6667,
+            "sample": [
+              0,
+              0.9,
+              1.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "smoke",
+        "seconds": 1.6,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 3,
+        "bones": [
+          "fx-smoke-slow_00"
+        ],
+        "slots": [
+          "fx-smoke-slow_00"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "fx-smoke-slow_00",
+            "keys": 2,
+            "first": 0,
+            "last": 1.6,
+            "sample": [
+              0,
+              1.6
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "meta-gaming/hidden-pond/CHARACTER.json",
+    "sourceUrl": "https://meta-gaming.live.engine.io/hidden-pond/v18/images/spine/CHARACTER.json",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

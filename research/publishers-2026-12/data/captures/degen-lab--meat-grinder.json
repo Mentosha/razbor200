@@ -1,0 +1,136 @@
+{
+  "key": "degen-lab/meat-grinder",
+  "build": "https://degen-lab.live.engine.io/meat-grinder/v11/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/degen-lab/meat-grinder",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.5,
+      "words": "DEGEN LAB"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.62,
+      "words": "o:Sil'üeatfGVinéer CLICK TO CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 14.97,
+      "words": ""
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 24.47,
+      "words": "FS) ,cwoe"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 33.97,
+      "words": "FSY (FS) A"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 42.88,
+      "words": "Ales woe"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 52.38,
+      "words": ""
+    },
+    {
+      "file": "field.jpg",
+      "t": 59.55,
+      "words": ""
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 68.41,
+      "words": ""
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 75.53,
+      "words": ""
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 83.25,
+      "words": ""
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 92.16,
+      "words": ""
+    },
+    {
+      "file": "settled.jpg",
+      "t": 100.47,
+      "words": ""
+    }
+  ],
+  "rounds": [
+    {
+      "t": 71.41,
+      "payoutMultiplierRaw": 0.72,
+      "events": [
+        "reveal",
+        "winInfo",
+        "setWin",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 13.25,
+      "action": "click",
+      "xy": [
+        367,
+        502
+      ]
+    },
+    {
+      "t": 22.75,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 32.2,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 41.16,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 50.66,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 67.88,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

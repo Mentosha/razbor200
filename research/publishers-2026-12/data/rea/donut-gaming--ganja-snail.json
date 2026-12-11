@@ -1,0 +1,717 @@
+{
+  "versionUrl": "https://donut-gaming.live.engine.io/ganja-snail/v30/",
+  "assets": [
+    {
+      "url": "https://donut-gaming.live.engine.io/ganja-snail/v30/assets/components/character1/character1.skel",
+      "path": "donut-gaming/ganja-snail/character1.skel",
+      "sha256": "2cd21f67cf908eedb0f796991f25bf5489b5d6067962ffa356dddfb9b17f804f",
+      "bytes": 176202,
+      "occurrenceId": "occ_9b51fea694b63f9390cc056b98114a9577a518fa6fc69a65ceda056e151bc197"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 58,
+    "slots": 55,
+    "clips": [
+      {
+        "name": "activate",
+        "seconds": 7.96667,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 86,
+        "bones": [
+          "r hand",
+          "r arm",
+          "r sleeve",
+          "r arm2",
+          "roll thumb2",
+          "sleeve",
+          "lhand",
+          "paper",
+          "roll thumb",
+          "larm",
+          "ganja_pupil2",
+          "ganja_pupil",
+          "ganja_shadow_eye2",
+          "ganja_shadow_eye",
+          "weed",
+          "lhand2"
+        ],
+        "slots": [
+          "clothe2",
+          "flame",
+          "fx smoke",
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_happy2",
+          "ganja_mouth_open",
+          "ganja_tongue",
+          "lhand",
+          "lighter",
+          "paper",
+          "paper2",
+          "r arm hand",
+          "rolled",
+          "roll thumb",
+          "roll thumb2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "lhand",
+            "keys": 27,
+            "first": 0,
+            "last": 7.53333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.8,
+              0.96667,
+              2.13333,
+              2.46667,
+              2.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "larm",
+            "keys": 25,
+            "first": 0,
+            "last": 7.96667,
+            "sample": [
+              0,
+              0.43333,
+              0.8,
+              0.96667,
+              2.13333,
+              2.6,
+              2.93333,
+              2.96667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "ganja_shadow_eye2",
+            "keys": 24,
+            "first": 0,
+            "last": 7.73333,
+            "sample": [
+              0,
+              0.16667,
+              0.3,
+              0.56667,
+              1.33333,
+              2.13333,
+              2.6,
+              2.96667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate2",
+        "seconds": 7.63333,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintMix",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 84,
+        "bones": [
+          "body_top2",
+          "body_top3",
+          "shell",
+          "body_top9",
+          "ganja_hair2",
+          "ganja_hair3",
+          "body_top8",
+          "body_top7",
+          "larm",
+          "lhand",
+          "ganja_shadow_eye",
+          "ganja_shadow_eye2",
+          "ganja_head",
+          "lhand2",
+          "r hand",
+          "r arm"
+        ],
+        "slots": [
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_happy2",
+          "ganja_mouth_open",
+          "ganja_tongue",
+          "lhand",
+          "paper",
+          "paper2",
+          "r arm hand",
+          "rolled",
+          "rolled sep",
+          "roll thumb",
+          "roll thumb2",
+          "toncard",
+          "weed",
+          "ganja_eyelid_1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "body_top3",
+            "keys": 26,
+            "first": 0,
+            "last": 7.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.3,
+              0.6,
+              1.1,
+              1.4,
+              1.66667,
+              2.03333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "ganja_head",
+            "keys": 24,
+            "first": 0,
+            "last": 7.03333,
+            "sample": [
+              0,
+              0.33333,
+              0.96667,
+              1.23333,
+              1.5,
+              2,
+              2.03333,
+              2.96667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "body_top2",
+            "keys": 22,
+            "first": 0,
+            "last": 6.76667,
+            "sample": [
+              0,
+              0.2,
+              0.6,
+              0.96667,
+              1.46667,
+              1.96667,
+              2.6,
+              2.93333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bong",
+        "seconds": 4,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "PhysicsConstraintMix",
+          "Deform",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "timelineCount": 80,
+        "bones": [
+          "r hand",
+          "bong",
+          "r arm",
+          "r arm2",
+          "ganja_mouth_happy",
+          "larm",
+          "lhand",
+          "lighter",
+          "flame",
+          "bong2",
+          "ganja_pupil2",
+          "ganja_pupil",
+          "bong6",
+          "bong5",
+          "bong3",
+          "bong4"
+        ],
+        "slots": [
+          "2",
+          "3",
+          "4",
+          "bong cork",
+          "bong lip",
+          "bong lip2",
+          "flame",
+          "ganja_background_eye_white",
+          "ganja_background_eye_white2",
+          "ganja_eyelid_1",
+          "ganja_eyelid_2",
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_happy2",
+          "ganja_mouth_open",
+          "ganja_shadow_eye"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "flame",
+            "keys": 21,
+            "first": 0,
+            "last": 2.03333,
+            "sample": [
+              0,
+              0.53333,
+              0.56667,
+              0.63333,
+              0.66667,
+              0.7,
+              0.73333,
+              0.8
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "bong6",
+            "keys": 15,
+            "first": 0.83333,
+            "last": 3.66667,
+            "sample": [
+              0.83333,
+              0.86667,
+              0.9,
+              0.96667,
+              1,
+              1.06667,
+              1.1,
+              1.13333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "bong",
+            "keys": 10,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.06667,
+              0.2,
+              2.26667,
+              2.56667,
+              2.86667,
+              3,
+              3.06667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "appear",
+        "seconds": 0.83333,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 59,
+        "bones": [
+          "r hand",
+          "lhand",
+          "larm",
+          "ganja_pupil2",
+          "ganja_pupil",
+          "body_top3",
+          "ganja_hair2",
+          "ganja_head",
+          "shell",
+          "body_top2",
+          "body_top7",
+          "ganja_hair3",
+          "body_top9",
+          "body_top8",
+          "body_top4",
+          "body_top5"
+        ],
+        "slots": [
+          "body_bottom",
+          "body_top",
+          "chain",
+          "chain_weed",
+          "clothe",
+          "clothe2",
+          "ganja_background_eye_white",
+          "ganja_background_eye_white2",
+          "ganja_eyelid_1",
+          "ganja_eyelid_2",
+          "ganja_hair1",
+          "ganja_head",
+          "ganja_left_eyesupport2",
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_happy2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "shell2",
+            "keys": 11,
+            "first": 0,
+            "last": 0.83333,
+            "sample": [
+              0,
+              0.00519,
+              0.14712,
+              0.17077,
+              0.24174,
+              0.3127,
+              0.40732,
+              0.5256
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "shell2",
+            "keys": 8,
+            "first": 0,
+            "last": 0.69119,
+            "sample": [
+              0,
+              0.00519,
+              0.1,
+              0.19443,
+              0.28905,
+              0.33636,
+              0.59657,
+              0.69119
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "body_top2",
+            "keys": 7,
+            "first": 0,
+            "last": 0.83333,
+            "sample": [
+              0,
+              0.50195,
+              0.57291,
+              0.59657,
+              0.62022,
+              0.69119,
+              0.83333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "disappear",
+        "seconds": 1.16667,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 59,
+        "bones": [
+          "r hand",
+          "lhand",
+          "larm",
+          "ganja_pupil2",
+          "ganja_pupil",
+          "body_top3",
+          "ganja_hair2",
+          "ganja_head",
+          "shell",
+          "body_top2",
+          "body_top7",
+          "ganja_hair3",
+          "body_top9",
+          "body_top8",
+          "body_top4",
+          "body_top5"
+        ],
+        "slots": [
+          "body_bottom",
+          "body_top",
+          "chain",
+          "chain_weed",
+          "clothe",
+          "clothe2",
+          "ganja_background_eye_white",
+          "ganja_background_eye_white2",
+          "ganja_eyelid_1",
+          "ganja_eyelid_2",
+          "ganja_hair1",
+          "ganja_head",
+          "ganja_left_eyesupport2",
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_happy2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "shell2",
+            "keys": 10,
+            "first": 0,
+            "last": 1.16667,
+            "sample": [
+              0,
+              0.2,
+              0.33333,
+              0.43333,
+              0.6,
+              0.73333,
+              0.83333,
+              0.93333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "shell2",
+            "keys": 7,
+            "first": 0.2,
+            "last": 1.16667,
+            "sample": [
+              0.2,
+              0.33333,
+              0.7,
+              0.76667,
+              0.9,
+              1.03333,
+              1.16667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "r hand",
+            "keys": 6,
+            "first": 0,
+            "last": 0.73333,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.33333,
+              0.46667,
+              0.73333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bait",
+        "seconds": 2.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintMix",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 50,
+        "bones": [
+          "lhand",
+          "larm",
+          "r hand",
+          "r arm",
+          "r arm2",
+          "lhand2",
+          "sleeve",
+          "drum",
+          "ganja_mouth_open",
+          "ganja_shadow_eye",
+          "ganja_shadow_eye2",
+          "ganja_pupil",
+          "ganja_pupil2",
+          "body_top2",
+          "target",
+          "body_top6"
+        ],
+        "slots": [
+          "drum",
+          "ganja_light_eye",
+          "ganja_light_eye2",
+          "ganja_mouth_open",
+          "r arm hand",
+          "ganja_eyelid_1",
+          "ganja_eyelid_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "drum",
+            "keys": 32,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.04719,
+              0.11798,
+              0.21237,
+              0.23597,
+              0.35395,
+              0.51913,
+              0.56632
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "r arm2",
+            "keys": 28,
+            "first": 0,
+            "last": 2.50127,
+            "sample": [
+              0,
+              0.07079,
+              0.16518,
+              0.23597,
+              0.44834,
+              0.56632,
+              0.58992,
+              0.66071
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "r hand",
+            "keys": 22,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.09439,
+              0.21237,
+              0.44834,
+              0.56632,
+              0.63711,
+              0.80229,
+              0.94387
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 8,
+        "channels": [
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "body_top2",
+          "body_top3",
+          "shell",
+          "body_top9",
+          "ganja_hair2",
+          "ganja_hair3",
+          "body_top8",
+          "body_top7",
+          "larm",
+          "lhand",
+          "ganja_shadow_eye",
+          "ganja_shadow_eye2",
+          "body_top4",
+          "body_top5"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "lhand",
+            "keys": 13,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.06667,
+              0.53333,
+              1.4,
+              2.66667,
+              2.73333,
+              3.2,
+              4.06667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "body_top2",
+            "keys": 10,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.7,
+              2.03333,
+              2.66667,
+              3.36667,
+              4.7,
+              5.33333,
+              6.03333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "body_top3",
+            "keys": 10,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.46667,
+              1.8,
+              2.66667,
+              3.13333,
+              4.46667,
+              5.33333,
+              5.8
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "donut-gaming/ganja-snail/character1.skel",
+    "sourceUrl": "https://donut-gaming.live.engine.io/ganja-snail/v30/assets/components/character1/character1.skel",
+    "clipCount": 7,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

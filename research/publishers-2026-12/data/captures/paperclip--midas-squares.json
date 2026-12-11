@@ -1,0 +1,112 @@
+{
+  "key": "paperclip/midas-squares",
+  "build": "https://paperclip.live.engine.io/midas-squares/v4/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/paperclip/midas-squares",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.3,
+      "words": "OPAPERCLIP"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 6.75,
+      "words": "enc GOLPen Bonus"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 11.67,
+      "words": "| Midas Squares"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 16.42,
+      "words": "Midas Squares"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 22.36,
+      "words": "as Squares $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 25.98,
+      "words": ""
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 30.67,
+      "words": "as Squares $999.00 $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 33.64,
+      "words": "as Squares"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 37.2,
+      "words": "as Squares $999.00 $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 42.55,
+      "words": "as Squares — $999.00 $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 46.7,
+      "words": "as Squares — $999.00 $0.65 $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 31.33,
+      "payoutMultiplierRaw": 0.65,
+      "events": [
+        "s",
+        "reveal",
+        "tumbleWin",
+        "tumbleBoard",
+        "cumulativeTumbleWin",
+        "totalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 9.95,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 14.72,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 20.67,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 30.12,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

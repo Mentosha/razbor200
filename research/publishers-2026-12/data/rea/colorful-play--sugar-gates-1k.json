@@ -1,0 +1,20 @@
+{
+  "versionUrl": "https://colorful-play.live.engine.io/sugar-gates-1k/v19/",
+  "assets": [
+    {
+      "url": "https://colorful-play.live.engine.io/sugar-gates-1k/v19/",
+      "path": "colorful-play/sugar-gates-1k/index.html",
+      "sha256": "70828e9a2367ac3f1b42427bb37267ee3e40009dab0465742886a1ea27e43389",
+      "bytes": 1022035,
+      "coverage": "prefix",
+      "occurrenceId": "occ_62af04282e01a5f4d7823934abb1b3336f89de7324cd317a5c13001d8467925e"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны.",
+    "HTML сохранён только до указанного числа байтов."
+  ]
+}

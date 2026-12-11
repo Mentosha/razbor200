@@ -1,0 +1,133 @@
+{
+  "key": "degen-lab/kraken-beard",
+  "build": "https://degen-lab.live.engine.io/kraken-beard/v3/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/degen-lab/kraken-beard",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.53,
+      "words": "DEGEN LAB"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.98,
+      "words": "01:02 | WILD MULTIS CLICK TO CONTINUE HIDDEN BONUS"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 17.7,
+      "words": "0':02 | Beard K#NYEARD"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 24.83,
+      "words": "0':02 | Beard ØENBEARD"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 31.95,
+      "words": "0':02 | Beard K#NBEARD"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 39.09,
+      "words": "0':02 | Beard KdtséBEÅRD"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 46.22,
+      "words": ""
+    },
+    {
+      "file": "field.jpg",
+      "t": 51.59,
+      "words": "0':02 | Beard 4KENBEARD"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 58.69,
+      "words": "| Kraken Beard KRAKENBEARD"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 65.23,
+      "words": "| Kraken Beard 4KENBEARD $1.oo•uc+"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 72.33,
+      "words": "| Kraken Beard BEARD"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 79.45,
+      "words": "| Kraken Beard K?$Y.ENBEARD"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 86.02,
+      "words": "| Kraken Beard \"ENBEARD"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 61.09,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        null,
+        null
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 15.97,
+      "action": "click",
+      "xy": [
+        367,
+        502
+      ]
+    },
+    {
+      "t": 23.11,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 30.25,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 37.34,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 44.42,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 58.14,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

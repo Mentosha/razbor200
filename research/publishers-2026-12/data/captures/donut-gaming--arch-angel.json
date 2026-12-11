@@ -1,0 +1,133 @@
+{
+  "key": "donut-gaming/arch-angel",
+  "build": "https://donut-gaming.live.engine.io/arch-angel/v16/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/donut-gaming/arch-angel",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 3.41,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 17.03,
+      "words": "BONUS NGE ND WIN"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 18.81,
+      "words": "BONUS NGE ND WIN"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 20.59,
+      "words": "BONUS NGE ND WIN"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 22.38,
+      "words": "BONUS NGE ND WIN"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 24.16,
+      "words": "BONUS NGE ND CUCK TO CONTINUE WIN"
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 39.59,
+      "words": "$1,000.00 $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 49.25,
+      "words": "NfE Q G $1,000.00 $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 61.58,
+      "words": "NCE $999.00 $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 69.89,
+      "words": "$1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 76.45,
+      "words": "$999.00 $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 82.94,
+      "words": "b99.oo"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 90.66,
+      "words": "NCE $999.00 $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 64.62,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 17.2,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 18.98,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 20.78,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 22.55,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 37.94,
+      "action": "click",
+      "xy": [
+        479,
+        481
+      ]
+    },
+    {
+      "t": 61.0,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

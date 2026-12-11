@@ -1,0 +1,130 @@
+{
+  "versionUrl": "https://terminal-games.live.engine.io/motherclucker/v53/",
+  "assets": [
+    {
+      "url": "https://terminal-games.live.engine.io/motherclucker/v53/assets/mc_character.skel",
+      "path": "terminal-games/motherclucker/mc_character.skel",
+      "sha256": "baadeb8f5db755e3ac8f533a96b741f8187cad3028ddd765d6cb532ffdad3a56",
+      "bytes": 62334,
+      "occurrenceId": "occ_70fac6d27277f4c87bb3fa9d16dade11aafaa47bf0e816809438f9f456d69154"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.07",
+    "bones": 77,
+    "slots": 53,
+    "clips": [
+      {
+        "name": "idle_01",
+        "seconds": 8.13825,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Deform"
+        ],
+        "timelineCount": 64,
+        "bones": [
+          "beard_lower",
+          "beard_lower2",
+          "beard_upper",
+          "beard_upper2",
+          "body",
+          "body2",
+          "face_master2",
+          "face_master3",
+          "fur_01",
+          "fur_02",
+          "fur_03",
+          "fur_04",
+          "fur_05",
+          "fur_06",
+          "fur_07",
+          "fur_08"
+        ],
+        "slots": [
+          "left_eyelash",
+          "left_jacket_shadow",
+          "right_eyelash",
+          "jacket_left",
+          "left_eye_pupil",
+          "nail_01",
+          "nail_02",
+          "nail_03",
+          "nail_04",
+          "nail_05",
+          "nail_06",
+          "nail_07",
+          "rght_eye_pupil",
+          "right_arm_upper_shadow",
+          "right_eye",
+          "shadow_01"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "face_master3",
+            "keys": 12,
+            "first": 1.01728,
+            "last": 6.10369,
+            "sample": [
+              1.01728,
+              1.6073,
+              1.72938,
+              1.77007,
+              1.85145,
+              2.03456,
+              5.0864,
+              5.67643
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "right_eye3",
+            "keys": 12,
+            "first": 1.01728,
+            "last": 6.10369,
+            "sample": [
+              1.01728,
+              1.6073,
+              1.72938,
+              1.77007,
+              1.8718,
+              2.03456,
+              5.0864,
+              5.67643
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "beard_lower2",
+            "keys": 11,
+            "first": 0,
+            "last": 8.13825,
+            "sample": [
+              0,
+              0.52899,
+              1.52592,
+              2.5432,
+              3.45876,
+              4.06912,
+              4.59811,
+              5.59505
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "terminal-games/motherclucker/mc_character.skel",
+    "sourceUrl": "https://terminal-games.live.engine.io/motherclucker/v53/assets/mc_character.skel",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

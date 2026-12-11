@@ -1,0 +1,159 @@
+{
+  "versionUrl": "https://pocket-play.live.engine.io/fat-fruits/v13/",
+  "assets": [
+    {
+      "url": "https://pocket-play.live.engine.io/fat-fruits/v13/assets/ff_background.skel",
+      "path": "pocket-play/fat-fruits/ff_background.skel",
+      "sha256": "b2a3b5fa5891b7a3298cd725c901a3a134fcba9cbb24e01cfc78a7648a8e6501",
+      "bytes": 584,
+      "occurrenceId": "occ_0679591b67436a89a696dafac257dad025346fd49f0ec323d96e4841a4e69d24"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 2,
+    "slots": 2,
+    "clips": [
+      {
+        "name": "1_zoom_in",
+        "seconds": 1.5,
+        "channels": [
+          "Scale"
+        ],
+        "timelineCount": 1,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bg_cont",
+            "keys": 2,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "1_zoom_out",
+        "seconds": 0.96667,
+        "channels": [
+          "Scale"
+        ],
+        "timelineCount": 1,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bg_cont",
+            "keys": 2,
+            "first": 0,
+            "last": 0.96667,
+            "sample": [
+              0,
+              0.96667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "2_base_enter",
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA"
+        ],
+        "timelineCount": 1,
+        "bones": [],
+        "slots": [
+          "bonus_bg"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "2_bonus_enter",
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA"
+        ],
+        "timelineCount": 1,
+        "bones": [],
+        "slots": [
+          "bonus_bg"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "3_shake",
+        "seconds": 0.26667,
+        "channels": [
+          "Translate"
+        ],
+        "timelineCount": 1,
+        "bones": [
+          "bg_cont"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "bg_cont",
+            "keys": 5,
+            "first": 0,
+            "last": 0.26667,
+            "sample": [
+              0,
+              0.03333,
+              0.1,
+              0.16667,
+              0.26667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "pocket-play/fat-fruits/ff_background.skel",
+    "sourceUrl": "https://pocket-play.live.engine.io/fat-fruits/v13/assets/ff_background.skel",
+    "clipCount": 5,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

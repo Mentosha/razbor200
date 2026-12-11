@@ -1,0 +1,400 @@
+{
+  "versionUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/",
+  "assets": [
+    {
+      "url": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js",
+      "path": "pocket-play/farm-invasion/index-AN2FxUrJ.js",
+      "sha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "bytes": 1299130,
+      "occurrenceId": "occ_4403d28fc8e0900c3dedddcd71630a1fec5fc8eb4898d3b5af876b26309c886c"
+    },
+    {
+      "url": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_beam.skel",
+      "path": "pocket-play/farm-invasion/fi_beam.skel",
+      "sha256": "be326414f2ee38cfccb418cc2b835da676b48716a2eede6f086e6862bdb0dad8",
+      "bytes": 2318,
+      "occurrenceId": "occ_383f777b2abce4b808c8d8f4b186cca1dd06768f614e8b6efa554c1420e2f9f5"
+    }
+  ],
+  "code": [
+    {
+      "game": "pocket-play/farm-invasion",
+      "sourceFile": "index-AN2FxUrJ.js",
+      "sourceSha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "method": "bigWinAnimation",
+      "excerptByteStart": 834414,
+      "excerptByteEndExclusive": 835820,
+      "excerptSha256": "0c6c7e28ee0d7905c42d12eb8ced135d41b9a5ab0724829e0a9141bb99ac6757",
+      "wrappedFile": "pocket-play--farm-invasion--0.js",
+      "wrappedSha256": "40f8499ed73e0c7ab3b7776267a2e2f36f33b5643d9ebe1fa1c75783ae2a1aa1",
+      "calls": [
+        ".setAnimation(nu.banner,o)"
+      ],
+      "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js"
+    },
+    {
+      "game": "pocket-play/farm-invasion",
+      "sourceFile": "index-AN2FxUrJ.js",
+      "sourceSha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "method": "playBonusExit",
+      "excerptByteStart": 832704,
+      "excerptByteEndExclusive": 833894,
+      "excerptSha256": "81b56f211b1bab6eb753c6296fc6e9f4f9641ff24a9e06069acde3d43d7939ab",
+      "wrappedFile": "pocket-play--farm-invasion--1.js",
+      "wrappedSha256": "c729ef20650cf1ba91632394e4abb731c1b5b07f63096513e29ad5e61e5d79a0",
+      "calls": [
+        ".addAnimation(vc,io.zoomIn)",
+        ".setAnimation(0,Ar.totalwinIntro)",
+        ".addAnimation(0,Ar.totalwinIdle,!0)",
+        ".setAnimation(vc,io.zoomOut)",
+        ".setAnimation(0,Ar.totalwinOutro)",
+        ".setAnimation(y2,io.baseEnter)",
+        ".setAnimation($o,Pi.base,!0)"
+      ],
+      "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js"
+    },
+    {
+      "game": "pocket-play/farm-invasion",
+      "sourceFile": "index-AN2FxUrJ.js",
+      "sourceSha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "method": "playBonusEnter",
+      "excerptByteStart": 831738,
+      "excerptByteEndExclusive": 832704,
+      "excerptSha256": "8441957b4e7b4c7c1900917b8d871f92dd41e99c85b17ec133cd6932f5a1755e",
+      "wrappedFile": "pocket-play--farm-invasion--2.js",
+      "wrappedSha256": "a8bb4992a90941221865f55d598199e734c87ca7bba5b3ea579855ef84d26d08",
+      "calls": [
+        ".addAnimation(vc,io.zoomIn)",
+        ".setAnimation(0,Ar.intro[e])",
+        ".setAnimation(0,Ar.outro[e])",
+        ".setAnimation(y2,io.bonusEnter)",
+        ".setAnimation($o,Pi.bonus,!0)",
+        ".setAnimation(vc,io.zoomOut)"
+      ],
+      "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js"
+    },
+    {
+      "game": "pocket-play/farm-invasion",
+      "sourceFile": "index-AN2FxUrJ.js",
+      "sourceSha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "method": "animateWin",
+      "excerptByteStart": 845154,
+      "excerptByteEndExclusive": 845392,
+      "excerptSha256": "dbe457a7d4a14dbdf509563b633f253526e2eddf572d9ba1d53ad71c1c98b963",
+      "wrappedFile": "pocket-play--farm-invasion--3.js",
+      "wrappedSha256": "1f77ea190fc1e9f19f1c24b8cee0a4e8183151b9dbbe70fc8e4d784642795c2c",
+      "calls": [
+        ".setAnimation(this.state,e)"
+      ],
+      "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js"
+    },
+    {
+      "game": "pocket-play/farm-invasion",
+      "sourceFile": "index-AN2FxUrJ.js",
+      "sourceSha256": "337dac6ad69208626642029cecb8f8b61a9d7323e06c6e617cabae7e3e58ef32",
+      "method": "playSpinStart",
+      "excerptByteStart": 836034,
+      "excerptByteEndExclusive": 836182,
+      "excerptSha256": "1dd29c41128e9b8116095048dd08edcf81ec4ec969d858698901ade04bd8c97c",
+      "wrappedFile": "pocket-play--farm-invasion--4.js",
+      "wrappedSha256": "c746a95b98284d7ae690d8a0fdcee2f812052499edf749e10dcf2a1ce286894f",
+      "calls": [
+        ".setAnimation(gc,Pi.spinStart)"
+      ],
+      "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/index-AN2FxUrJ.js"
+    }
+  ],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 4,
+    "slots": 4,
+    "clips": [
+      {
+        "name": "beam_abduct",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Event"
+        ],
+        "timelineCount": 8,
+        "bones": [
+          "beam",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "slots": [
+          "beam",
+          "beam_add",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "events": [
+          {
+            "t": 0.5,
+            "name": "swap"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "sparkle_a",
+            "keys": 18,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.25,
+              0.3,
+              0.35,
+              0.4,
+              0.45,
+              0.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "sparkle_b",
+            "keys": 18,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.25,
+              0.3,
+              0.35,
+              0.4,
+              0.45,
+              0.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "beam",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.18,
+              0.25,
+              0.5,
+              0.7,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "beam_in",
+        "seconds": 0.25,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "beam",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "slots": [
+          "beam",
+          "beam_add",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "beam",
+            "keys": 3,
+            "first": 0,
+            "last": 0.25,
+            "sample": [
+              0,
+              0.1,
+              0.25
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "beam_add",
+            "keys": 3,
+            "first": 0,
+            "last": 0.25,
+            "sample": [
+              0,
+              0.14,
+              0.25
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "beam",
+            "keys": 3,
+            "first": 0,
+            "last": 0.25,
+            "sample": [
+              0,
+              0.18,
+              0.25
+            ]
+          }
+        ]
+      },
+      {
+        "name": "beam_loop",
+        "seconds": 0.8,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "beam",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "slots": [
+          "beam",
+          "beam_add",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "sparkle_a",
+            "keys": 17,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.05,
+              0.1,
+              0.15,
+              0.2,
+              0.25,
+              0.3,
+              0.35
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "sparkle_b",
+            "keys": 17,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.05,
+              0.1,
+              0.15,
+              0.2,
+              0.25,
+              0.3,
+              0.35
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "sparkle_b",
+            "keys": 4,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.399,
+              0.4,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "beam_out",
+        "seconds": 0.3,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "beam",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "slots": [
+          "beam",
+          "beam_add",
+          "sparkle_a",
+          "sparkle_b"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "beam",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3,
+            "sample": [
+              0,
+              0.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "beam",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3,
+            "sample": [
+              0,
+              0.3
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "pocket-play/farm-invasion/fi_beam.skel",
+    "sourceUrl": "https://pocket-play.live.engine.io/farm-invasion/v1/assets/fi_beam.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [
+    {
+      "path": "pocket-play/farm-invasion/index-AN2FxUrJ.js",
+      "literalAssetPaths": [
+        "./assets/fi_master.atlas",
+        "./assets/fi_background.skel",
+        "./assets/fi_reelhouse.skel",
+        "./assets/fi_screens.skel",
+        "./assets/fi_symbols.skel",
+        "./assets/fi_beam.skel",
+        "./assets/pp_coin.skel",
+        "./assets/pp_coin.atlas",
+        "./assets/fi_sounds.json"
+      ],
+      "literalAnimationCalls": [
+        {
+          "call": "setAnimation",
+          "clip": "idle",
+          "loop": true,
+          "byteOffset": 863244
+        }
+      ]
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "В playBonusEnter камера получает zoomIn, экран получает intro и outro, а поле и задник переводятся в bonusEnter и циклический bonus. В playBonusExit табличка итогового выигрыша имеет собственные totalwinIntro, totalwinIdle и totalwinOutro. После выхода поле получает baseEnter, задник — циклический base. Код разделяет движение камеры, табличку и режим задника по разным дорожкам."
+}

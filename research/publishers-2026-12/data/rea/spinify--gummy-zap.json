@@ -1,0 +1,421 @@
+{
+  "versionUrl": "https://spinify.live.engine.io/gummy-zap/v42/",
+  "assets": [
+    {
+      "url": "https://spinify.live.engine.io/gummy-zap/v42/GameAssets/Zap/gummy_scatter/gummy_zap_gummy_scatter.json",
+      "path": "spinify/gummy-zap/gummy_zap_gummy_scatter.json",
+      "sha256": "f7e47559315b25578c072dcc5554bec785ab7bda337d05c6f9e50ce36351e4e3",
+      "bytes": 204045,
+      "occurrenceId": "occ_859670b8e2f88da7d04782ff06ebc9f4281b7f050986ddcff73a74d07525bf08"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 95,
+    "slots": 82,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 2.3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 196,
+        "bones": [
+          "Energy_Ring",
+          "Purple_Puff",
+          "Win_Cape",
+          "Win_Lightning_Upper",
+          "Win_Body",
+          "Win_Raised_Leg",
+          "Win_Opposite_Upper",
+          "Win_Opposite_Elbow",
+          "Win_Lightning_Elbow",
+          "Ear_Left",
+          "Mouth",
+          "Ear_Right",
+          "Left_Eye",
+          "Right_Eye",
+          "Bolt_Shine",
+          "Plaque_Highlights"
+        ],
+        "slots": [
+          "belt",
+          "belt_buckle",
+          "bolt_finger",
+          "bolt_glow",
+          "bolt_hand",
+          "bolt_shine",
+          "brooch",
+          "cape",
+          "cape_top",
+          "energy_ring",
+          "laurel_left_glow",
+          "laurel_right_glow",
+          "left_eye",
+          "lightning_bolt",
+          "lightning_forearm",
+          "lightning_upperarm"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "Head_Main",
+            "keys": 10,
+            "first": 0,
+            "last": 1.9667,
+            "sample": [
+              0,
+              0.1833,
+              0.3417,
+              0.4167,
+              0.5,
+              1.5083,
+              1.5917,
+              1.6667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "Beard_Left",
+            "keys": 10,
+            "first": 0,
+            "last": 2.0333,
+            "sample": [
+              0,
+              0.5583,
+              0.7,
+              0.8417,
+              0.9833,
+              1.1167,
+              1.6667,
+              1.7917
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "Beard_Right",
+            "keys": 10,
+            "first": 0,
+            "last": 2.0333,
+            "sample": [
+              0,
+              0.5583,
+              0.7,
+              0.8417,
+              0.9833,
+              1.1167,
+              1.6667,
+              1.7917
+            ]
+          }
+        ]
+      },
+      {
+        "name": "win_out",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 134,
+        "bones": [
+          "Impact_Flash",
+          "Purple_Puff",
+          "Mouth",
+          "Sparkle_0",
+          "Sparkle_1",
+          "Sparkle_2",
+          "Sparkle_3",
+          "Sparkle_4",
+          "Sparkle_5",
+          "Sparkle_6",
+          "Sparkle_7",
+          "Sparkle_8",
+          "Sparkle_9",
+          "Sparkle_10",
+          "Sparkle_11",
+          "Sparkle_12"
+        ],
+        "slots": [
+          "beard",
+          "belt",
+          "belt_buckle",
+          "bolt_clip",
+          "bolt_finger",
+          "bolt_glow",
+          "bolt_hand",
+          "brooch",
+          "cape",
+          "cape_top",
+          "hair",
+          "head",
+          "impact_flash",
+          "laurel_left",
+          "laurel_right",
+          "left_ear"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "sparkle_0",
+            "keys": 8,
+            "first": 0.1,
+            "last": 0.95,
+            "sample": [
+              0.1,
+              0.1417,
+              0.225,
+              0.4167,
+              0.5833,
+              0.6333,
+              0.7833,
+              0.95
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "Emblem_Controller",
+            "keys": 7,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.1583,
+              0.3,
+              0.4417,
+              0.5417,
+              0.6,
+              0.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "Emblem_Controller",
+            "keys": 6,
+            "first": 0,
+            "last": 0.7833,
+            "sample": [
+              0,
+              0.1583,
+              0.3,
+              0.4167,
+              0.5167,
+              0.7833
+            ]
+          }
+        ]
+      },
+      {
+        "name": "landing",
+        "seconds": 1.25,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 120,
+        "bones": [
+          "Impact_Flash",
+          "Laurel_Left",
+          "Laurel_Right",
+          "Lightning_Arm_Upper",
+          "Lightning_Arm_Forearm",
+          "Opposite_Arm_Upper",
+          "Chest",
+          "Ear_Left",
+          "Beard_Main",
+          "Nose",
+          "Ear_Right",
+          "Bolt_Shine",
+          "Scatter_Plaque",
+          "Sparkle_0",
+          "Sparkle_1",
+          "Sparkle_2"
+        ],
+        "slots": [
+          "bolt_shine",
+          "energy_ring",
+          "impact_flash",
+          "laurel_left_glow",
+          "laurel_right_glow",
+          "sparkle_0",
+          "sparkle_1",
+          "sparkle_2",
+          "sparkle_3",
+          "sparkle_4",
+          "sparkle_5",
+          "sparkle_6",
+          "sparkle_7",
+          "sparkle_8",
+          "sparkle_9",
+          "sparkle_10"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "Emblem_Controller",
+            "keys": 8,
+            "first": 0,
+            "last": 0.75,
+            "sample": [
+              0,
+              0.2583,
+              0.3,
+              0.3333,
+              0.4333,
+              0.5583,
+              0.65,
+              0.75
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "Body_Main",
+            "keys": 8,
+            "first": 0,
+            "last": 0.6667,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.3917,
+              0.4583,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "sparkle_0",
+            "keys": 7,
+            "first": 0,
+            "last": 0.6833,
+            "sample": [
+              0,
+              0.25,
+              0.3417,
+              0.3833,
+              0.4333,
+              0.5417,
+              0.6833
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 3.6,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "Laurel_Left",
+          "Laurel_Right",
+          "Lightning_Arm_Upper",
+          "Lightning_Arm_Forearm",
+          "Opposite_Arm_Upper",
+          "Chest",
+          "Opposite_Arm_Forearm",
+          "Ear_Left",
+          "Head_Tilt",
+          "Beard_Main",
+          "Mouth",
+          "Ear_Right",
+          "Left_Eye",
+          "Right_Eye",
+          "Lightning_Hand",
+          "Bolt_Shine"
+        ],
+        "slots": [
+          "bolt_glow",
+          "bolt_shine",
+          "laurel_left_glow",
+          "laurel_right_glow",
+          "plaque_shine",
+          "sparkle_0",
+          "text_shine"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "Opposite_Arm_Forearm",
+            "keys": 9,
+            "first": 0,
+            "last": 3.6,
+            "sample": [
+              0,
+              0.45,
+              0.9,
+              1.35,
+              1.8,
+              2.25,
+              2.7,
+              3.15
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "Beard_Main",
+            "keys": 9,
+            "first": 0,
+            "last": 3.6,
+            "sample": [
+              0,
+              0.45,
+              0.9,
+              1.35,
+              1.8,
+              2.25,
+              2.7,
+              3.15
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "Body_Main",
+            "keys": 9,
+            "first": 0,
+            "last": 3.6,
+            "sample": [
+              0,
+              0.45,
+              0.9,
+              1.35,
+              1.8,
+              2.25,
+              2.7,
+              3.15
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "spinify/gummy-zap/gummy_zap_gummy_scatter.json",
+    "sourceUrl": "https://spinify.live.engine.io/gummy-zap/v42/GameAssets/Zap/gummy_scatter/gummy_zap_gummy_scatter.json",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

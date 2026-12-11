@@ -1,0 +1,125 @@
+{
+  "versionUrl": "https://meta-gaming.live.engine.io/sieged/v16/",
+  "assets": [
+    {
+      "url": "https://meta-gaming.live.engine.io/sieged/v16/images/spine/ANTICIPATION.json",
+      "path": "meta-gaming/sieged/ANTICIPATION.json",
+      "sha256": "8e196d66ac9717984879a05207d7e99b5ef25b892cb255f4bf2e622630eb56f8",
+      "bytes": 31292,
+      "occurrenceId": "occ_bbde2b548a4ab819c2c78201a67841e0a4c59f72b881bd87bfbf136f99c8ab4e"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 26,
+    "slots": 30,
+    "clips": [
+      {
+        "name": "animation",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 71,
+        "bones": [
+          "anti_wheel",
+          "anti_wheel2",
+          "anti_wheel3",
+          "anti_wheel4",
+          "bookR-fx-lgt-str_0010",
+          "bookR-fx-lgt-str_0011",
+          "bookR-fx-lgt-str_0012",
+          "bookR-fx-lgt-str_0013",
+          "bookR-fx-lgt-str_0014",
+          "bookR-fx-lgt-str_0015",
+          "bookR-fx-lgt-str_0016",
+          "bookR-fx-lgt-str_0017",
+          "bookR-fx-lgt-str_0018",
+          "bookR-fx-lgt-str_0019",
+          "bookR-fx-lgt-str_0020",
+          "bookR-fx-lgt-str_0021"
+        ],
+        "slots": [
+          "anti_glow",
+          "bookR-fx-lgt-str_0023",
+          "bookR-fx-lgt-str_0024",
+          "bookR-fx-lgt-str_0025",
+          "dott",
+          "dott2",
+          "dott3",
+          "dott4",
+          "dott5",
+          "dott6",
+          "dott7",
+          "dott8",
+          "dott9",
+          "dott10",
+          "dott11",
+          "dott12"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "fx-lgt-str-glw3",
+            "keys": 7,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.26667,
+              0.43333,
+              0.46667,
+              0.93333,
+              0.96667,
+              1
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "bookR-fx-lgt-str_0024",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.13333,
+              0.3,
+              0.66667,
+              0.8,
+              1
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "dott2",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.23333,
+              0.56667,
+              0.6,
+              0.73333,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "meta-gaming/sieged/ANTICIPATION.json",
+    "sourceUrl": "https://meta-gaming.live.engine.io/sieged/v16/images/spine/ANTICIPATION.json",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

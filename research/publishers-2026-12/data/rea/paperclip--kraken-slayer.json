@@ -1,0 +1,225 @@
+{
+  "versionUrl": "https://paperclip.live.engine.io/kraken-slayer/v1/",
+  "assets": [
+    {
+      "url": "https://paperclip.live.engine.io/kraken-slayer/v1/assets/ks_character.skel",
+      "path": "paperclip/kraken-slayer/ks_character.skel",
+      "sha256": "8611bd680545921ff4d4e38385df554cb9024c68aaff5b883f534c48025c0fb2",
+      "bytes": 123019,
+      "occurrenceId": "occ_7a22cdd689e03be3c238f084089cb23063c2e46ae13f1c6f70ea0c2a540e13d3"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 148,
+    "slots": 62,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 6.46667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "TranslateX",
+          "TranslateY",
+          "TransformConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 76,
+        "bones": [
+          "body5",
+          "body5.1",
+          "character_arrow",
+          "character_body2",
+          "character_body3",
+          "character_body4",
+          "character_body5",
+          "character_body9",
+          "character_body10",
+          "character_body11",
+          "character_body12",
+          "character_body16",
+          "character_body17",
+          "character_body18",
+          "character_body19",
+          "character_body20"
+        ],
+        "slots": [
+          "character_arrow",
+          "character_bullet",
+          "character_eyes_close",
+          "character_gun",
+          "character_gun2",
+          "character_mouth_1",
+          "smoke_trail_00000"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "character_body12",
+            "keys": 25,
+            "first": 0,
+            "last": 6.46667,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              0.86667,
+              0.9,
+              0.96667,
+              1,
+              1.46667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "character_eyes_close",
+            "keys": 24,
+            "first": 0.16667,
+            "last": 4.6,
+            "sample": [
+              0.16667,
+              0.23333,
+              0.36667,
+              0.43333,
+              0.96667,
+              1.03333,
+              1.16667,
+              1.23333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "character_body2",
+            "keys": 24,
+            "first": 0,
+            "last": 6.46667,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              0.86667,
+              0.9,
+              1.03333,
+              1.46667,
+              1.73333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 14,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Shear",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY",
+          "TransformConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 94,
+        "bones": [
+          "All2",
+          "character_body2",
+          "character_body9",
+          "character_body10",
+          "character_body11",
+          "character_body12",
+          "character_body16",
+          "character_body17",
+          "character_body18",
+          "character_body19",
+          "character_body20",
+          "character_b_femoral",
+          "character_b_foot",
+          "character_b_shirt_3",
+          "character_b_shirt_7",
+          "character_b_shirt_8"
+        ],
+        "slots": [
+          "character_eyes_close",
+          "character_eye_3",
+          "character_eye_4",
+          "character_eye_7",
+          "character_eye_8",
+          "character_fish_3",
+          "character_fish_4",
+          "fish_bone",
+          "fish_bone_2",
+          "liquid_splash_right_00000",
+          "liquid_splash_right_00001"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "target51",
+            "keys": 30,
+            "first": 0,
+            "last": 14,
+            "sample": [
+              0,
+              0.5,
+              2.2,
+              3.33333,
+              3.83333,
+              5.53333,
+              7.2,
+              8.86667
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "target51",
+            "keys": 27,
+            "first": 0,
+            "last": 14,
+            "sample": [
+              0,
+              1.66667,
+              3.33333,
+              5,
+              6.63333,
+              8.3,
+              9.96667,
+              10.53333
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "All2",
+            "keys": 20,
+            "first": 9.96667,
+            "last": 14,
+            "sample": [
+              9.96667,
+              10.13333,
+              10.23333,
+              10.53333,
+              10.83333,
+              11,
+              11.16667,
+              11.33333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "paperclip/kraken-slayer/ks_character.skel",
+    "sourceUrl": "https://paperclip.live.engine.io/kraken-slayer/v1/assets/ks_character.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

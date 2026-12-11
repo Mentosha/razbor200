@@ -1,0 +1,288 @@
+{
+  "versionUrl": "https://spinify.live.engine.io/gummy-outlaws/v73/",
+  "assets": [
+    {
+      "url": "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Character/gummy_character.json",
+      "path": "spinify/gummy-outlaws/gummy_character.json",
+      "sha256": "4f32267556766e1f4206c8ae2e0aed9e1596ce5e635f8c39d93eac5b4bc58477",
+      "bytes": 88468,
+      "occurrenceId": "occ_9a6603686b50d6b37183a57743f469c73715ebb73e6c5a6ed8fa8a0333f37844"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 58,
+    "slots": 37,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Translate"
+        ],
+        "timelineCount": 25,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "body",
+          "l_arm_target",
+          "r_arm_target",
+          "l_arm_up",
+          "l_arm_up_target",
+          "L_LEG_win",
+          "l_leg_target",
+          "l_foot_target",
+          "l_arm_up3"
+        ],
+        "slots": [
+          "eyes",
+          "l_arm",
+          "l_arm_up",
+          "l_LEG",
+          "L_LEG_win",
+          "mouth_closed"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "HAT_top",
+            "keys": 6,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.2,
+              0.4,
+              0.8,
+              1,
+              1.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "bag",
+            "keys": 6,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.4,
+              0.8,
+              1.1,
+              1.3,
+              1.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "bag_stripe_2",
+            "keys": 6,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.4,
+              0.8,
+              1.1,
+              1.3,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mischief",
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "TransformConstraint"
+        ],
+        "timelineCount": 46,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "nose",
+          "core_mischief",
+          "core_mischief2",
+          "l_arm_mischief",
+          "r_arm_target",
+          "r_arm_behind",
+          "core_mischief3",
+          "buckle",
+          "buckle2",
+          "buckle3"
+        ],
+        "slots": [
+          "core",
+          "core_mischief",
+          "eyes",
+          "l_arm",
+          "l_arm_mischief",
+          "l_LEG",
+          "L_leg_mischief",
+          "mouth_closed",
+          "ref_over",
+          "r_LEG",
+          "r_leg_mischief",
+          "vest",
+          "vest2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "HEAD",
+            "keys": 10,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.2,
+              1.4,
+              1.6,
+              1.8,
+              2.6,
+              2.8,
+              3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "HEAD",
+            "keys": 10,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.2,
+              1.4,
+              1.6,
+              1.8,
+              2.6,
+              2.8,
+              3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "core_mischief",
+            "keys": 10,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.2,
+              1.4,
+              1.6,
+              1.8,
+              2.6,
+              2.8,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 3.2,
+        "channels": [
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "r_arm2"
+        ],
+        "slots": [
+          "eyes",
+          "mouth_closed"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "body2",
+            "keys": 7,
+            "first": 0,
+            "last": 3.2,
+            "sample": [
+              0,
+              0.2,
+              1,
+              1.6,
+              1.8,
+              2.6,
+              3.2
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "HEAD",
+            "keys": 7,
+            "first": 0,
+            "last": 3.2,
+            "sample": [
+              0,
+              0.4,
+              1.2,
+              1.6,
+              2,
+              2.8,
+              3.2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "HEAD",
+            "keys": 7,
+            "first": 0,
+            "last": 3.2,
+            "sample": [
+              0,
+              0.4,
+              1.2,
+              1.6,
+              2,
+              2.8,
+              3.2
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "spinify/gummy-outlaws/gummy_character.json",
+    "sourceUrl": "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Character/gummy_character.json",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,97 @@
+{
+  "key": "uppercut/rise-of-midgard",
+  "build": "https://uppercut.live.engine.io/rise-of-midgard/v2/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/uppercut/rise-of-midgard",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.88,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.53,
+      "words": "Sopoo€ FOR FREE SPINS WHERE THE RUNES ON IHE BOARD. WINS CARVE RUNES MJOLNIR STRIKES THEU INTO MULTIPLIERS rur ADD UP, AND ODIN'S RAVENS CARVE MORE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 13.09,
+      "words": "01:05 RISE OF MIDGARD UPPERCUT GAMING"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 17.25,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS BALANCE $1ßomoo UPPERCUT CAWING $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 19.09,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS UPPERCUT CAWING BALANCE $1ßomoo $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 22.0,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS UPPERCUT GAMING BALANCE $999s9 $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 23.78,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS UPPERCUT GAMING BALANCE $999.00 $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 25.56,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS BALANCE $999.00 UPPERCUT GAMING $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 29.12,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS UPPERCUT GAMING BALANCE $999.00 $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 32.09,
+      "words": "01:05 RISE OF MIDGARD BUY BONUS UPPERCUT CAWING BALANCE $999.00 $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 22.02,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "s",
+        "reveal",
+        "cumulativeTumbleWin",
+        "totalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 11.44,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 15.5,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 21.42,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

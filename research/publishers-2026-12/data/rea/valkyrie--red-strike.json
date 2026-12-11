@@ -1,0 +1,231 @@
+{
+  "versionUrl": "https://valkyrie.live.engine.io/red-strike/v12/",
+  "assets": [
+    {
+      "url": "https://valkyrie.live.engine.io/red-strike/v12/assets/spines/character/character.json",
+      "path": "valkyrie/red-strike/character.json",
+      "sha256": "651d9b22edbe3c4b76e8fe2bda9b39db1f7b0e0bd1dcc9cbefd1ffee2aebed08",
+      "bytes": 223895,
+      "occurrenceId": "occ_a4b5d7671408ab21b4cfd65bad4a138ed7ab67292a3a59e9fe5bacc0f669b30e"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2-from-4.3.17",
+    "bones": 99,
+    "slots": 49,
+    "clips": [
+      {
+        "name": "run",
+        "seconds": 2.333333,
+        "channels": [
+          "rgba",
+          "rotate",
+          "translate",
+          "scale",
+          "shear",
+          "translatex",
+          "translatey"
+        ],
+        "timelineCount": 447,
+        "bones": [
+          "ball",
+          "ball2",
+          "bone",
+          "char_main",
+          "char_shadow",
+          "char_shadow2",
+          "char_shadow3",
+          "char_shadow4",
+          "char_torso",
+          "char_torso2",
+          "char_torso3",
+          "char_torso4",
+          "char_torso5",
+          "char_torso6",
+          "char_torso7",
+          "char_torso8"
+        ],
+        "slots": [
+          "char_arm_r",
+          "char_ball",
+          "char_head",
+          "char_leg_l",
+          "char_leg_r",
+          "char_light_attac",
+          "char_shadow",
+          "char_shadow2",
+          "char_shadow3",
+          "char_shadow4",
+          "char_shirt",
+          "char_torso",
+          "char_trail",
+          "char__arm_l",
+          "racc_ball",
+          "racc_body_up"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "translatex",
+            "target": "target",
+            "keys": 46,
+            "first": 0,
+            "last": 1.8333334,
+            "sample": [
+              0,
+              0.16666667,
+              0.4,
+              0.45,
+              0.4666667,
+              0.4833333,
+              0.5,
+              0.5166666
+            ]
+          },
+          {
+            "channel": "translatey",
+            "target": "target",
+            "keys": 46,
+            "first": 0,
+            "last": 1.8333334,
+            "sample": [
+              0,
+              0.16666667,
+              0.3,
+              0.4,
+              0.45,
+              0.4666667,
+              0.4833333,
+              0.5
+            ]
+          },
+          {
+            "channel": "translatex",
+            "target": "target3",
+            "keys": 43,
+            "first": 0,
+            "last": 1.8333334,
+            "sample": [
+              0,
+              0.16666667,
+              0.18333334,
+              0.2,
+              0.21666667,
+              0.23333333,
+              0.25,
+              0.2666667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 1.6666666,
+        "channels": [
+          "attachment",
+          "rotate",
+          "translate",
+          "scale",
+          "shear"
+        ],
+        "timelineCount": 409,
+        "bones": [
+          "ball",
+          "ball2",
+          "bone",
+          "char_main",
+          "char_shadow",
+          "char_shadow2",
+          "char_shadow3",
+          "char_shadow4",
+          "char_torso",
+          "char_torso2",
+          "char_torso3",
+          "char_torso4",
+          "char_torso5",
+          "char_torso6",
+          "char_torso7",
+          "char_torso8"
+        ],
+        "slots": [
+          "char_arm_r",
+          "char_ball",
+          "char_head",
+          "char_leg_l",
+          "char_leg_r",
+          "char_shadow",
+          "char_shadow2",
+          "char_shadow3",
+          "char_shadow4",
+          "char_shirt",
+          "char_torso",
+          "char_trail",
+          "char__arm_l"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "translate",
+            "target": "racc_eye_l_blik_1",
+            "keys": 30,
+            "first": 0,
+            "last": 1.6666666,
+            "sample": [
+              0,
+              0.06666667,
+              0.11666667,
+              0.16666667,
+              0.23333333,
+              0.2833333,
+              0.35,
+              0.4
+            ]
+          },
+          {
+            "channel": "translate",
+            "target": "racc_eye_r_blik_1",
+            "keys": 30,
+            "first": 0,
+            "last": 1.6666666,
+            "sample": [
+              0,
+              0.05,
+              0.11666667,
+              0.16666667,
+              0.23333333,
+              0.2833333,
+              0.35,
+              0.4
+            ]
+          },
+          {
+            "channel": "translate",
+            "target": "racc_eye_l_blik_2",
+            "keys": 16,
+            "first": 0,
+            "last": 1.6666666,
+            "sample": [
+              0,
+              0.08333333,
+              0.21666667,
+              0.3333333,
+              0.4166667,
+              0.55,
+              0.6666667,
+              0.75
+            ]
+          }
+        ]
+      }
+    ],
+    "clipCount": 2,
+    "assetPath": "valkyrie/red-strike/character.json",
+    "sourceUrl": "https://valkyrie.live.engine.io/red-strike/v12/assets/spines/character/character.json",
+    "measure": "last_exported_key"
+  },
+  "static": [],
+  "limitations": [
+    "Для этой версии взята метка последнего экспортированного ключа в JSON. Воспроизведение в оригинальном рантайме не проверено."
+  ]
+}

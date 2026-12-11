@@ -1,0 +1,99 @@
+{
+  "key": "pocket-play/eggs-cubed",
+  "build": "https://pocket-play.live.engine.io/eggs-cubed/v3/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/pocket-play/eggs-cubed",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 7.08,
+      "words": "POCKET PLAY powEuEO BY OPAPFRCLIP"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.52,
+      "words": "MAX WIN: ZS.OOOX VOLATILITY EGGS MULTIPLY TOGETHER INTO ONE GROWING MULTIPLIER, AND EVERY THIRD EGG 5TR'KE5 THE BOARD WITH WILDS. PRESS TO CONTINuE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 11.89,
+      "words": "EGGS cuBE0 $ '100"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 14.86,
+      "words": "EGGS CUBED $1,000.00 $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 16.11,
+      "words": "$1.oomoo $1!oo"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 17.83,
+      "words": "00 0 0 0 $1!oo"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 19.02,
+      "words": "EGGS CUBED $999.00 $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 20.8,
+      "words": "EGGS CUBED $999.00 $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 23.77,
+      "words": "EGGS CUBED o ooo $999.00 $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 26.14,
+      "words": "EGGS CUBED $999.00 $0.10 $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 18.48,
+      "payoutMultiplierRaw": 0.1,
+      "events": [
+        "s",
+        "reveal",
+        "tumbleWin",
+        "tumbleBoard",
+        "cumulativeTumbleWin",
+        "totalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 10.12,
+      "action": "click",
+      "xy": [
+        481,
+        483
+      ]
+    },
+    {
+      "t": 13.17,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 17.31,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

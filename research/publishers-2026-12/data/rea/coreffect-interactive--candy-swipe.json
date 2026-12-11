@@ -1,0 +1,18 @@
+{
+  "versionUrl": "https://coreffect-interactive.live.engine.io/candy-swipe/v59/",
+  "assets": [
+    {
+      "url": "https://coreffect-interactive.live.engine.io/candy-swipe/v59/_app/immutable/entry/start.D9XXiVHg.js",
+      "path": "coreffect-interactive/candy-swipe/start.D9XXiVHg.js",
+      "sha256": "bc5f31b4f45fe365a84342f6432f70368bc5a1c60be15e8add9b6800df3de2cf",
+      "bytes": 85,
+      "occurrenceId": "occ_0a048d9bd04aa99c12bd05804530201bdb2dbe4bd8d4112f2aab0f8e029d7fc6"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны."
+  ]
+}

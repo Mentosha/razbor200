@@ -1,0 +1,82 @@
+{
+  "key": "degen-lab/bone-lich",
+  "build": "https://degen-lab.live.engine.io/bone-lich/v4/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/degen-lab/bone-lich",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.44,
+      "words": "DEGEN"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.55,
+      "words": "01:03 | BONE LICH A'A MAX WIN 20,OOOX Win up to 20.000* ingle spin. FEATURE CIRCLE —ted s gmbds CLICK TO CONTINUE HIDDEN BONIJS up to k20. 1-"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 14.3,
+      "words": "01:03 | BONE LICH 40 25 5000.00 $1.00 +"
+    },
+    {
+      "file": "field.jpg",
+      "t": 19.72,
+      "words": "01:03 | BONE LICH 't 25"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 27.95,
+      "words": "01:04 | BONE LICH 25 $999.00 $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 35.08,
+      "words": "01:04 | BONE LICH 25 $999.00 $1.00 +"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 41.02,
+      "words": "01:04 | BONE LICH 25 $999.00 $1.00 +"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 48.73,
+      "words": "01:04 | BONE LICH 25 $999.00 $1.00 +"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 55.88,
+      "words": "01:04 | BONE LICH 25 $999.00 $1.00 +"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 30.97,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 12.59,
+      "action": "click",
+      "xy": [
+        360,
+        497
+      ]
+    },
+    {
+      "t": 27.42,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

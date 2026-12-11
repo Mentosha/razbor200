@@ -1,0 +1,328 @@
+[
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/b3_character2/b3_character2.skel",
+    "sha256": "6ae8f0fef3f953f8794a771d352b94dcbe1d7d6454b27789d212698d1a95e853",
+    "version": "4.2.43",
+    "spine_bones": 95,
+    "clip_duration_s": {
+      "activate": 1.5,
+      "idle": 4
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/b3_symbol_fs/b3_symbol_fs.skel",
+    "sha256": "8ce191e342a32c65e7446cc56e7d25aa9ca6675ce4701ab9380e53436df7ec0f",
+    "version": "4.2.43",
+    "spine_bones": 36,
+    "clip_duration_s": {
+      "activate": 1.33333,
+      "fall": 0.667,
+      "idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/background/background.skel",
+    "sha256": "803e3c78b342a3462d147cf5485f3fa2be6c0e3b67af7961900854d23da6e1da",
+    "version": "4.2.43",
+    "spine_bones": 28,
+    "clip_duration_s": {
+      "b3_idle": 10,
+      "b3_transition_bg": 1,
+      "bg_idle": 10,
+      "bg_transition_b": 1,
+      "bg_transition_b3": 1,
+      "b_idle": 10,
+      "b_transition_bg": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/background_overlay/background_overlay.skel",
+    "sha256": "89717bf491e56cc30e5051033733053b900d314deb38d5826e86c4629d89c2f2",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "b3_start": 1,
+      "start": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/character1/character1.skel",
+    "sha256": "ab9f0346ffcd0a2083834d714877908253d7b749b5980f82afad3eaa1ba63f2e",
+    "version": "4.2.43",
+    "spine_bones": 94,
+    "clip_duration_s": {
+      "activate": 1.5,
+      "idle": 4
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/character2/character2.skel",
+    "sha256": "5381362935a0fcfe506297503e6859426e0d211e50a2fdb181e3b8cc4b1bfb5b",
+    "version": "4.2.43",
+    "spine_bones": 95,
+    "clip_duration_s": {
+      "activate": 1.5,
+      "idle": 4
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x4_paylines/lc_5x4_payline.skel",
+    "sha256": "e98334012e5f5bbff3e4cd68238b6886203fa961ebf08aa6f9168b766bd76f56",
+    "version": "4.2.37",
+    "spine_bones": 19,
+    "clip_duration_s": {
+      "activate": 0.86667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_bait/lc_5x5_bait.skel",
+    "sha256": "767750ed2aa534026eccd7c60fc1bf79982087a75d3e4f2732fb2851d686a311",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "appear": 0.66667,
+      "b3_appear": 0.66667,
+      "b3_disappear": 0.66667,
+      "b3_idle": 0.66667,
+      "disappear": 0.66667,
+      "idle": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_board_border/lc_5x5_board_border.skel",
+    "sha256": "a9abc5447a7645992f6bce45328414cad0f5db2d806612423bab15c4efd44435",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "b3_idle": 0.33333,
+      "bg_idle": 0.33333,
+      "b_idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_board_container/lc_5x5_board_container.skel",
+    "sha256": "bdcb48244488f1674238873ac4ff72fc7673a16e7351c5fcb8dcd402164ad11c",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "b3_idle": 0.33333,
+      "bg_idle": 0.33333,
+      "b_idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_we_symbol_random/lc_5x5_we_symbol_random.skel",
+    "sha256": "da46062e0be91e89ae4e27a7c98f77786aa3c6e8dab1fd5180455c19c37fa5fb",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {
+      "1_idle": 0.66667,
+      "2_idle": 0.66667,
+      "3_idle": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_we_wild_extend/lc_5x5_we_wild_extend.skel",
+    "sha256": "16b734f5df396bc69a1fde90884ccf63741f71a7df8770e67725c67c34312828",
+    "version": "4.2.43",
+    "spine_bones": 204,
+    "clip_duration_s": {
+      "activate1": 3.46667,
+      "activate2": 2.36667,
+      "appear": 1.01249,
+      "idle1": 4,
+      "idle2": 4,
+      "on1": 2,
+      "on2": 2
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_5x5_wu_web_symbol_f1/lc_5x5_we_symbol_f1.skel",
+    "sha256": "754f59e026593758d653aff786ebd3bb551f274896c5e880033e6c587948383d",
+    "version": "4.2.43",
+    "spine_bones": 8,
+    "clip_duration_s": {
+      "activate": 0.83333,
+      "fall": 0.5,
+      "idle": 2,
+      "static": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/lc_symbol/lc_symbol.skel",
+    "sha256": "6b2f914daaf7d2550c96673998439d21e65d69e471933c3cf6ebfc38ef7d291d",
+    "version": "4.2.43",
+    "spine_bones": 66,
+    "clip_duration_s": {
+      "h1_fall": 0.667,
+      "h1_idle": 0.333,
+      "h1_on": 0.7,
+      "h2_fall": 0.667,
+      "h2_idle": 0.333,
+      "h2_on": 0.667,
+      "h3_fall": 0.667,
+      "h3_idle": 0.333,
+      "h3_on": 0.667,
+      "h4_fall": 0.667,
+      "h4_idle": 0.333,
+      "h4_on": 0.667,
+      "l1_idle": 0.333,
+      "l1_on": 0.66667,
+      "l2_idle": 0.333,
+      "l2_on": 0.66667,
+      "l3_idle": 0.333,
+      "l3_on": 0.667,
+      "l4_idle": 0.333,
+      "l4_on": 0.667,
+      "l5_idle": 0.333,
+      "l5_on": 0.667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/logo/logo.skel",
+    "sha256": "a79db9a7d1c7b9617e16be7d12f8bb0bf65cbeab2c3fdb6a099c53324c826ce1",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {
+      "b3_activate": 1.167,
+      "b3_idle": 0.333,
+      "bg_activate": 1.167,
+      "bg_idle": 0.333,
+      "b_activate": 1.167,
+      "b_idle": 0.333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/randombonus_border/randombonus_border.skel",
+    "sha256": "e195ab87b639c0137afcd29f012d8c0e31cc76b42e7bd1dddd25fc573875f01d",
+    "version": "4.2.43",
+    "spine_bones": 8,
+    "clip_duration_s": {
+      "appear": 0.9,
+      "disappear": 0.63333,
+      "idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/randombonus_container/randombonus_container.skel",
+    "sha256": "548a08cb03079adb0e73e60a3b98df8b98b40a8d05193f91f4b70549749fbe68",
+    "version": "4.2.43",
+    "spine_bones": 3,
+    "clip_duration_s": {
+      "idle": 1.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/randombonus_symbol/randombonus_symbol.skel",
+    "sha256": "2b46964e865784f353688d3decbbe57edc2ee9c0f14237dccc1c6908f3e21f06",
+    "version": "4.2.43",
+    "spine_bones": 3,
+    "clip_duration_s": {
+      "1_activate": 0.66667,
+      "1_idle": 0,
+      "2_activate": 0.66667,
+      "2_idle": 0,
+      "3_activate": 0.66667,
+      "3_idle": 0
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/reel_overlay/reel_overlay.skel",
+    "sha256": "128f7871353df96d308e9b9181483fde8ba4638c4b66647c647b09ead5452dea",
+    "version": "4.2.43",
+    "spine_bones": 23,
+    "clip_duration_s": {
+      "start": 0.59906,
+      "start2": 0.8
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/symbol_fs/symbol_fs.skel",
+    "sha256": "c79eb287c90e08d2f07ede51cd6a0765c3dc605ecab038c966363261f6cfd4e3",
+    "version": "4.2.43",
+    "spine_bones": 36,
+    "clip_duration_s": {
+      "activate": 1.33333,
+      "fall": 0.667,
+      "idle": 0.333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/symbol_wild/symbol_wild.skel",
+    "sha256": "892e27354b85b3892ceb0383a22e2b345b1de6546cd84e332541b1a4e45ff523",
+    "version": "4.2.43",
+    "spine_bones": 21,
+    "clip_duration_s": {
+      "fall": 0.667,
+      "idle": 1.33333,
+      "on": 0.667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/transition/transition.skel",
+    "sha256": "c812b10362220584bbc4530311b3846fafbf668ce798eb93547103f5390aa732",
+    "version": "4.2.43",
+    "spine_bones": 80,
+    "clip_duration_s": {
+      "b1_appear": 1.3,
+      "b1_disappear": 0.6,
+      "b1_idle": 2,
+      "b2_appear": 1.5,
+      "b2_disappear": 0.6,
+      "b2_idle": 2,
+      "b3_appear": 1.6,
+      "b3_disappear": 0.6,
+      "b3_idle": 2,
+      "t1_appear": 1.2,
+      "t1_disappear": 0.6,
+      "t1_idle": 2,
+      "t2_appear": 1.2,
+      "t2_disappear": 0.6,
+      "t2_idle": 2,
+      "t3_appear": 1.2,
+      "t3_disappear": 0.6,
+      "t3_idle": 2
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/transition_fx/transition_fx.skel",
+    "sha256": "8519d611f181ee9c38d4dfaa11227f18592eae2d76c4fd9d095b5779add61123",
+    "version": "4.2.43",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "b1_start": 1,
+      "b2_start": 1,
+      "b3_start": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/ui_bonus/ui_bonus.skel",
+    "sha256": "51730b78046c68f4c8e67ad06542eec0dd81606959fc1f9fb4356ea5f80cf652",
+    "version": "4.2.43",
+    "spine_bones": 11,
+    "clip_duration_s": {
+      "appear": 1.607,
+      "disappear": 0.4
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/arch-angel/v16/assets/components/win/win.skel",
+    "sha256": "56c4b440be61873ad2d48f5d9a82ccec6c4be9dbd9d42d59c3a138fdf5239646",
+    "version": "4.2.43",
+    "spine_bones": 49,
+    "clip_duration_s": {
+      "win1_appear": 1.3,
+      "win1_disappear": 0.6,
+      "win1_idle": 2,
+      "win2_appear": 1.5,
+      "win2_disappear": 0.6,
+      "win2_idle": 2,
+      "win3_appear": 1.4,
+      "win3_disappear": 0.6,
+      "win3_idle": 2,
+      "win4_appear": 1.033,
+      "win4_disappear": 0.6,
+      "win4_idle": 2
+    }
+  }
+]

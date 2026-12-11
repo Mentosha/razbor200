@@ -1,0 +1,439 @@
+{
+  "versionUrl": "https://valkyrie.live.engine.io/odins-vault/v22/",
+  "assets": [
+    {
+      "url": "https://valkyrie.live.engine.io/odins-vault/v22/assets/spines/character/character.json",
+      "path": "valkyrie/odins-vault/character.json",
+      "sha256": "eb16f3ed87bda7626e9688a605d7d03639b6580a171e1f0377c70858f0703dca",
+      "bytes": 554002,
+      "occurrenceId": "occ_b3ffc1d62d1879549197e802bd83dca95e84975dbbca17e25a39f5633d764183"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 329,
+    "slots": 194,
+    "clips": [
+      {
+        "name": "multi_win",
+        "seconds": 2.1667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 276,
+        "bones": [
+          "head_item",
+          "shouder_pad_1",
+          "gold_rune_1",
+          "gold_rune_2_shadow",
+          "shouder_pad_2",
+          "spear_bottom",
+          "raven_1_body",
+          "raven_1_body2",
+          "raven_1_body3",
+          "raven_1_body4",
+          "raven_1_body5",
+          "raven_1_beak_close_top",
+          "raven_1_beak_close_bottom",
+          "raven_1_body7",
+          "raven_1_body8",
+          "raven_1_body6"
+        ],
+        "slots": [
+          "coin",
+          "coin2",
+          "fireset_back_fire_1",
+          "fireset_back_fire_1_glow",
+          "fireset_back_fire_2",
+          "fireset_back_fire_2_glow",
+          "fireset_back_fire_3",
+          "fireset_back_fire_3_glow",
+          "fireset_back_rune_1",
+          "fireset_back_rune_1_glow",
+          "fireset_back_rune_2",
+          "fireset_back_rune_2_glow",
+          "fireset_back_rune_3",
+          "fireset_back_rune_3_glow",
+          "fireset_back_rune_4_glow2",
+          "fireset_back_rune_5"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "fireset_front_lightning_2_1",
+            "keys": 13,
+            "first": 0,
+            "last": 1.1333,
+            "sample": [
+              0,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7,
+              0.7667,
+              0.8333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "spear_lightning_3_1",
+            "keys": 13,
+            "first": 0,
+            "last": 1.3667,
+            "sample": [
+              0,
+              0.6667,
+              0.7333,
+              0.8,
+              0.8667,
+              0.9333,
+              1,
+              1.0667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "spear_lightning_4",
+            "keys": 13,
+            "first": 0,
+            "last": 1.3667,
+            "sample": [
+              0,
+              0.6667,
+              0.7333,
+              0.8,
+              0.8667,
+              0.9333,
+              1,
+              1.0667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "eye_feature",
+        "seconds": 2.4,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 465,
+        "bones": [
+          "head_item",
+          "gold_rune_1",
+          "gold_rune_2_shadow",
+          "shouder_pad_2",
+          "spear_bottom",
+          "raven_2_base",
+          "raven_2_base2",
+          "raven_2_base3",
+          "raven_2_base4",
+          "raven_2_base5",
+          "raven_2_base8",
+          "raven_2_base9",
+          "raven_2_base10",
+          "raven_2_base11",
+          "raven_2_beak_open_tongue",
+          "raven_2_base12"
+        ],
+        "slots": [
+          "coin",
+          "coin2",
+          "eye_lightning_round_1",
+          "eye_lightning_round_1_glow",
+          "eye_lightning_round_2",
+          "eye_lightning_round_2_glow",
+          "eye_lightning_round_3",
+          "eye_lightning_round_3_glow",
+          "eye_lightning_round_4",
+          "eye_lightning_round_4_glow",
+          "eye_lightning_round_5",
+          "eye_lightning_round_5_glow",
+          "eye_lightning_round_6",
+          "eye_lightning_round_6_glow",
+          "eye_lightning_round_7",
+          "eye_lightning_round_7_glow"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "eye_lightning_round_bottom_5",
+            "keys": 20,
+            "first": 0.6333,
+            "last": 2.1,
+            "sample": [
+              0.6333,
+              0.9,
+              0.9667,
+              1.0333,
+              1.1,
+              1.1667,
+              1.2333,
+              1.3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "eye_lightning_round_bottom_4_1",
+            "keys": 20,
+            "first": 0.6333,
+            "last": 2.1,
+            "sample": [
+              0.6333,
+              0.9,
+              0.9667,
+              1.0333,
+              1.1,
+              1.1667,
+              1.2333,
+              1.3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "eye_lightning_round_bottom_3",
+            "keys": 20,
+            "first": 0.6333,
+            "last": 2.1,
+            "sample": [
+              0.6333,
+              0.9,
+              0.9667,
+              1.0333,
+              1.1,
+              1.1667,
+              1.2333,
+              1.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "coin_feature",
+        "seconds": 2.1667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "TransformConstraint",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 176,
+        "bones": [
+          "target7",
+          "hand_L_3",
+          "coin",
+          "body",
+          "body2",
+          "body3",
+          "spear_bottom",
+          "body_all",
+          "head_item",
+          "head_set2",
+          "hand_L_2",
+          "bag_front_n",
+          "head_eye_close",
+          "hand_L_4",
+          "hand_L_5",
+          "cloak_back8"
+        ],
+        "slots": [
+          "coin",
+          "coin2",
+          "fireset_back_fire_2",
+          "fireset_back_rune_1",
+          "fireset_back_rune_1_glow",
+          "fireset_back_rune_2",
+          "fireset_back_rune_2_glow",
+          "fireset_back_rune_3",
+          "fireset_back_rune_3_glow",
+          "fireset_back_rune_4_glow2",
+          "fireset_back_rune_5",
+          "fireset_front_fire_1",
+          "fireset_front_fire_1_glow",
+          "fireset_front_rune_1",
+          "fireset_front_rune_1_glow",
+          "fireset_front_rune_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "coin",
+            "keys": 12,
+            "first": 0.6,
+            "last": 1.3333,
+            "sample": [
+              0.6,
+              0.6333,
+              0.7,
+              0.7333,
+              0.8333,
+              0.8667,
+              1.0333,
+              1.0667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "coin_set2",
+            "keys": 9,
+            "first": 0.5333,
+            "last": 1.4667,
+            "sample": [
+              0.5333,
+              0.6333,
+              0.7,
+              0.8333,
+              0.9,
+              1.0667,
+              1.2,
+              1.3
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "hand_L_bottom_shadow",
+            "keys": 9,
+            "first": 0,
+            "last": 2.1667,
+            "sample": [
+              0,
+              0.2333,
+              0.5333,
+              0.6667,
+              1.1,
+              1.4667,
+              1.6667,
+              1.8667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 87,
+        "bones": [
+          "head_item",
+          "gold_rune_1",
+          "gold_rune_2_shadow",
+          "spear_bottom",
+          "raven_1_body",
+          "raven_1_body2",
+          "raven_1_body3",
+          "raven_1_body4",
+          "raven_1_body5",
+          "head_eye_close",
+          "raven_1_body11",
+          "raven_1_beak_close_top",
+          "raven_1_beak_close_bottom",
+          "raven_1_body7",
+          "raven_1_body8",
+          "raven_1_body6"
+        ],
+        "slots": [
+          "coin",
+          "coin2",
+          "gold_rune_3",
+          "gold_rune_4",
+          "head_eye_close",
+          "shouder_pad_3",
+          "shouder_pad_4",
+          "spear_rune_light_1_n",
+          "spear_rune_light_2_n",
+          "spear_rune_light_3_n",
+          "spear_rune_light_4_n",
+          "spear_rune_light_5_n",
+          "spear_rune_light_6_n",
+          "spear_up_n2",
+          "spear_bottom_shadow"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "raven_1_body3",
+            "keys": 9,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.4333,
+              1.3333,
+              1.4333,
+              2,
+              2.4333,
+              3.3333,
+              3.4333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "raven_1_body3",
+            "keys": 9,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.4333,
+              1.3333,
+              1.4333,
+              2,
+              2.4333,
+              3.3333,
+              3.4333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "raven_1_body4",
+            "keys": 9,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.5333,
+              1.3333,
+              1.5333,
+              2,
+              2.5333,
+              3.3333,
+              3.5333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "valkyrie/odins-vault/character.json",
+    "sourceUrl": "https://valkyrie.live.engine.io/odins-vault/v22/assets/spines/character/character.json",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

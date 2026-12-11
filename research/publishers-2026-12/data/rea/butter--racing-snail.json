@@ -1,0 +1,322 @@
+{
+  "versionUrl": "https://butter.live.engine.io/racing-snail/v37/",
+  "assets": [
+    {
+      "url": "https://butter.live.engine.io/racing-snail/v37/spine/Character/character.json",
+      "path": "butter/racing-snail/character.json",
+      "sha256": "3478b07e412bc743180ddecc0bb0d8ee575696043084e00bff7b5fb9a0a1b1ad",
+      "bytes": 193361,
+      "occurrenceId": "occ_9ecd4be87bd0d1cfb4736cf8979cd31c505ce36ed12c288b223bf907ef469711"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.74",
+    "bones": 92,
+    "slots": 36,
+    "clips": [
+      {
+        "name": "anticipation_run",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Shear",
+          "DrawOrder"
+        ],
+        "timelineCount": 142,
+        "bones": [
+          "win_mouth",
+          "idle10",
+          "idle9",
+          "tail",
+          "idle7",
+          "right_uppereyelid3",
+          "right_uppereyelid2",
+          "right_uppereyelid",
+          "right_upper_eyelid_all",
+          "right_eyepupil",
+          "right_eyebrow2",
+          "right_eyebrow",
+          "right_eyeball",
+          "right_tentacle",
+          "mustache",
+          "hair3"
+        ],
+        "slots": [
+          "pose_3_Rarm",
+          "left_hand",
+          "idle",
+          "head",
+          "left_arm",
+          "win_mouth",
+          "neck",
+          "win_right_hand",
+          "right_arm",
+          "mustache",
+          "right_hand",
+          "mouth",
+          "pose_3_body",
+          "pose_4_Larm",
+          "pose_4_hand",
+          "win_left_hand"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "right_tentacle2",
+            "keys": 13,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.6333,
+              0.8333,
+              0.9667,
+              1.0333,
+              1.1667,
+              1.6333,
+              1.7667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hair1",
+            "keys": 12,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.2333,
+              0.6333,
+              0.8333,
+              0.9667,
+              1.0333,
+              1.1667,
+              1.6333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "front_shell",
+            "keys": 12,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.1,
+              0.6333,
+              1,
+              1.0333,
+              1.1667,
+              1.3667,
+              1.6333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "win",
+        "seconds": 4.0667,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 137,
+        "bones": [
+          "win_right_hand",
+          "win_left_hand",
+          "win_mouth",
+          "red_snail",
+          "idle10",
+          "idle9",
+          "tail",
+          "idle7",
+          "front",
+          "right_uppereyelid3",
+          "right_uppereyelid2",
+          "right_uppereyelid",
+          "right_upper_eyelid_all",
+          "right_eyepupil",
+          "right_eyebrow2",
+          "right_eyebrow"
+        ],
+        "slots": [
+          "pose_3_Rarm",
+          "left_hand",
+          "left_arm",
+          "win_mouth",
+          "win_right_hand",
+          "right_arm",
+          "right_hand",
+          "mouth",
+          "pose_3_body",
+          "pose_4_Larm",
+          "pose_4_hand",
+          "win_left_hand",
+          "right_uppereyelid2",
+          "idle",
+          "neck"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "win_mouth",
+            "keys": 15,
+            "first": 0,
+            "last": 4.0667,
+            "sample": [
+              0,
+              0.3333,
+              0.4,
+              0.5,
+              0.6667,
+              0.8,
+              1,
+              1.2667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "right_uppereyelid3",
+            "keys": 14,
+            "first": 0,
+            "last": 3.0333,
+            "sample": [
+              0,
+              0.2,
+              0.3333,
+              0.5,
+              0.6667,
+              0.8,
+              1,
+              1.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "right_uppereyelid2",
+            "keys": 14,
+            "first": 0,
+            "last": 3.0333,
+            "sample": [
+              0,
+              0.2,
+              0.3333,
+              0.5,
+              0.6667,
+              0.8,
+              1,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 3.9667,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 79,
+        "bones": [
+          "win_mouth",
+          "idle10",
+          "idle9",
+          "tail",
+          "idle7",
+          "right_uppereyelid3",
+          "right_uppereyelid2",
+          "right_uppereyelid",
+          "right_upper_eyelid_all",
+          "right_eyepupil",
+          "right_eyebrow2",
+          "right_eyebrow",
+          "right_eyeball",
+          "right_tentacle",
+          "mustache",
+          "hair3"
+        ],
+        "slots": [
+          "pose_3_Rarm",
+          "win_mouth",
+          "win_right_hand",
+          "pose_3_body",
+          "pose_4_Larm",
+          "pose_4_hand",
+          "win_left_hand"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "right_eyepupil2",
+            "keys": 13,
+            "first": 0,
+            "last": 3.6333,
+            "sample": [
+              0,
+              0.3667,
+              0.4333,
+              0.5,
+              0.6333,
+              1.7333,
+              1.8,
+              1.8667
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "right_eyeball",
+            "keys": 11,
+            "first": 0,
+            "last": 3.6333,
+            "sample": [
+              0,
+              0.3667,
+              0.5,
+              0.6333,
+              1,
+              1.7333,
+              1.8667,
+              2
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hair1",
+            "keys": 11,
+            "first": 0,
+            "last": 3.9667,
+            "sample": [
+              0,
+              0.2333,
+              1,
+              1.3333,
+              1.6667,
+              2,
+              2.2333,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "butter/racing-snail/character.json",
+    "sourceUrl": "https://butter.live.engine.io/racing-snail/v37/spine/Character/character.json",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,539 @@
+{
+  "versionUrl": "https://terminal-games.live.engine.io/the-regent/v1/",
+  "assets": [
+    {
+      "url": "https://terminal-games.live.engine.io/the-regent/v1/assets/index-CHBWh8aj.js",
+      "path": "terminal-games/the-regent/index-CHBWh8aj.js",
+      "sha256": "646674b38c846435f4f06424bfe701608bbbebd8a857392512d6fbaf467bc76e",
+      "bytes": 1059205,
+      "occurrenceId": "occ_2d37a6f6e3918be7b4ba68f81e96397599e1974c87bfa8a728926b51f793314c"
+    },
+    {
+      "url": "https://terminal-games.live.engine.io/the-regent/v1/assets/tr_character.skel",
+      "path": "terminal-games/the-regent/tr_character.skel",
+      "sha256": "5943cd7c6aebed703d2906f8e84f3cedd62b71e41ca3b2ab61f213d17d8369f3",
+      "bytes": 53841,
+      "occurrenceId": "occ_4f5d33ee6e4c95dd7761db3ecde704922a85bb87d655426fe83ba9cf4b0f5801"
+    }
+  ],
+  "code": [
+    {
+      "game": "terminal-games/the-regent",
+      "sourceFile": "index-CHBWh8aj.js",
+      "sourceSha256": "646674b38c846435f4f06424bfe701608bbbebd8a857392512d6fbaf467bc76e",
+      "method": "highlightBonusSymbols",
+      "excerptByteStart": 764372,
+      "excerptByteEndExclusive": 764912,
+      "excerptSha256": "de3ac50c95644860f2e386731a247d3946d7fa25eb4574a2ebf6d3a0850b8b23",
+      "wrappedFile": "terminal-games--the-regent--0.js",
+      "wrappedSha256": "69982e0901da8af3233c842445c038e46d1cec6b689c0b1c881d2f25c2c60148",
+      "calls": [
+        ".setAnimation(0,\"bonus_win\",!1)",
+        ".addAnimation(0,\"bonus_win\",!1,0)"
+      ],
+      "sourceUrl": "https://terminal-games.live.engine.io/the-regent/v1/assets/index-CHBWh8aj.js"
+    },
+    {
+      "game": "terminal-games/the-regent",
+      "sourceFile": "index-CHBWh8aj.js",
+      "sourceSha256": "646674b38c846435f4f06424bfe701608bbbebd8a857392512d6fbaf467bc76e",
+      "method": "resetHighlightBonusSymbols",
+      "excerptByteStart": 764912,
+      "excerptByteEndExclusive": 765122,
+      "excerptSha256": "5b4ec52a27c9e2304069e7ed5ff25628c7e38be3dbcda5233d755eebb0f9549c",
+      "wrappedFile": "terminal-games--the-regent--1.js",
+      "wrappedSha256": "bd844c6c707a68e5061e514da7853dea7a094997644db3be6ca747164c81a1e1",
+      "calls": [
+        ".setAnimation(0,\"bonus_static\",!0)"
+      ],
+      "sourceUrl": "https://terminal-games.live.engine.io/the-regent/v1/assets/index-CHBWh8aj.js"
+    },
+    {
+      "game": "terminal-games/the-regent",
+      "sourceFile": "index-CHBWh8aj.js",
+      "sourceSha256": "646674b38c846435f4f06424bfe701608bbbebd8a857392512d6fbaf467bc76e",
+      "method": "playFeatureAction",
+      "excerptByteStart": 706386,
+      "excerptByteEndExclusive": 706556,
+      "excerptSha256": "97f4c1a7990122cf7840f6b21d273aca07e7f6477993c5d071732694150b651f",
+      "wrappedFile": "terminal-games--the-regent--2.js",
+      "wrappedSha256": "0c7966c14e27d4ed9c1ae2479999ecd22682c02c016afc77ffe3691fcfb42252",
+      "calls": [
+        ".setAnimation(0,o.name,!1)"
+      ],
+      "sourceUrl": "https://terminal-games.live.engine.io/the-regent/v1/assets/index-CHBWh8aj.js"
+    },
+    {
+      "game": "terminal-games/the-regent",
+      "sourceFile": "index-CHBWh8aj.js",
+      "sourceSha256": "646674b38c846435f4f06424bfe701608bbbebd8a857392512d6fbaf467bc76e",
+      "method": "playBigWinAction",
+      "excerptByteStart": 706557,
+      "excerptByteEndExclusive": 706785,
+      "excerptSha256": "6dff6e991612bf4fd5af679f97a342ad413d27bc2039c700b2143f8ee17989b2",
+      "wrappedFile": "terminal-games--the-regent--3.js",
+      "wrappedSha256": "03070337a4ba265229cfadb8e2b8851769cb616e9b07ec194d6aa8661f60b33a",
+      "calls": [
+        ".setAnimation(0,o.name,!1)"
+      ],
+      "sourceUrl": "https://terminal-games.live.engine.io/the-regent/v1/assets/index-CHBWh8aj.js"
+    }
+  ],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 81,
+    "slots": 33,
+    "clips": [
+      {
+        "name": "active",
+        "seconds": 5,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY",
+          "Sequence",
+          "Event"
+        ],
+        "timelineCount": 61,
+        "bones": [
+          "a0",
+          "body",
+          "body3",
+          "body4",
+          "body5",
+          "body10",
+          "cloak",
+          "cloak2",
+          "cloak5",
+          "cloak9",
+          "eye",
+          "hand_L1",
+          "hand_L2",
+          "hand_L3",
+          "hand_L4",
+          "hand_L5"
+        ],
+        "slots": [
+          "a0",
+          "cloak2",
+          "hand_R4",
+          "holy2",
+          "Layer 18",
+          "radial",
+          "radial2",
+          "star2"
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "flare"
+          },
+          {
+            "t": 4,
+            "name": "settle"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "cloak",
+            "keys": 9,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2,
+              2.5,
+              3.5,
+              4,
+              4.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_L4",
+            "keys": 9,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4,
+              4.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_L5",
+            "keys": 9,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4,
+              4.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 8,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY",
+          "Sequence",
+          "Event"
+        ],
+        "timelineCount": 61,
+        "bones": [
+          "a0",
+          "body",
+          "body3",
+          "body4",
+          "body5",
+          "body10",
+          "cloak",
+          "cloak2",
+          "cloak5",
+          "cloak9",
+          "eye",
+          "hand_L1",
+          "hand_L2",
+          "hand_L3",
+          "hand_L4",
+          "hand_L5"
+        ],
+        "slots": [
+          "a0",
+          "cloak2",
+          "hand_R4",
+          "holy2",
+          "Layer 18",
+          "radial",
+          "radial2",
+          "star2"
+        ],
+        "events": [
+          {
+            "t": 4,
+            "name": "stir"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "cloak",
+            "keys": 13,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.5,
+              1.5,
+              2,
+              2.5,
+              3.5,
+              4,
+              4.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_L4",
+            "keys": 13,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4,
+              4.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "hand_L5",
+            "keys": 13,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4,
+              4.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "wake_5",
+        "seconds": 2,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 10,
+        "bones": [
+          "wake_nrg",
+          "wake_radial",
+          "wake_radial2"
+        ],
+        "slots": [
+          "wake_nrg",
+          "wake_radial",
+          "wake_radial2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wake_radial",
+            "keys": 5,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.15,
+              1,
+              1.15,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "wake_radial2",
+            "keys": 5,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.1,
+              1,
+              1.2,
+              2
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "wake_nrg",
+            "keys": 4,
+            "first": 0,
+            "last": 1.9,
+            "sample": [
+              0,
+              0.9,
+              1,
+              1.9
+            ]
+          }
+        ]
+      },
+      {
+        "name": "wake_3",
+        "seconds": 1,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "wake_nrg",
+          "wake_radial"
+        ],
+        "slots": [
+          "wake_nrg",
+          "wake_radial"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wake_radial",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.15,
+              1
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "wake_nrg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.9,
+            "sample": [
+              0,
+              0.9
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "wake_radial",
+            "keys": 2,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "wake_4",
+        "seconds": 2,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "wake_nrg",
+          "wake_radial"
+        ],
+        "slots": [
+          "wake_nrg",
+          "wake_radial"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wake_radial",
+            "keys": 5,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.15,
+              1,
+              1.15,
+              2
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "wake_nrg",
+            "keys": 4,
+            "first": 0,
+            "last": 1.9,
+            "sample": [
+              0,
+              0.9,
+              1,
+              1.9
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "wake_nrg",
+            "keys": 4,
+            "first": 0,
+            "last": 1.76667,
+            "sample": [
+              0,
+              1,
+              1.26667,
+              1.76667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "terminal-games/the-regent/tr_character.skel",
+    "sourceUrl": "https://terminal-games.live.engine.io/the-regent/v1/assets/tr_character.skel",
+    "clipCount": 5,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [
+    {
+      "path": "terminal-games/the-regent/index-CHBWh8aj.js",
+      "literalAssetPaths": [
+        "./assets/tr_master.atlas",
+        "./assets/tr_background.skel",
+        "./assets/tr_reelhouse.skel",
+        "./assets/tr_screens.skel",
+        "./assets/tr_symbols.skel",
+        "./assets/tr_character.skel",
+        "./assets/tr_feature.skel"
+      ],
+      "literalAnimationCalls": [
+        {
+          "call": "setAnimation",
+          "clip": "bonus_win",
+          "loop": false,
+          "byteOffset": 764623
+        },
+        {
+          "call": "addAnimation",
+          "clip": "bonus_win",
+          "loop": false,
+          "byteOffset": 764743
+        },
+        {
+          "call": "setAnimation",
+          "clip": "bonus_static",
+          "loop": true,
+          "byteOffset": 765085
+        },
+        {
+          "call": "setAnimation",
+          "clip": "base",
+          "loop": true,
+          "byteOffset": 995933
+        },
+        {
+          "call": "setAnimation",
+          "clip": "fs_totalwin",
+          "loop": false,
+          "byteOffset": 1045329
+        }
+      ]
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "В highlightBonusSymbols дорожка 0 запускает bonus_win один раз и допускает постановку повторов того же клипа в очередь. resetHighlightBonusSymbols возвращает bonus_static в цикл. Это две разные операции: подчеркнуть уже распознанный бонусный символ и восстановить постоянную подсветку."
+}

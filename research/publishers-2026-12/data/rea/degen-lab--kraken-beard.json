@@ -1,0 +1,1692 @@
+{
+  "versionUrl": "https://degen-lab.live.engine.io/kraken-beard/v3/",
+  "assets": [
+    {
+      "url": "https://degen-lab.live.engine.io/kraken-beard/v3/",
+      "path": "degen-lab/kraken-beard/index.html",
+      "sha256": "bf2312dd3d792ee7f8e9061ab8a67582c874bfeb3a16a73a008d2c4e09c6bb34",
+      "bytes": 2034902,
+      "coverage": "complete",
+      "occurrenceId": "occ_a8980fc16089a6c1bf40c4b85be317e044c97de8e7e8881470538c3b2679fbd8"
+    },
+    {
+      "path": "degen-lab/kraken-beard/bigwin.json",
+      "url": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/bigwin.json",
+      "bytes": 789128,
+      "sha256": "33ae98d33f637b77e390dd6c5e20466ac722cb6246cc9033d43a19d9f38c71ad",
+      "occurrenceId": "occ_ec9ee28fcd366bfcd45c9327a131f233d8aed005fac68055635dbe40059e6db9"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 75,
+    "slots": 59,
+    "clips": [
+      {
+        "name": "maxwin_loop",
+        "seconds": 2.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 56,
+        "bones": [
+          "bw_glow_maxwin",
+          "maxwin",
+          "mono_ember_1",
+          "mono_ember_2",
+          "mono_ember_3",
+          "mono_ember_4",
+          "mono_flash",
+          "rays",
+          "shine_maxwin_1",
+          "shine_maxwin_2",
+          "shine_maxwin_3",
+          "textmax_w1",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_maxwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "MONO_EMBER_4",
+          "MONO_FLASH",
+          "rays",
+          "SHINE_maxwin_1",
+          "SHINE_maxwin_2",
+          "SHINE_maxwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_maxwin",
+            "keys": 81,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 81,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "GLOWUIHIT",
+            "keys": 81,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "maxwin_in",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 53,
+        "bones": [
+          "bw_glow_maxwin",
+          "maxwin",
+          "mono_flash",
+          "rays",
+          "rt_burst",
+          "rt_pillar",
+          "shine_maxwin_1",
+          "shine_maxwin_2",
+          "shine_maxwin_3",
+          "textmax_w1",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_maxwin",
+          "FX_RT_BURST",
+          "FX_RT_PILLAR",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "MONO_EMBER_4",
+          "MONO_FLASH",
+          "rays",
+          "SHINE_maxwin_1",
+          "SHINE_maxwin_2",
+          "SHINE_maxwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_maxwin",
+            "keys": 31,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "FX_RT_BURST",
+            "keys": 31,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "FX_RT_PILLAR",
+            "keys": 31,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "maxwin_out",
+        "seconds": 0.7,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 52,
+        "bones": [
+          "bw_glow_maxwin",
+          "maxwin",
+          "mono_flash",
+          "rays",
+          "shine_maxwin_1",
+          "shine_maxwin_2",
+          "shine_maxwin_3",
+          "textmax_w1",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_maxwin",
+          "FX_RT_BURST",
+          "FX_RT_PILLAR",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "MONO_EMBER_4",
+          "MONO_FLASH",
+          "rays",
+          "SHINE_maxwin_1",
+          "SHINE_maxwin_2",
+          "SHINE_maxwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_maxwin",
+            "keys": 22,
+            "first": 0,
+            "last": 0.7,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "FX_RT_BURST",
+            "keys": 22,
+            "first": 0,
+            "last": 0.7,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "FX_RT_PILLAR",
+            "keys": 22,
+            "first": 0,
+            "last": 0.7,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset",
+          "Sequence"
+        ],
+        "timelineCount": 36,
+        "bones": [
+          "bigwin",
+          "bigwin_drape1_0",
+          "bigwin_drape1_1",
+          "bigwin_drape1_2",
+          "bigwin_drape2_0",
+          "bigwin_drape2_1",
+          "bigwin_drape2_2",
+          "bw_glow_bigwin",
+          "glow",
+          "mono_flash",
+          "rays",
+          "textbig",
+          "textbig_w1",
+          "textdegen",
+          "textmax",
+          "textmega"
+        ],
+        "slots": [
+          "BW_GLOW_bigwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_FLASH",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "winbons",
+            "keys": 7,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.2,
+              0.23333,
+              0.26667,
+              0.3,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textbig_w1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.26667,
+              0.36667,
+              0.5,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.23333,
+              0.36667,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 36,
+        "bones": [
+          "bw_glow_totalwin",
+          "mono_ember_1",
+          "mono_ember_2",
+          "mono_ember_3",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "texttotal_w1",
+          "text_chiffres",
+          "totalwin",
+          "totalwin_drape1_0",
+          "totalwin_drape1_1",
+          "totalwin_drape1_2"
+        ],
+        "slots": [
+          "BW_GLOW_totalwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_totalwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bw_glow_totalwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "texttotal",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 35,
+        "bones": [
+          "bw_glow_megawin",
+          "megawin",
+          "mono_ember_1",
+          "mono_ember_2",
+          "mono_ember_3",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textmega_w1",
+          "textmega_w2",
+          "textsuper",
+          "texttotal",
+          "text_chiffres"
+        ],
+        "slots": [
+          "BW_GLOW_megawin",
+          "glow",
+          "GLOWUIHIT",
+          "megawin_TEXTE2_ADD",
+          "megawin_TEXTE_ADD",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_megawin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bw_glow_megawin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "megawin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset",
+          "Sequence"
+        ],
+        "timelineCount": 34,
+        "bones": [
+          "bw_glow_totalwin",
+          "mono_flash",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "texttotal_w1",
+          "text_chiffres",
+          "totalwin",
+          "totalwin_drape1_0",
+          "totalwin_drape1_1",
+          "totalwin_drape1_2",
+          "totalwin_drape2_0",
+          "totalwin_drape2_1"
+        ],
+        "slots": [
+          "BW_GLOW_totalwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_FLASH",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "winbons",
+            "keys": 7,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.2,
+              0.23333,
+              0.26667,
+              0.33333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "texttotal_w1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.26667,
+              0.36667,
+              0.5,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.23333,
+              0.36667,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 31,
+        "bones": [
+          "bw_glow_superwin",
+          "mono_ember_1",
+          "mono_ember_2",
+          "superwin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "textsuper_w1",
+          "textsuper_w2",
+          "texttotal",
+          "text_chiffres"
+        ],
+        "slots": [
+          "BW_GLOW_superwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "rays",
+          "superwin_TEXTE2_ADD",
+          "superwin_TEXTE_ADD"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_superwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bw_glow_superwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "superwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "bw_glow_degenwin",
+          "degenwin",
+          "mono_ember_1",
+          "mono_ember_2",
+          "mono_ember_3",
+          "textbig",
+          "textdegen",
+          "textdegen_w1",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "text_chiffres"
+        ],
+        "slots": [
+          "BW_GLOW_degenwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_EMBER_1",
+          "MONO_EMBER_2",
+          "MONO_EMBER_3",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_degenwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bw_glow_degenwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "degenwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "bw_glow_megawin",
+          "megawin",
+          "mono_flash",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textmega_w1",
+          "textmega_w2",
+          "textsuper",
+          "texttotal",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_megawin",
+          "glow",
+          "GLOWUIHIT",
+          "megawin_TEXTE2_ADD",
+          "megawin_TEXTE_ADD",
+          "MONO_FLASH",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "winbons",
+            "keys": 7,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.2,
+              0.23333,
+              0.26667,
+              0.3,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textmega_w1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.26667,
+              0.36667,
+              0.5,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textmega_w2",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.3,
+              0.4,
+              0.53333,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "bw_glow_superwin",
+          "mono_flash",
+          "superwin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "textsuper_w1",
+          "textsuper_w2",
+          "texttotal",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_superwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_FLASH",
+          "rays",
+          "superwin_TEXTE2_ADD",
+          "superwin_TEXTE_ADD"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "winbons",
+            "keys": 7,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.2,
+              0.23333,
+              0.26667,
+              0.3,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textsuper_w1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.26667,
+              0.36667,
+              0.5,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textsuper_w2",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.3,
+              0.4,
+              0.53333,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 26,
+        "bones": [
+          "bigwin",
+          "bigwin_drape1_0",
+          "bigwin_drape1_1",
+          "bigwin_drape1_2",
+          "bigwin_drape2_0",
+          "bigwin_drape2_1",
+          "bigwin_drape2_2",
+          "bw_glow_bigwin",
+          "glow",
+          "rays",
+          "textbig",
+          "textbig_w1",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper"
+        ],
+        "slots": [
+          "BW_GLOW_bigwin",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "BW_GLOW_bigwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bigwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bw_glow_bigwin",
+            "keys": 41,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.03333,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.2,
+              0.23333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale"
+        ],
+        "timelineCount": 25,
+        "bones": [
+          "bigwin_drape1_0",
+          "bigwin_drape1_1",
+          "bigwin_drape1_2",
+          "bigwin_drape2_0",
+          "bigwin_drape2_1",
+          "bigwin_drape2_2",
+          "bw_glow_bigwin",
+          "glow",
+          "rays",
+          "textbig",
+          "textbig_w1",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal"
+        ],
+        "slots": [
+          "BW_GLOW_bigwin",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "bigwin_drape1_0",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "bigwin_drape1_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "bigwin_drape1_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 24,
+        "bones": [
+          "bw_glow_degenwin",
+          "degenwin",
+          "mono_flash",
+          "textbig",
+          "textdegen",
+          "textdegen_w1",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "text_chiffres",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_degenwin",
+          "glow",
+          "GLOWUIHIT",
+          "MONO_FLASH",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "winbons",
+            "keys": 7,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.2,
+              0.23333,
+              0.26667,
+              0.33333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textdegen_w1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.13333,
+              0.26667,
+              0.36667,
+              0.5,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.23333,
+              0.36667,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 23,
+        "bones": [
+          "bw_glow_totalwin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "texttotal_w1",
+          "totalwin_drape1_0",
+          "totalwin_drape1_1",
+          "totalwin_drape1_2",
+          "totalwin_drape2_0",
+          "totalwin_drape2_1",
+          "totalwin_drape2_2",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_totalwin",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "totalwin_drape1_0",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "totalwin_drape1_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "totalwin_drape1_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.43333,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale"
+        ],
+        "timelineCount": 22,
+        "bones": [
+          "bw_glow_megawin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textmega_w1",
+          "textmega_w2",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_megawin",
+          "glow",
+          "GLOWUIHIT",
+          "megawin_TEXTE2_ADD",
+          "megawin_TEXTE_ADD",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "GLOWUIHIT",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "megawin_TEXTE2_ADD",
+            "keys": 4,
+            "first": 0,
+            "last": 0.33333,
+            "sample": [
+              0,
+              0.2,
+              0.26667,
+              0.33333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale"
+        ],
+        "timelineCount": 22,
+        "bones": [
+          "bw_glow_superwin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "textsuper_w1",
+          "textsuper_w2",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_superwin",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "superwin_TEXTE2_ADD",
+          "superwin_TEXTE_ADD"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "GLOWUIHIT",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "rays",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.4,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "bw_glow_degenwin",
+          "textbig",
+          "textdegen",
+          "textdegen_w1",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "BW_GLOW_degenwin",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "GLOWUIHIT",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.43333,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "rays",
+            "keys": 4,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.16667,
+              0.4,
+              0.63333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "degen-lab/kraken-beard/bigwin.json",
+    "sourceUrl": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/bigwin.json",
+    "clipCount": 18,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [
+    {
+      "path": "degen-lab/kraken-beard/index.html",
+      "literalAssetPaths": [
+        "../../assets/spine/symbols.skel",
+        "../../assets/spine/atlas/x04/symbols.atlas",
+        "../../assets/spine/atlas/x06/symbols.atlas",
+        "../../assets/spine/atlas/x1/symbols.atlas",
+        "../../assets/spine/FX_OUT_OCEAN.skel",
+        "../../assets/spine/atlas/x04/FX_OUT_OCEAN.atlas",
+        "../../assets/spine/atlas/x06/FX_OUT_OCEAN.atlas",
+        "../../assets/spine/boost.skel",
+        "../../assets/spine/atlas/x04/boost.atlas",
+        "../../assets/spine/atlas/x06/boost.atlas",
+        "../../assets/spine/multi.skel",
+        "../../assets/spine/atlas/x04/multi.atlas",
+        "../../assets/spine/atlas/x06/multi.atlas",
+        "../../assets/spine/chara.skel",
+        "../../assets/spine/atlas/x1/chara.atlas",
+        "../../assets/spine/atlas/x06/chara.atlas",
+        "../../assets/spine/bigwin.json",
+        "../../assets/spine/atlas/x1/bigwin.atlas",
+        "../../assets/spine/atlas/x06/bigwin.atlas",
+        "../../assets/spine/maxpanel.skel",
+        "../../assets/spine/atlas/x1/maxpanel.atlas",
+        "../../assets/spine/atlas/x06/maxpanel.atlas",
+        "../../assets/spine/transition.skel",
+        "../../assets/spine/atlas/x06/transition.atlas",
+        "../../assets/spine/atlas/x04/transition.atlas",
+        "../../assets/spine/freespins.skel",
+        "../../assets/spine/atlas/x1/freespins.atlas",
+        "../../assets/spine/atlas/x06/freespins.atlas",
+        "../../assets/spine/logo.skel",
+        "../../assets/spine/atlas/x1/logo.atlas",
+        "../../assets/spine/atlas/x06/logo.atlas",
+        "../../assets/spine/board.skel",
+        "../../assets/spine/atlas/x1/board.atlas",
+        "../../assets/spine/atlas/x06/board.atlas",
+        "../../assets/spine/background.skel",
+        "../../assets/spine/atlas/x1/background.atlas",
+        "../../assets/spine/atlas/x06/background.atlas",
+        "../../assets/spine/boardmotion.skel",
+        "../../assets/spine/atlas/boardmotion.atlas",
+        "../../assets/audio/sounds.json"
+      ],
+      "literalAnimationCalls": [
+        {
+          "call": "setAnimation",
+          "clip": "board_in",
+          "loop": false,
+          "byteOffset": 1480823
+        },
+        {
+          "call": "setAnimation",
+          "clip": "sp2_static",
+          "loop": false,
+          "byteOffset": 1493158
+        },
+        {
+          "call": "setAnimation",
+          "clip": "sp2_land",
+          "loop": false,
+          "byteOffset": 1493239
+        },
+        {
+          "call": "addAnimation",
+          "clip": "sp2_idle",
+          "loop": true,
+          "byteOffset": 1493311
+        },
+        {
+          "call": "setAnimation",
+          "clip": "sp2_idle",
+          "loop": true,
+          "byteOffset": 1493406
+        },
+        {
+          "call": "setAnimation",
+          "clip": "multi_idle",
+          "loop": true,
+          "byteOffset": 1495214
+        },
+        {
+          "call": "setAnimation",
+          "clip": "sp2_boost_core",
+          "loop": false,
+          "byteOffset": 1528718
+        },
+        {
+          "call": "setAnimation",
+          "clip": "sp2_zone",
+          "loop": false,
+          "byteOffset": 1529053
+        }
+      ]
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "Множитель различает падение и слияние. При drop он выбирает multi_drop, в другом акценте — multi_merge. Для слияния обработчик завершения возвращает состояние ожидания. В усилении центральная дорожка играет sp2_boost_core и ставит sp2_idle в очередь. Руки запускаются на отдельных дорожках с индивидуальными смещениями armAt, поэтому их акценты могут следовать друг за другом.",
+  "codeEvidence": [
+    {
+      "assetPath": "degen-lab/kraken-beard/index.html",
+      "byteStart": 1495766,
+      "byteEndExclusive": 1495808,
+      "literal": "o.kind===\"drop\"?\"multi_drop\":\"multi_merge\""
+    },
+    {
+      "assetPath": "degen-lab/kraken-beard/index.html",
+      "byteStart": 1528719,
+      "byteEndExclusive": 1528750,
+      "literal": "setAnimation(0,\"sp2_boost_core\""
+    },
+    {
+      "assetPath": "degen-lab/kraken-beard/index.html",
+      "byteStart": 1528870,
+      "byteEndExclusive": 1528885,
+      "literal": "o.arms.forEach("
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "versionUrl": "https://uppercut.live.engine.io/mayan-gate/v2/",
+  "assets": [
+    {
+      "url": "https://uppercut.live.engine.io/mayan-gate/v2/assets/myg_gatewild.skel",
+      "path": "uppercut/mayan-gate/myg_gatewild.skel",
+      "sha256": "e96a2b49f940e471b0f2f0ee59b255b591297d57e11b49a6d50b5a4cde9a4cc1",
+      "bytes": 47018,
+      "occurrenceId": "occ_d4db5429ed0e7c46b50a55165f25baa29b2db5fb67e4855b18ecfa21c3717298"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 46,
+    "slots": 55,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 0.87,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Event"
+        ],
+        "timelineCount": 42,
+        "bones": [
+          "bone_mult",
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_arm_l",
+          "g_chest",
+          "g_crest",
+          "g_hand_l",
+          "g_head",
+          "g_wband"
+        ],
+        "slots": [
+          "fx_column",
+          "fx_eye_l",
+          "fx_eye_r",
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "fx_star",
+          "g_bolt",
+          "g_claws_l",
+          "g_claws_r",
+          "g_eyes",
+          "g_frame_lit",
+          "g_multglow",
+          "g_wclip0",
+          "g_wclip1"
+        ],
+        "events": [
+          {
+            "t": 0.1,
+            "name": "count"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "fx_rail0",
+            "keys": 17,
+            "first": 0,
+            "last": 0.869,
+            "sample": [
+              0,
+              0.05437,
+              0.10875,
+              0.16312,
+              0.2175,
+              0.27187,
+              0.32625,
+              0.38062
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail1",
+            "keys": 17,
+            "first": 0,
+            "last": 0.869,
+            "sample": [
+              0,
+              0.05437,
+              0.10875,
+              0.16312,
+              0.2175,
+              0.27187,
+              0.32625,
+              0.38062
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail2",
+            "keys": 17,
+            "first": 0,
+            "last": 0.869,
+            "sample": [
+              0,
+              0.05437,
+              0.10875,
+              0.16312,
+              0.2175,
+              0.27187,
+              0.32625,
+              0.38062
+            ]
+          }
+        ]
+      },
+      {
+        "name": "drop",
+        "seconds": 0.56,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "Event"
+        ],
+        "timelineCount": 62,
+        "bones": [
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "fx_star",
+          "g_arm_l",
+          "g_arm_r",
+          "g_body",
+          "g_cape_l",
+          "g_cape_r",
+          "g_cap_b",
+          "g_card",
+          "g_fig",
+          "g_head",
+          "g_impact",
+          "g_shadow"
+        ],
+        "slots": [
+          "fx_column",
+          "fx_dust",
+          "fx_eye_l",
+          "fx_eye_r",
+          "fx_flames",
+          "fx_pillar",
+          "fx_puff",
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "fx_star",
+          "g_bolt",
+          "g_capflash_b",
+          "g_capflash_t",
+          "g_cap_b"
+        ],
+        "events": [
+          {
+            "t": 0.3,
+            "name": "impact"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "fx_pillar",
+            "keys": 10,
+            "first": 0.08,
+            "last": 0.455,
+            "sample": [
+              0.08,
+              0.12167,
+              0.16333,
+              0.205,
+              0.24667,
+              0.28833,
+              0.33,
+              0.37167
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_dust",
+            "keys": 8,
+            "first": 0.3,
+            "last": 0.55,
+            "sample": [
+              0.3,
+              0.33571,
+              0.37143,
+              0.40714,
+              0.44286,
+              0.47857,
+              0.51429,
+              0.55
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_flames",
+            "keys": 8,
+            "first": 0.3,
+            "last": 0.53333,
+            "sample": [
+              0.3,
+              0.33333,
+              0.36667,
+              0.4,
+              0.43333,
+              0.46667,
+              0.5,
+              0.53333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mult_reveal",
+        "seconds": 0.3,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Scale",
+          "Event"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "bone_mult",
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_impact"
+        ],
+        "slots": [
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_claws_l",
+          "g_claws_r",
+          "g_eyes",
+          "g_impact",
+          "g_multglow"
+        ],
+        "events": [
+          {
+            "t": 0.06,
+            "name": "pop"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "fx_rail0",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail2",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 4,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 67,
+        "bones": [
+          "fx_ember0",
+          "fx_ember1",
+          "fx_ember2",
+          "fx_ember3",
+          "fx_ember4",
+          "fx_ember5",
+          "g_arm_l",
+          "g_arm_r",
+          "g_body",
+          "g_cape_l",
+          "g_cape_r",
+          "g_chest",
+          "g_crest",
+          "g_fband",
+          "g_hand_l",
+          "g_head"
+        ],
+        "slots": [
+          "fx_ember0",
+          "fx_ember1",
+          "fx_ember2",
+          "fx_ember3",
+          "fx_ember4",
+          "fx_ember5",
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_bolt",
+          "g_claws_l",
+          "g_claws_r",
+          "g_eyes",
+          "g_fclip0",
+          "g_fclip1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "g_arm_l",
+            "keys": 81,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.05,
+              0.1,
+              0.15,
+              0.2,
+              0.25,
+              0.3,
+              0.35
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "g_arm_r",
+            "keys": 81,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.05,
+              0.1,
+              0.15,
+              0.2,
+              0.25,
+              0.3,
+              0.35
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "g_body",
+            "keys": 81,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.05,
+              0.1,
+              0.15,
+              0.2,
+              0.25,
+              0.3,
+              0.35
+            ]
+          }
+        ]
+      },
+      {
+        "name": "spin_away",
+        "seconds": 0.3,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 18,
+        "bones": [
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_body",
+          "g_card",
+          "g_head"
+        ],
+        "slots": [
+          "fx_rail0",
+          "fx_rail1",
+          "fx_rail2",
+          "fx_rail3",
+          "g_claws_l",
+          "g_claws_r",
+          "g_eyes"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "fx_rail0",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail1",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "fx_rail2",
+            "keys": 6,
+            "first": 0,
+            "last": 0.299,
+            "sample": [
+              0,
+              0.06667,
+              0.12,
+              0.16667,
+              0.23333,
+              0.299
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "uppercut/mayan-gate/myg_gatewild.skel",
+    "sourceUrl": "https://uppercut.live.engine.io/mayan-gate/v2/assets/myg_gatewild.skel",
+    "clipCount": 5,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,900 @@
+{
+  "versionUrl": "https://spinify.live.engine.io/relic-raiders/v74/",
+  "assets": [
+    {
+      "url": "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/RelicCollector/collector.json",
+      "path": "spinify/relic-raiders/collector.json",
+      "sha256": "d0479ce9a143ceaa546981d9f52f7d01e510806f901a0f4352fa499fe5a3cfeb",
+      "bytes": 27189,
+      "occurrenceId": "occ_8753270aa03438c37a4a2d661a27f6a78d7e455369d474bde045e876bcf3664c"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 13,
+    "slots": 11,
+    "clips": [
+      {
+        "name": "collector_win_DEMO",
+        "seconds": 1.2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0",
+          "collector_win_FX"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "collector_win_FX",
+          "light",
+          "Super_Key",
+          "Super_Key2",
+          "Super_Key3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 37,
+            "first": 0,
+            "last": 1.2,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "collector_FX_0",
+            "keys": 31,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "collector_win_FX",
+            "keys": 24,
+            "first": 0.4333,
+            "last": 1.2,
+            "sample": [
+              0.4333,
+              0.4667,
+              0.5,
+              0.5333,
+              0.5667,
+              0.6,
+              0.6333,
+              0.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "collector_win_FX",
+        "seconds": 1.2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "timelineCount": 9,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_win_FX"
+        ],
+        "slots": [
+          "bg",
+          "collector_win_FX",
+          "front",
+          "grad",
+          "light",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 37,
+            "first": 0,
+            "last": 1.2,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "collector_win_FX",
+            "keys": 24,
+            "first": 0.4333,
+            "last": 1.2,
+            "sample": [
+              0.4333,
+              0.4667,
+              0.5,
+              0.5333,
+              0.5667,
+              0.6,
+              0.6333,
+              0.6667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "light",
+            "keys": 2,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "collector_getkey",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "light",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "collector_FX_0",
+            "keys": 8,
+            "first": 0.6,
+            "last": 0.8333,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8,
+              0.8333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "light",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "collector_win",
+        "seconds": 1.2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "MAIN",
+          "bg",
+          "collector_FX_0"
+        ],
+        "slots": [
+          "collector_FX_0",
+          "light",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 37,
+            "first": 0,
+            "last": 1.2,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "collector_FX_0",
+            "keys": 31,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "light",
+            "keys": 2,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_2",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 12,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_3",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 12,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_1",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 12,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_2",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 12,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_1",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_3",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_2",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_3",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_1",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate"
+        ],
+        "timelineCount": 10,
+        "bones": [
+          "Super_Key",
+          "MAIN"
+        ],
+        "slots": [
+          "bg",
+          "front",
+          "glow",
+          "grad",
+          "outer_glow",
+          "Super_Key"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "MAIN",
+            "keys": 7,
+            "first": 0.6,
+            "last": 0.8,
+            "sample": [
+              0.6,
+              0.6333,
+              0.6667,
+              0.7,
+              0.7333,
+              0.7667,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 3,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.2,
+              0.8
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "outer_glow",
+            "keys": 2,
+            "first": 0.6,
+            "last": 1,
+            "sample": [
+              0.6,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "spinify/relic-raiders/collector.json",
+    "sourceUrl": "https://spinify.live.engine.io/relic-raiders/v74/GameAssets/RelicCollector/collector.json",
+    "clipCount": 13,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

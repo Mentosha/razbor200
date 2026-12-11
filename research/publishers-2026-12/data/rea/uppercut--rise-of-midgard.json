@@ -1,0 +1,350 @@
+{
+  "versionUrl": "https://uppercut.live.engine.io/rise-of-midgard/v2/",
+  "assets": [
+    {
+      "url": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reel_antic.skel",
+      "path": "uppercut/rise-of-midgard/rom_reel_antic.skel",
+      "sha256": "67018f272244b65f40a89868dec2d8773397f729dfef03efdddd2bfb9ff27272",
+      "bytes": 145635,
+      "occurrenceId": "occ_1060c2769d70ead3068381c7b892d5a96877a706b12b429192e4629a49f6074c"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 106,
+    "slots": 49,
+    "clips": [
+      {
+        "name": "loop",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Event"
+        ],
+        "timelineCount": 215,
+        "bones": [
+          "au_a0",
+          "au_a0_0",
+          "au_a0_1",
+          "au_a0_2",
+          "au_a0_3",
+          "au_a0_4",
+          "au_a0_5",
+          "au_a0_6",
+          "au_a1",
+          "au_a1_0",
+          "au_a1_1",
+          "au_a1_2",
+          "au_a1_3",
+          "au_a1_4",
+          "au_a1_5",
+          "au_a1_6"
+        ],
+        "slots": [
+          "au_arc0",
+          "au_arc1",
+          "au_arc2",
+          "au_arc3",
+          "au_arc4",
+          "au_arc5",
+          "au_arc6",
+          "au_arc7",
+          "au_band0",
+          "au_band1",
+          "au_basecore",
+          "au_baseglow",
+          "au_cap_b",
+          "au_cap_t",
+          "au_fill",
+          "au_g0"
+        ],
+        "events": [
+          {
+            "t": 0.25,
+            "name": "pulse"
+          },
+          {
+            "t": 0.75,
+            "name": "pulse"
+          },
+          {
+            "t": 1.25,
+            "name": "pulse"
+          },
+          {
+            "t": 1.75,
+            "name": "pulse"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "au_basecore",
+            "keys": 125,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_baseglow",
+            "keys": 125,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_cap_b",
+            "keys": 125,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          }
+        ]
+      },
+      {
+        "name": "end",
+        "seconds": 0.33,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 214,
+        "bones": [
+          "au_a0",
+          "au_a0_0",
+          "au_a0_1",
+          "au_a0_2",
+          "au_a0_3",
+          "au_a0_4",
+          "au_a0_5",
+          "au_a0_6",
+          "au_a1",
+          "au_a1_0",
+          "au_a1_1",
+          "au_a1_2",
+          "au_a1_3",
+          "au_a1_4",
+          "au_a1_5",
+          "au_a1_6"
+        ],
+        "slots": [
+          "au_arc0",
+          "au_arc1",
+          "au_arc2",
+          "au_arc3",
+          "au_arc4",
+          "au_arc5",
+          "au_arc6",
+          "au_arc7",
+          "au_band0",
+          "au_band1",
+          "au_basecore",
+          "au_baseglow",
+          "au_cap_b",
+          "au_cap_t",
+          "au_fill",
+          "au_g0"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "au_basecore",
+            "keys": 22,
+            "first": 0,
+            "last": 0.33,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_baseglow",
+            "keys": 22,
+            "first": 0,
+            "last": 0.33,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_cap_b",
+            "keys": 22,
+            "first": 0,
+            "last": 0.33,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          }
+        ]
+      },
+      {
+        "name": "start",
+        "seconds": 0.45,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 214,
+        "bones": [
+          "au_a0",
+          "au_a0_0",
+          "au_a0_1",
+          "au_a0_2",
+          "au_a0_3",
+          "au_a0_4",
+          "au_a0_5",
+          "au_a0_6",
+          "au_a1",
+          "au_a1_0",
+          "au_a1_1",
+          "au_a1_2",
+          "au_a1_3",
+          "au_a1_4",
+          "au_a1_5",
+          "au_a1_6"
+        ],
+        "slots": [
+          "au_arc0",
+          "au_arc1",
+          "au_arc2",
+          "au_arc3",
+          "au_arc4",
+          "au_arc5",
+          "au_arc6",
+          "au_arc7",
+          "au_band0",
+          "au_band1",
+          "au_basecore",
+          "au_baseglow",
+          "au_cap_b",
+          "au_cap_t",
+          "au_fill",
+          "au_g0"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "au_basecore",
+            "keys": 28,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_baseglow",
+            "keys": 28,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "au_cap_b",
+            "keys": 28,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.0167,
+              0.03333,
+              0.05,
+              0.06667,
+              0.0833,
+              0.1,
+              0.1167
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "uppercut/rise-of-midgard/rom_reel_antic.skel",
+    "sourceUrl": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_reel_antic.skel",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

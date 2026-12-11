@@ -1,0 +1,134 @@
+[
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/boxer/boxer.skel",
+    "sha256": "de36b95bd0bf133bb8cd668a7f8c4d4d0ba9bdf997e41a8f5791df522157ee0f",
+    "version": "4.2.43",
+    "spine_bones": 17,
+    "clip_duration_s": {
+      "idle": 2,
+      "land": 0.5,
+      "punch": 0.33333,
+      "punch2": 0.33333,
+      "punch_miss": 0.5
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/h1_static.skel",
+    "sha256": "1f2eaf30a58cbba4610fe41e6991e4a67abd8d0fa8c14cb31a922a566ebfa2c1",
+    "version": "4.2.43",
+    "spine_bones": 14,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/h2_static.skel",
+    "sha256": "18ed8588573d57daeae56dd8b32014decef562d8f60a855917e697bbae21149e",
+    "version": "4.2.43",
+    "spine_bones": 24,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/h3_static.skel",
+    "sha256": "536a4cbb6b4b586b8b9dbabecda10ba2f60ff3404f122891bfa9eb301b475636",
+    "version": "4.2.43",
+    "spine_bones": 20,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/h4_static.skel",
+    "sha256": "5a1958708cb3533615e06c52a35335e868c0c67223633752c8d98319c6a51cf6",
+    "version": "4.2.43",
+    "spine_bones": 27,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/l1_static.skel",
+    "sha256": "1e6cdbe4763919c58fbc81b56e798be62c4e1ea32bacde85a2fc889297e82990",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/l2_static.skel",
+    "sha256": "3b5ec3120be3575ca62d6916f4a3a071efae31430632b93d84b88142e96da3d7",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/l3_static.skel",
+    "sha256": "e4c06d5484cccc00e53eb0355369e2bb63d33641dab2ae399bcaf5cbb17951bc",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/l4_static.skel",
+    "sha256": "4507ebb635d013f9f48185447cfeac280b32e2181a8df92dbb358d4f163afce1",
+    "version": "4.2.43",
+    "spine_bones": 5,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/prize_static.skel",
+    "sha256": "d68635d616e9bc5187e05d90d96c555315973ce34df359daa15e74557cebe0b5",
+    "version": "4.2.43",
+    "spine_bones": 25,
+    "clip_duration_s": {}
+  },
+  {
+    "source": "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/symbols.skel",
+    "sha256": "2d12d69ebec36e534ecdc4611ec120662ef2471c115aa4d01743108ff4b77779",
+    "version": "4.2.43",
+    "spine_bones": 149,
+    "clip_duration_s": {
+      "dissolve": 0,
+      "dynamite_active": 1.6,
+      "h1_punched": 0.33333,
+      "h1_static": 0,
+      "h1_win": 2,
+      "h2_punched": 0.33333,
+      "h2_static": 0,
+      "h2_win": 2,
+      "h3_punched": 0.33333,
+      "h3_static": 0,
+      "h3_win": 2,
+      "h4_punched": 0.33333,
+      "h4_static": 0,
+      "h4_win": 2,
+      "l1_punched": 0.33333,
+      "l1_static": 0,
+      "l1_win": 2,
+      "l2_punched": 0.33333,
+      "l2_static": 0,
+      "l2_win": 2,
+      "l3_punched": 0.33333,
+      "l3_static": 0,
+      "l3_win": 2,
+      "l4_punched": 0.33333,
+      "l4_static": 0,
+      "l4_win": 2,
+      "magnet_active": 1,
+      "multiplier_idle": 1,
+      "multiplier_up": 0.26667,
+      "null_dodge": 0.36667,
+      "null_static": 0,
+      "prize_broken": 0,
+      "prize_collection": 0.86667,
+      "prize_dissolve": 1,
+      "prize_empty": 0,
+      "prize_idle": 0.26667,
+      "prize_land": 0.53333,
+      "prize_multiplied": 0.53333,
+      "prize_punched": 0.33333,
+      "prize_static": 0,
+      "prize_sticky_idle": 0,
+      "prize_win": 2,
+      "spotlight": 0,
+      "archive/h1_punched_old": 0.63333,
+      "archive/h2_punched_old": 0.46667,
+      "archive/h3_punched_old": 0.46667,
+      "archive/h4_punched_old": 0.5,
+      "archive/magnet_loop": 2
+    }
+  }
+]

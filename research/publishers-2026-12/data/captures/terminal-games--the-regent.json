@@ -1,0 +1,82 @@
+{
+  "key": "terminal-games/the-regent",
+  "build": "https://terminal-games.live.engine.io/the-regent/v1/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/terminal-games/the-regent",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 5.53,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 18.86,
+      "words": "LAND 3 BONUS TO LOCK THREE ORBIT RINGS AND WAKE THE RECENT CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 23.02,
+      "words": "BALANCE $1,000.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 25.45,
+      "words": "BALANCE $1,000.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 28.97,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 31.94,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 34.89,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 39.05,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 43.22,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 30.16,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "s",
+        "reveal",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 21.3,
+      "action": "click",
+      "xy": [
+        439,
+        485
+      ]
+    },
+    {
+      "t": 28.39,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

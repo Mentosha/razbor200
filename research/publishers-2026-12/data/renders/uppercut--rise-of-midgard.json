@@ -1,0 +1,18 @@
+{
+  "game": "uppercut/rise-of-midgard",
+  "source": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/rom_transition.skel",
+  "atlas": "https://uppercut.live.engine.io/rise-of-midgard/v2/assets/hd/rom_transition.atlas",
+  "version": "4.3.26",
+  "clip": "transition",
+  "duration": 2.5,
+  "fps": 30,
+  "samples": 76,
+  "speed": [
+    1
+  ],
+  "resourcesMax": [
+    35.9,
+    80.2,
+    5
+  ]
+}

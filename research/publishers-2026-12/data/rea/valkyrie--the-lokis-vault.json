@@ -1,0 +1,94 @@
+{
+  "versionUrl": "https://valkyrie.live.engine.io/the-lokis-vault/v74/",
+  "assets": [
+    {
+      "url": "https://valkyrie.live.engine.io/the-lokis-vault/v74/misc/global_multiplier.json",
+      "path": "valkyrie/the-lokis-vault/global_multiplier.json",
+      "sha256": "04b2ed4c859a6bbbada55ea9e1ffa08610429617e85d69158a33ac6bab8fcbcb",
+      "bytes": 2660,
+      "occurrenceId": "occ_4303f12a43cde976898b4d093693f13890a1abe0f3af081be4e9ef0463ef0467"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 9,
+    "slots": 6,
+    "clips": [
+      {
+        "name": "increase",
+        "seconds": 0.7333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Event"
+        ],
+        "timelineCount": 10,
+        "bones": [
+          "glow_multiplier",
+          "multiplier_numb"
+        ],
+        "slots": [
+          "flare2",
+          "light",
+          "light2",
+          "light5",
+          "multiplier_numb",
+          "ray19"
+        ],
+        "events": [
+          {
+            "t": 0.2667,
+            "name": "increase"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "multiplier_numb",
+            "keys": 4,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.2333,
+              0.4333,
+              0.5667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "flare2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.2333,
+              0.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "light",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.2667,
+              0.5667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "valkyrie/the-lokis-vault/global_multiplier.json",
+    "sourceUrl": "https://valkyrie.live.engine.io/the-lokis-vault/v74/misc/global_multiplier.json",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

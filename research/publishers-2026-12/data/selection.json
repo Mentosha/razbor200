@@ -1,0 +1,1042 @@
+{
+  "range": "30d",
+  "category": "turnover",
+  "from": "2026-11-11",
+  "to": "2026-12-11",
+  "retrievedUtc": "2026-12-11T14:51:34.057432+00:00",
+  "publishers": [
+    {
+      "rank": 1,
+      "name": "Valkyrie",
+      "slug": "valkyrie",
+      "liveGames": 27,
+      "turnoverUsd": 2143313396,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 1,
+          "name": "Waylanders Forge",
+          "slug": "waylanders-forge",
+          "turnoverUsd": 1772506575,
+          "bets": 124500258,
+          "players": 125801,
+          "image": "019c9895-cf20-725e-8fdb-c47989b2fed3",
+          "details": "games/valkyrie/waylanders-forge.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 3,
+          "name": "Odins Vault",
+          "slug": "odins-vault",
+          "turnoverUsd": 121680383,
+          "bets": 47629584,
+          "players": 76391,
+          "image": "01a01a46-6490-7b78-b8a1-f5143033b4d4",
+          "details": "games/valkyrie/odins-vault.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 13,
+          "name": "Lokis Vault",
+          "slug": "the-lokis-vault",
+          "turnoverUsd": 26451984,
+          "bets": 19392727,
+          "players": 4788,
+          "image": "019facb1-e068-78c6-90f0-ce8d5b947440",
+          "details": "games/valkyrie/the-lokis-vault.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 18,
+          "name": "Hooked",
+          "slug": "hooked",
+          "turnoverUsd": 23702777,
+          "bets": 89817406,
+          "players": 32960,
+          "image": "01a21543-53f5-744c-b9e5-35ed2c617671",
+          "details": "games/valkyrie/hooked.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 20,
+          "name": "Red Strike",
+          "slug": "red-strike",
+          "turnoverUsd": 20944327,
+          "bets": 7744028,
+          "players": 17694,
+          "image": "019ecaa9-418f-7a8e-a941-6a995a1d6900",
+          "details": "games/valkyrie/red-strike.json"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Degen Lab",
+      "slug": "degen-lab",
+      "liveGames": 23,
+      "turnoverUsd": 806978253,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "unfilteredRankInPublisher": 3,
+          "globalRank": 204,
+          "name": "Meat Grinder",
+          "slug": "meat-grinder",
+          "turnoverUsd": 2432723,
+          "bets": 1442563,
+          "players": 10371,
+          "image": "01a1d9b4-8a83-749d-9c7d-dbb72b824a6c",
+          "details": "games/degen-lab/meat-grinder.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "unfilteredRankInPublisher": 4,
+          "globalRank": 232,
+          "name": "Drool Tomb",
+          "slug": "drool-tomb",
+          "turnoverUsd": 2115376,
+          "bets": 788377,
+          "players": 8339,
+          "image": "01a1f89b-a65c-7010-b3d6-9876498994b4",
+          "details": "games/degen-lab/drool-tomb.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "unfilteredRankInPublisher": 5,
+          "globalRank": 243,
+          "name": "Five Fangs",
+          "slug": "five-fangs",
+          "turnoverUsd": 2006248,
+          "bets": 1162848,
+          "players": 7477,
+          "image": "01a1250f-7cb1-7b2e-ab7d-5abfbaff07ee",
+          "details": "games/degen-lab/five-fangs.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "unfilteredRankInPublisher": 6,
+          "globalRank": 284,
+          "name": "Kraken Beard",
+          "slug": "kraken-beard",
+          "turnoverUsd": 1616015,
+          "bets": 713791,
+          "players": 7282,
+          "image": "01a22183-dbf3-73a6-a7b1-2dac1e811934",
+          "details": "games/degen-lab/kraken-beard.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "unfilteredRankInPublisher": 9,
+          "globalRank": 516,
+          "name": "Bone Lich",
+          "slug": "bone-lich",
+          "turnoverUsd": 735219,
+          "bets": 1345059,
+          "players": 4311,
+          "image": "01a1b60a-84d2-7b47-9aa4-3d472f322079",
+          "details": "games/degen-lab/bone-lich.json"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Donut Gaming",
+      "slug": "donut-gaming",
+      "liveGames": 27,
+      "turnoverUsd": 280509352,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 4,
+          "name": "Ganja Snail",
+          "slug": "ganja-snail",
+          "turnoverUsd": 112546915,
+          "bets": 99352681,
+          "players": 187166,
+          "image": "019fa867-515f-7d68-a853-cfa41a6c5e3f",
+          "details": "games/donut-gaming/ganja-snail.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 8,
+          "name": "Day Zero Outbreak",
+          "slug": "day-zero-outbreak",
+          "turnoverUsd": 42146139,
+          "bets": 4052957,
+          "players": 15294,
+          "image": "01a0bac4-1e59-7974-ade6-512011c0403f",
+          "details": "games/donut-gaming/day-zero-outbreak.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 11,
+          "name": "Arch Angel",
+          "slug": "arch-angel",
+          "turnoverUsd": 27366241,
+          "bets": 2611947,
+          "players": 11423,
+          "image": "019fe1e6-5689-777e-84e9-6a304950c849",
+          "details": "games/donut-gaming/arch-angel.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 41,
+          "name": "Retail Rampage",
+          "slug": "retail-rampage",
+          "turnoverUsd": 13103106,
+          "bets": 46686926,
+          "players": 36674,
+          "image": "01a1d1fb-e773-7aa8-8647-eb04ea3ddd91",
+          "details": "games/donut-gaming/retail-rampage.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 59,
+          "name": "Hot Tub Kuck",
+          "slug": "hot-tub-kuck",
+          "turnoverUsd": 9257374,
+          "bets": 9281052,
+          "players": 37769,
+          "image": "01a23401-aa9c-750f-91df-f3aaad4aefc4",
+          "details": "games/donut-gaming/hot-tub-kuck.json"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Paperclip Gaming",
+      "slug": "paperclip",
+      "liveGames": 78,
+      "turnoverUsd": 258519589,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 9,
+          "name": "Private Jet",
+          "slug": "private-jet",
+          "turnoverUsd": 36670299,
+          "bets": 20671205,
+          "players": 123323,
+          "image": "01a1867d-eda9-79b7-b856-97d0bfdb4fa7",
+          "details": "games/paperclip/private-jet.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 14,
+          "name": "Candy Dash 2",
+          "slug": "candy-dash-2",
+          "turnoverUsd": 26282445,
+          "bets": 7598347,
+          "players": 27652,
+          "image": "019ff3c8-dd7d-72de-ace5-0481101f3e7f",
+          "details": "games/paperclip/candy-dash-2.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 23,
+          "name": "Zeus Dash",
+          "slug": "zeus-dash",
+          "turnoverUsd": 19290063,
+          "bets": 24755277,
+          "players": 56266,
+          "image": "01a1c7ba-5e79-7749-a481-e4eb0cde4d08",
+          "details": "games/paperclip/zeus-dash.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 24,
+          "name": "Kraken Slayer",
+          "slug": "kraken-slayer",
+          "turnoverUsd": 18821385,
+          "bets": 15210922,
+          "players": 46129,
+          "image": "01a1514d-21b3-7c6b-90c7-a6a61665cd7e",
+          "details": "games/paperclip/kraken-slayer.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 27,
+          "name": "Midas Squares",
+          "slug": "midas-squares",
+          "turnoverUsd": 18156328,
+          "bets": 5923363,
+          "players": 36227,
+          "image": "01a15158-af8b-79b6-b85e-24476a2c98df",
+          "details": "games/paperclip/midas-squares.json"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Twist Gaming",
+      "slug": "twist",
+      "liveGames": 53,
+      "turnoverUsd": 153798698,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 7,
+          "name": "Bank Basher 2 Vegas",
+          "slug": "48-bank-basher-2",
+          "turnoverUsd": 48099949,
+          "bets": 12219089,
+          "players": 18626,
+          "image": "01a144dc-4fe5-7b26-867b-997566805d39",
+          "details": "games/twist/48-bank-basher-2.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 12,
+          "name": "Tongue Game",
+          "slug": "40-tongue-game",
+          "turnoverUsd": 26900327,
+          "bets": 18992573,
+          "players": 43491,
+          "image": "01a018ed-b5cc-7b0e-9f2e-02ca522baaae",
+          "details": "games/twist/40-tongue-game.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 42,
+          "name": "chop",
+          "slug": "55-chop",
+          "turnoverUsd": 12844960,
+          "bets": 7916508,
+          "players": 47920,
+          "image": "01a206be-7747-730c-9e2f-2f86a1e817d0",
+          "details": "games/twist/55-chop.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 46,
+          "name": "Welcome To Miami",
+          "slug": "70-sta",
+          "turnoverUsd": 11395640,
+          "bets": 4526369,
+          "players": 3803,
+          "image": "01a03187-3b9f-70da-9c54-61e1982c5643",
+          "details": "games/twist/70-sta.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 47,
+          "name": "Bank Basher",
+          "slug": "31_97",
+          "turnoverUsd": 11327685,
+          "bets": 7110053,
+          "players": 12642,
+          "image": "019b9c3b-0eb0-74db-9a1c-7c8914b80d0a",
+          "details": "games/twist/31_97.json"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Massive Studios",
+      "slug": "massive",
+      "liveGames": 49,
+      "turnoverUsd": 140704167,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 5,
+          "name": "Drac's Stacks",
+          "slug": "1_dracstacks",
+          "turnoverUsd": 56014192,
+          "bets": 1940721,
+          "players": 7758,
+          "image": "0198c6c4-62ea-7304-a44b-af9ad35d24b1",
+          "details": "games/massive/1_dracstacks.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 25,
+          "name": "Roosters 3",
+          "slug": "24_roosters3",
+          "turnoverUsd": 18688687,
+          "bets": 1589570,
+          "players": 8882,
+          "image": "019a4c43-1834-7409-b302-263e91b5c876",
+          "details": "games/massive/24_roosters3.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 45,
+          "name": "Magic Stacks",
+          "slug": "36_magicstacks",
+          "turnoverUsd": 11617514,
+          "bets": 133155,
+          "players": 1312,
+          "image": "019d1a61-a7d0-709e-85d9-56ebb3190c03",
+          "details": "games/massive/36_magicstacks.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 61,
+          "name": "Bonsai Banzai",
+          "slug": "4_bonsaibanzai",
+          "turnoverUsd": 8897588,
+          "bets": 1385322,
+          "players": 6527,
+          "image": "0198c6c3-447b-7ccc-91da-e1d0f67c8b3c",
+          "details": "games/massive/4_bonsaibanzai.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 101,
+          "name": "Hexappeal",
+          "slug": "17_hexappeal",
+          "turnoverUsd": 5627064,
+          "bets": 863111,
+          "players": 5506,
+          "image": "0198c6c5-66be-7316-9a2d-b5f78ca10c9a",
+          "details": "games/massive/17_hexappeal.json"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Titan Gaming",
+      "slug": "titan",
+      "liveGames": 84,
+      "turnoverUsd": 132155149,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 19,
+          "name": "Wizard 2000",
+          "slug": "wizard-2000",
+          "turnoverUsd": 22171443,
+          "bets": 1903583,
+          "players": 8482,
+          "image": "019df355-5a27-7443-b1b7-012db335b559",
+          "details": "games/titan/wizard-2000.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 44,
+          "name": "Ares No Mercy",
+          "slug": "ares-no-mercy",
+          "turnoverUsd": 12108940,
+          "bets": 16049447,
+          "players": 51271,
+          "image": "01a1c60d-52c2-73e6-898c-8668037c2485",
+          "details": "games/titan/ares-no-mercy.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 56,
+          "name": "Sugar Nana",
+          "slug": "sugar-nana",
+          "turnoverUsd": 9411870,
+          "bets": 5999289,
+          "players": 63641,
+          "image": "01a21341-e7fa-7232-83a7-59bb04b5929e",
+          "details": "games/titan/sugar-nana.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 65,
+          "name": "Chonk",
+          "slug": "chonk",
+          "turnoverUsd": 8553065,
+          "bets": 6286455,
+          "players": 43636,
+          "image": "01a1f01b-3f46-710f-a40e-6169e834f4b6",
+          "details": "games/titan/chonk.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 75,
+          "name": "Underworld 2",
+          "slug": "underworld-2",
+          "turnoverUsd": 7531212,
+          "bets": 5425803,
+          "players": 34143,
+          "image": "01a2375b-dd99-7542-883a-7b64f1d3be83",
+          "details": "games/titan/underworld-2.json"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Uppercut Gaming",
+      "slug": "uppercut",
+      "liveGames": 97,
+      "turnoverUsd": 96385763,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 17,
+          "name": "Phoenix 2000",
+          "slug": "phoenix-2000",
+          "turnoverUsd": 23703480,
+          "bets": 10819528,
+          "players": 71952,
+          "image": "01a19c2a-5782-7292-95ad-ab9c105dc91b",
+          "details": "games/uppercut/phoenix-2000.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 48,
+          "name": "Juicy 1000",
+          "slug": "juicy-1000",
+          "turnoverUsd": 11078293,
+          "bets": 3350119,
+          "players": 21436,
+          "image": "01a1f2b3-f893-7649-99d6-6a6827bd540a",
+          "details": "games/uppercut/juicy-1000.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 116,
+          "name": "Anubis Doubles",
+          "slug": "anubis-doubles",
+          "turnoverUsd": 4988949,
+          "bets": 1446877,
+          "players": 18529,
+          "image": "01a19aa6-dae3-7337-87ec-2841be345230",
+          "details": "games/uppercut/anubis-doubles.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 120,
+          "name": "Rise of Midgard",
+          "slug": "rise-of-midgard",
+          "turnoverUsd": 4738736,
+          "bets": 16614667,
+          "players": 25852,
+          "image": "01a1ae27-94f1-7c9c-b7bb-892c5169037d",
+          "details": "games/uppercut/rise-of-midgard.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 125,
+          "name": "Mayan Gate",
+          "slug": "mayan-gate",
+          "turnoverUsd": 4514749,
+          "bets": 12222605,
+          "players": 23567,
+          "image": "01a1c290-8cc0-7eab-aab2-fd0f88514595",
+          "details": "games/uppercut/mayan-gate.json"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Colorful Play",
+      "slug": "colorful-play",
+      "liveGames": 58,
+      "turnoverUsd": 93204100,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 16,
+          "name": "Graffiti Ways",
+          "slug": "graffiti-ways",
+          "turnoverUsd": 24459702,
+          "bets": 1978340,
+          "players": 8274,
+          "image": "019ec270-1279-74a6-82ac-f9b15f4538bf",
+          "details": "games/colorful-play/graffiti-ways.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 66,
+          "name": "Vice Cash",
+          "slug": "vice-cash",
+          "turnoverUsd": 8470624,
+          "bets": 12517294,
+          "players": 24208,
+          "image": "01a1b6d8-2140-7ef8-b73f-96df64f307c6",
+          "details": "games/colorful-play/vice-cash.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 100,
+          "name": "Sugar Rift 1K",
+          "slug": "sugar-gates-1k",
+          "turnoverUsd": 5662649,
+          "bets": 3654251,
+          "players": 8018,
+          "image": "01a08f77-11ad-7151-aab4-31ea0af2570b",
+          "details": "games/colorful-play/sugar-gates-1k.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 105,
+          "name": "Wild Storm 2",
+          "slug": "wild-storm-2",
+          "turnoverUsd": 5525641,
+          "bets": 3196890,
+          "players": 10344,
+          "image": "019fb9e7-0528-7c79-87fb-535cd6568815",
+          "details": "games/colorful-play/wild-storm-2.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 113,
+          "name": "SLAIN",
+          "slug": "slain",
+          "turnoverUsd": 5085652,
+          "bets": 11518341,
+          "players": 17206,
+          "image": "01a1fdc4-8a9f-7d5d-b4d1-c375514ddddc",
+          "details": "games/colorful-play/slain.json"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Terminal Games",
+      "slug": "terminal-games",
+      "liveGames": 21,
+      "turnoverUsd": 85993670,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 22,
+          "name": "Bearclaw",
+          "slug": "bearclaw",
+          "turnoverUsd": 20000221,
+          "bets": 9068995,
+          "players": 53176,
+          "image": null,
+          "details": "games/terminal-games/bearclaw.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 26,
+          "name": "Rivals",
+          "slug": "rivals",
+          "turnoverUsd": 18466562,
+          "bets": 8772022,
+          "players": 45895,
+          "image": null,
+          "details": "games/terminal-games/rivals.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 89,
+          "name": "Immortal",
+          "slug": "immortal",
+          "turnoverUsd": 6576722,
+          "bets": 5467397,
+          "players": 13186,
+          "image": "01a17b86-560f-79f1-aeab-7e615e19c072",
+          "details": "games/terminal-games/immortal.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 91,
+          "name": "The Regent",
+          "slug": "the-regent",
+          "turnoverUsd": 6315876,
+          "bets": 3152049,
+          "players": 26271,
+          "image": "01a21752-246e-75be-bc44-2b14b72e63c2",
+          "details": "games/terminal-games/the-regent.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 130,
+          "name": "Motherclucker",
+          "slug": "motherclucker",
+          "turnoverUsd": 4206346,
+          "bets": 1415842,
+          "players": 8231,
+          "image": "019e2e71-a9ff-789d-a826-4283b605f7ec",
+          "details": "games/terminal-games/motherclucker.json"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Meta Gaming",
+      "slug": "meta-gaming",
+      "liveGames": 20,
+      "turnoverUsd": 79098235,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 32,
+          "name": "Sieged",
+          "slug": "sieged",
+          "turnoverUsd": 17256331,
+          "bets": 3837831,
+          "players": 19652,
+          "image": "01a1ef14-feb8-76a0-bd7e-95c7330ac3b5",
+          "details": "games/meta-gaming/sieged.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 60,
+          "name": "Hidden Pond",
+          "slug": "hidden-pond",
+          "turnoverUsd": 8961624,
+          "bets": 11233049,
+          "players": 23549,
+          "image": "01a1b5e3-fc5f-7363-a4d0-e7e43f0c7382",
+          "details": "games/meta-gaming/hidden-pond.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 80,
+          "name": "Coins and Cauldrons",
+          "slug": "coins-and-cauldrons",
+          "turnoverUsd": 7309924,
+          "bets": 1641335,
+          "players": 12376,
+          "image": "019f87f5-9217-7130-b561-dcbc8de03870",
+          "details": "games/meta-gaming/coins-and-cauldrons.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 81,
+          "name": "Dawn Bringer",
+          "slug": "dawn-bringer",
+          "turnoverUsd": 7076533,
+          "bets": 1539277,
+          "players": 10187,
+          "image": "01a079a7-6cd6-721e-828a-75af797ccf0d",
+          "details": "games/meta-gaming/dawn-bringer.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 83,
+          "name": "Clown Cove",
+          "slug": "clown-cove",
+          "turnoverUsd": 7008889,
+          "bets": 1528972,
+          "players": 9662,
+          "image": "01a120c8-50fc-77c3-9924-931cd9947196",
+          "details": "games/meta-gaming/clown-cove.json"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Coreffect Interactive",
+      "slug": "coreffect-interactive",
+      "liveGames": 9,
+      "turnoverUsd": 59932827,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "unfilteredRankInPublisher": 1,
+          "globalRank": 6,
+          "name": "Candy Swipe MatchWin™",
+          "slug": "candy-swipe",
+          "turnoverUsd": 49212484,
+          "bets": 64985527,
+          "players": 129958,
+          "image": "01a138bf-ce55-7df9-b808-ada3e3fa66cc",
+          "details": "games/coreffect-interactive/candy-swipe.json"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Butter",
+      "slug": "butter",
+      "liveGames": 11,
+      "turnoverUsd": 51647479,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 51,
+          "name": "Coasters",
+          "slug": "coasters",
+          "turnoverUsd": 10381398,
+          "bets": 1189452,
+          "players": 7549,
+          "image": "01a0a5a8-a740-7a5d-bc0b-82cce9830a5f",
+          "details": "games/butter/coasters.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 58,
+          "name": "Racing Snail",
+          "slug": "racing-snail",
+          "turnoverUsd": 9320248,
+          "bets": 1672355,
+          "players": 17648,
+          "image": "01a1e506-24cf-795f-b44a-c7c9f8b4c07a",
+          "details": "games/butter/racing-snail.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 88,
+          "name": "Prison Break",
+          "slug": "prison-break",
+          "turnoverUsd": 6667376,
+          "bets": 1260127,
+          "players": 12386,
+          "image": "01a19d0b-e2a8-74cd-a75a-2d636d53e5fc",
+          "details": "games/butter/prison-break.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 90,
+          "name": "Fat Streamer",
+          "slug": "fat-streamer",
+          "turnoverUsd": 6548403,
+          "bets": 1684455,
+          "players": 20205,
+          "image": "01a21dd0-ea5a-72ed-8fc4-e04bd34b757f",
+          "details": "games/butter/fat-streamer.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 104,
+          "name": "Da Elfs",
+          "slug": "da-elfs",
+          "turnoverUsd": 5557346,
+          "bets": 1031993,
+          "players": 14295,
+          "image": "01a1fec6-7def-72ad-9797-43e0bc16a4b0",
+          "details": "games/butter/da-elfs.json"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Pocket Play",
+      "slug": "pocket-play",
+      "liveGames": 56,
+      "turnoverUsd": 45218018,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 50,
+          "name": "Fat Fruits 2",
+          "slug": "fat-fruits-2",
+          "turnoverUsd": 10532078,
+          "bets": 4909776,
+          "players": 47086,
+          "image": "01a1f7cd-eb0b-7a20-b3c8-c4d8949ae6be",
+          "details": "games/pocket-play/fat-fruits-2.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 94,
+          "name": "Fat Fruits",
+          "slug": "fat-fruits",
+          "turnoverUsd": 6192829,
+          "bets": 394145,
+          "players": 2242,
+          "image": "019d14e0-5582-7987-a5bf-ed011ab7f58b",
+          "details": "games/pocket-play/fat-fruits.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 139,
+          "name": "Candy Cannon",
+          "slug": "candy-cannon",
+          "turnoverUsd": 4055026,
+          "bets": 1597862,
+          "players": 20539,
+          "image": null,
+          "details": "games/pocket-play/candy-cannon.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 203,
+          "name": "Eggs Cubed",
+          "slug": "eggs-cubed",
+          "turnoverUsd": 2433578,
+          "bets": 1136124,
+          "players": 15908,
+          "image": "01a21b4e-3bb8-702f-ab63-6ec882309906",
+          "details": "games/pocket-play/eggs-cubed.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 263,
+          "name": "Farm Invasion",
+          "slug": "farm-invasion",
+          "turnoverUsd": 1821327,
+          "bets": 1737898,
+          "players": 16986,
+          "image": "01a1cc93-fbe7-7c80-9aab-013fad43e99e",
+          "details": "games/pocket-play/farm-invasion.json"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Spinify",
+      "slug": "spinify",
+      "liveGames": 6,
+      "turnoverUsd": 42974980,
+      "games": [
+        {
+          "rankInPublisher": 1,
+          "globalRank": 15,
+          "name": "Gummy Outlaws",
+          "slug": "gummy-outlaws",
+          "turnoverUsd": 24837457,
+          "bets": 3117532,
+          "players": 18853,
+          "image": "01a1f7a9-b16d-7b4a-84ae-51b2c3c5eec9",
+          "details": "games/spinify/gummy-outlaws.json"
+        },
+        {
+          "rankInPublisher": 2,
+          "globalRank": 95,
+          "name": "The Park",
+          "slug": "the-park",
+          "turnoverUsd": 6095610,
+          "bets": 1034798,
+          "players": 8102,
+          "image": "01a1ca5d-3c45-7a61-9f36-66c6fdc79016",
+          "details": "games/spinify/the-park.json"
+        },
+        {
+          "rankInPublisher": 3,
+          "globalRank": 108,
+          "name": "Gummy Zap",
+          "slug": "gummy-zap",
+          "turnoverUsd": 5320068,
+          "bets": 568681,
+          "players": 6898,
+          "image": "01a23c49-f6c0-74c2-81c8-76aa4319e356",
+          "details": "games/spinify/gummy-zap.json"
+        },
+        {
+          "rankInPublisher": 4,
+          "globalRank": 142,
+          "name": "Relic Raiders",
+          "slug": "relic-raiders",
+          "turnoverUsd": 3784084,
+          "bets": 392928,
+          "players": 2518,
+          "image": "01a12da9-1c27-7e5a-9451-3632ba3c6c03",
+          "details": "games/spinify/relic-raiders.json"
+        },
+        {
+          "rankInPublisher": 5,
+          "globalRank": 236,
+          "name": "De Generate",
+          "slug": "de-generate",
+          "turnoverUsd": 2083434,
+          "bets": 364384,
+          "players": 3274,
+          "image": "01a188f1-a14e-7e2b-ad6c-421a6e9862b5",
+          "details": "games/spinify/de-generate.json"
+        }
+      ]
+    }
+  ],
+  "selection": "Первые 15 издателей по совокупному обороту (включая originals), затем до пяти слот-игр по положительному глобальному рангу оборота у каждого издателя. Слоты включают каскады, cluster и MatchWin. Окно UTC: from включительно, to исключительно.",
+  "exclusions": [
+    {
+      "team": "degen-lab",
+      "name": "Keno Xtreme",
+      "slug": "keno-xtreme",
+      "globalRank": 2,
+      "reason": "Кено: выбор номеров и розыгрыш чисел.",
+      "source": "https://studio.engine.io/api/insights/games/degen-lab/keno-xtreme?range=30d"
+    },
+    {
+      "team": "degen-lab",
+      "name": "Dice Xtreme",
+      "slug": "dice-xtreme",
+      "globalRank": 53,
+      "reason": "Кости: ставка на превышение заданного порога.",
+      "source": "https://studio.engine.io/api/insights/games/degen-lab/dice-xtreme?range=30d"
+    },
+    {
+      "team": "degen-lab",
+      "name": "Limbo Xtreme",
+      "slug": "limbo-xtreme",
+      "globalRank": 371,
+      "reason": "Limbo. Издатель относит Limbo, Plinko, Keno и Dice к серии originals.",
+      "source": "https://studio.engine.io/api/insights/publishers/degen-lab?range=30d"
+    },
+    {
+      "team": "degen-lab",
+      "name": "Plinko Xtreme",
+      "slug": "plinko-xtreme",
+      "globalRank": 379,
+      "reason": "Plinko. Издатель относит игру к серии originals.",
+      "source": "https://studio.engine.io/api/insights/publishers/degen-lab?range=30d"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Angry Balls",
+      "slug": "angry-balls",
+      "globalRank": 93,
+      "reason": "Аркада с запуском снаряда из рогатки и разрушением конструкций.",
+      "source": "https://stake.com/casino/group/coreffect-interactive"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Brick Breaker",
+      "slug": "brick-breaker",
+      "globalRank": 365,
+      "reason": "Burst: шар разбивает кирпичи. В таблице оператора отсутствуют барабаны и линии.",
+      "source": "https://stake.com/casino/games/coreffect-brick-breaker"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Golden Goal",
+      "slug": "golden-goal",
+      "globalRank": 380,
+      "reason": "Спортивная мини-игра категории Burst Games у оператора.",
+      "source": "https://stake.com/casino/games/coreffectinteractive-golden-goal"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Cut N Crash",
+      "slug": "cut-n-crash",
+      "globalRank": 394,
+      "reason": "Burst: игрок перерезает верёвку, персонаж падает через препятствия.",
+      "source": "https://stake.com/casino/group/coreffect-interactive"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Bouncy Skelly",
+      "slug": "bouncy-skelly",
+      "globalRank": 478,
+      "reason": "Карточка оператора относит игру к категории Burst Games.",
+      "source": "https://stake.krd/casino/games/coreffectinteractive-bouncy-skelly"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "3D Plinko 10000x",
+      "slug": "3d-plinko-10000x",
+      "globalRank": 863,
+      "reason": "Плинко с траекторией шара.",
+      "source": "https://studio.engine.io/api/insights/games/coreffect-interactive/3d-plinko-10000x?range=30d"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Pool Bonanza",
+      "slug": "pool-bonanza",
+      "globalRank": 1373,
+      "reason": "Бильярдная burst-игра с попаданием шаров в лузы.",
+      "source": "https://stake.com/casino/games/coreffect-pool-bonanza"
+    },
+    {
+      "team": "coreffect-interactive",
+      "name": "Defuse It!",
+      "slug": "defuse-it",
+      "globalRank": 0,
+      "reason": "Нулевой оборот и ранг 0; burst-игра с обезвреживанием устройства.",
+      "source": "https://stake.com/casino/group/coreffect-interactive"
+    }
+  ],
+  "formatNotes": {
+    "coreffect-interactive": {
+      "candidateCount": 9,
+      "rankedCount": 8,
+      "slotCount": 1,
+      "matchedSources": [
+        "https://studio.engine.io/api/insights/publishers/coreffect-interactive?range=30d",
+        "https://stake.com/casino/games/coreffectinteractive-candy-swipe-matchwin",
+        "https://stake.com/casino/group/coreffect-interactive"
+      ]
+    }
+  }
+}

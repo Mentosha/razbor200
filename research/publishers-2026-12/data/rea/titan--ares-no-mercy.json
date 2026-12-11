@@ -1,0 +1,292 @@
+{
+  "versionUrl": "https://titan.live.engine.io/ares-no-mercy/v20/",
+  "assets": [
+    {
+      "url": "https://titan.live.engine.io/ares-no-mercy/v20/assets/default/common/spine/character.skel",
+      "path": "titan/ares-no-mercy/character.skel",
+      "sha256": "cc5eb28ed180e637893116f81e7020381977c9e202d8a6ad2f9c69dd3ab1d778",
+      "bytes": 112466,
+      "occurrenceId": "occ_5d5087158cb55d894bc913edbf34da50f002201806e310bb0ece9c3e031b525f"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 73,
+    "slots": 38,
+    "clips": [
+      {
+        "name": "activate_2",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 101,
+        "bones": [
+          "body",
+          "chest",
+          "calvicle_L",
+          "calvicle_R",
+          "neck",
+          "head",
+          "chest2",
+          "chest3",
+          "chest4",
+          "chest5",
+          "chest6",
+          "chest7",
+          "chest8",
+          "chest9",
+          "chest10",
+          "chest11"
+        ],
+        "slots": [
+          "bottom_add",
+          "cape_add",
+          "fire_blow2_00",
+          "fire_blow2_01",
+          "fire_blow2_02",
+          "fire_blow2_03",
+          "fire_blow2_04",
+          "fire_blow2_05",
+          "fire_blow2_06",
+          "fire_blow2_07",
+          "fire_blow2_08",
+          "fire_blow2_09",
+          "fire_blow2_010",
+          "fire_blow2_011",
+          "glow_2",
+          "glow_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "body",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.53333,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "chest",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "calvicle_L",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.33333,
+              0.5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate_1",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 74,
+        "bones": [
+          "body",
+          "chest",
+          "calvicle_L",
+          "calvicle_R",
+          "neck",
+          "head",
+          "chest2",
+          "chest3",
+          "chest4",
+          "chest5",
+          "chest6",
+          "chest7",
+          "chest8",
+          "chest9",
+          "chest10",
+          "chest11"
+        ],
+        "slots": [
+          "bottom_add",
+          "cape_add",
+          "fire_blow2_00",
+          "fire_blow2_02",
+          "fire_blow2_03",
+          "fire_blow2_04",
+          "fire_blow2_08",
+          "fire_blow2_09",
+          "fire_blow2_010",
+          "fire_blow2_011",
+          "glow_2",
+          "glow_3",
+          "glow_4",
+          "glow_5",
+          "glow_6",
+          "glow_7"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "body",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.16667,
+              0.33333,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "calvicle_L",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.33333,
+              0.5,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "calvicle_R",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.33333,
+              0.5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 4,
+        "channels": [
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 46,
+        "bones": [
+          "body",
+          "chest",
+          "calvicle_L",
+          "calvicle_R",
+          "neck",
+          "head",
+          "chest2",
+          "chest3",
+          "chest4",
+          "chest5",
+          "chest6",
+          "chest7",
+          "chest8",
+          "chest9",
+          "chest10",
+          "chest11"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "chest3",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "chest4",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.66667,
+              1.66667,
+              2,
+              2.66667,
+              3.66667,
+              4
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "chest6",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.33333,
+              1.33333,
+              2,
+              2.33333,
+              3.33333,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "titan/ares-no-mercy/character.skel",
+    "sourceUrl": "https://titan.live.engine.io/ares-no-mercy/v20/assets/default/common/spine/character.skel",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

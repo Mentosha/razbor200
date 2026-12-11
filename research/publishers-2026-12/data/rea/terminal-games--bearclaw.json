@@ -1,0 +1,230 @@
+{
+  "versionUrl": "https://terminal-games.live.engine.io/bearclaw/v2/",
+  "assets": [
+    {
+      "url": "https://terminal-games.live.engine.io/bearclaw/v2/assets/bc_character.skel",
+      "path": "terminal-games/bearclaw/bc_character.skel",
+      "sha256": "055db13c686a71080f35dba1fa4889d7e847cc39ab17f21ec93f44fffc7de66d",
+      "bytes": 90908,
+      "occurrenceId": "occ_7121830d0384f4a45291bbfb2dc8425f1c2bb50d92efea8689042268ed43cc02"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 63,
+    "slots": 47,
+    "clips": [
+      {
+        "name": "animation",
+        "seconds": 13,
+        "channels": [
+          "Attachment",
+          "RGBA2",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 234,
+        "bones": [
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a8",
+          "a_0",
+          "c0",
+          "character",
+          "CHARACTER_body",
+          "CHARACTER_body2",
+          "CHARACTER_body3",
+          "CHARACTER_body4"
+        ],
+        "slots": [
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a8",
+          "a_0",
+          "c0",
+          "d_0",
+          "Elctrfx_1",
+          "exhaustsmoke_1",
+          "exhaustsmoke_2",
+          "radial"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "CHARACTER_body6",
+            "keys": 16,
+            "first": 0,
+            "last": 13,
+            "sample": [
+              0,
+              0.5,
+              2.5,
+              3,
+              3.5,
+              5.5,
+              6,
+              6.5
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_L3",
+            "keys": 15,
+            "first": 0,
+            "last": 13,
+            "sample": [
+              0,
+              0.83333,
+              2.83333,
+              3,
+              3.83333,
+              5.83333,
+              6,
+              6.83333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_mouth_2",
+            "keys": 15,
+            "first": 0,
+            "last": 13,
+            "sample": [
+              0,
+              0.83333,
+              2.83333,
+              3,
+              3.83333,
+              5.83333,
+              6,
+              6.83333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "active",
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "RGBA2",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 224,
+        "bones": [
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a8",
+          "a_0",
+          "c0",
+          "character",
+          "CHARACTER_body",
+          "CHARACTER_body2",
+          "CHARACTER_body3",
+          "CHARACTER_body4"
+        ],
+        "slots": [
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a8",
+          "a_0",
+          "c0",
+          "Elctrfx_1",
+          "exhaustsmoke_1",
+          "exhaustsmoke_2",
+          "radial",
+          "s5"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "CHARACTER_body6",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.4,
+              1.13333,
+              1.7,
+              2.33333,
+              3.03333,
+              4
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_R3",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.46667,
+              1.4,
+              2.06667,
+              2.5,
+              2.8,
+              4
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CHARACTER_hand_L3",
+            "keys": 6,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              1.2,
+              1.7,
+              2.46667,
+              3.06667,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "terminal-games/bearclaw/bc_character.skel",
+    "sourceUrl": "https://terminal-games.live.engine.io/bearclaw/v2/assets/bc_character.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

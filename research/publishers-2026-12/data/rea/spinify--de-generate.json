@@ -1,0 +1,516 @@
+{
+  "versionUrl": "https://spinify.live.engine.io/de-generate/v110/",
+  "assets": [
+    {
+      "url": "https://spinify.live.engine.io/de-generate/v110/GameAssets/Character/character.json",
+      "path": "spinify/de-generate/character.json",
+      "sha256": "4e22f4ffa36946da472dcfb1ac3a1f733916e22875e4b04f88fc974d935aa628",
+      "bytes": 543376,
+      "occurrenceId": "occ_8f90c38bcefee7a975c595e75120619d0ab66bdd7cef63633a60f0fa2e24a6a6"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 128,
+    "slots": 396,
+    "clips": [
+      {
+        "name": "stomp",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Sequence",
+          "Deform"
+        ],
+        "timelineCount": 210,
+        "bones": [
+          "tank_top2",
+          "forearm_L_stomp",
+          "head",
+          "hand_L_stomp",
+          "neck",
+          "hips",
+          "dirt_FX00",
+          "stom_acti_hips",
+          "sto1_arm_L",
+          "sto1_tan_top2",
+          "sto1_fore_L",
+          "sto1_hand_L",
+          "sto1_lowe_leg_R",
+          "sto1_tan_top",
+          "stomp_hips",
+          "shoulder_L"
+        ],
+        "slots": [
+          "char_base_arm_L",
+          "char_base_arm_R",
+          "char_base_back_shir",
+          "char_base_chai",
+          "char_base_chai_back",
+          "char_base_elbo_L",
+          "char_base_elbo_R",
+          "char_base_fore_L",
+          "char_base_fore_L_stom",
+          "char_base_fore_R",
+          "char_base_hair_5",
+          "char_base_hand_L",
+          "char_base_hand_L_stom",
+          "char_base_hand_R_1",
+          "char_base_hand_R_fing",
+          "char_base_hand_R_fing_1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "sto1_arm_L",
+            "keys": 6,
+            "first": 0.2,
+            "last": 1.8,
+            "sample": [
+              0.2,
+              0.4,
+              0.5,
+              0.6,
+              1.6,
+              1.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "stomp_hips",
+            "keys": 6,
+            "first": 0.2,
+            "last": 1.8,
+            "sample": [
+              0.2,
+              0.4,
+              0.5,
+              0.6,
+              1.6,
+              1.8
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "sto1_target",
+            "keys": 6,
+            "first": 0.2,
+            "last": 1.8,
+            "sample": [
+              0.2,
+              0.4,
+              0.5,
+              0.6,
+              1.6,
+              1.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "drinks_energy",
+        "seconds": 4,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "IkConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 158,
+        "bones": [
+          "tank_top2",
+          "head",
+          "char_base_head_eye_high",
+          "char_base_head_iris_R_1",
+          "neck",
+          "tank_top",
+          "tequ_acti_palm",
+          "tequ_out_hand_L",
+          "ener_drin_out_L_arm_hand_L",
+          "ener_drin_out_fore_R",
+          "tequ_out_head_1",
+          "ener_drin_out_hand_R",
+          "ener_drin_out_L_arm_arm_L",
+          "ener_drin_out_L_arm_fore_L",
+          "ener_drin_out_ray_1",
+          "ener_drin_out_ray_2"
+        ],
+        "slots": [
+          "char_base_arm_R",
+          "char_base_back_shir",
+          "char_base_chai",
+          "char_base_chai_back",
+          "char_base_elbo_R",
+          "char_base_hair_5",
+          "char_base_head_1",
+          "char_base_head_eyeb_L",
+          "char_base_head_eyeb_L_1",
+          "char_base_head_eyeb_R",
+          "char_base_head_eyeb_R_1",
+          "char_base_head_eyel_L",
+          "char_base_head_eyel_R",
+          "char_base_head_eye_high",
+          "char_base_head_eye_high_L",
+          "char_base_head_eye_shad_L"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_L",
+            "keys": 8,
+            "first": 0,
+            "last": 3.6,
+            "sample": [
+              0,
+              0.1,
+              0.5,
+              0.6,
+              1.2,
+              2,
+              3.5,
+              3.6
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_R",
+            "keys": 8,
+            "first": 0,
+            "last": 3.6,
+            "sample": [
+              0,
+              0.1,
+              0.5,
+              0.6,
+              1.2,
+              2,
+              3.5,
+              3.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "tank_top2",
+            "keys": 7,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.8,
+              1.2,
+              2,
+              2.4,
+              2.6,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "drinks_tequila",
+        "seconds": 5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "IkConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 101,
+        "bones": [
+          "tank_top2",
+          "head",
+          "char_base_head_eye_high",
+          "char_base_head_iris_R_1",
+          "neck",
+          "tank_top",
+          "tequ_in_arm_L",
+          "tequ_out_fore_L",
+          "pop_FX0",
+          "tequ_acti_arm_L",
+          "tequ_acti_fore_L",
+          "tequ_acti_palm",
+          "tequ_out_hand_L",
+          "container",
+          "join_acti_hand_L",
+          "join_in_3"
+        ],
+        "slots": [
+          "char_base_arm_R",
+          "char_base_back_shir",
+          "char_base_chai",
+          "char_base_chai_back",
+          "char_base_elbo_R",
+          "char_base_hair_5",
+          "char_base_head_1",
+          "char_base_head_eyeb_L",
+          "char_base_head_eyeb_L_1",
+          "char_base_head_eyeb_R",
+          "char_base_head_eyeb_R_1",
+          "char_base_head_eyel_L",
+          "char_base_head_eyel_R",
+          "char_base_head_eye_high",
+          "char_base_head_eye_high_L",
+          "char_base_head_eye_shad_L"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "neck",
+            "keys": 7,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              1.2,
+              2,
+              2.4,
+              3.4,
+              4.4,
+              5
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_L",
+            "keys": 6,
+            "first": 0.5,
+            "last": 4.6,
+            "sample": [
+              0.5,
+              0.6,
+              1,
+              2,
+              2.4,
+              4.6
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_R",
+            "keys": 6,
+            "first": 0.5,
+            "last": 4.6,
+            "sample": [
+              0.5,
+              0.6,
+              1,
+              2,
+              2.4,
+              4.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "joint",
+        "seconds": 8,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "IkConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 87,
+        "bones": [
+          "tank_top2",
+          "head",
+          "char_base_head_eye_high",
+          "char_base_head_iris_R_1",
+          "neck",
+          "tank_top",
+          "joint_FX00",
+          "join_acti_hand_L",
+          "tequ_out_hand_L",
+          "join_in_3",
+          "tequ_in_arm_L",
+          "tequ_out_fore_L",
+          "container",
+          "shoulder_L",
+          "shoulder_R",
+          "target_forearm_R"
+        ],
+        "slots": [
+          "char_base_arm_R",
+          "char_base_back_shir",
+          "char_base_chai",
+          "char_base_chai_back",
+          "char_base_elbo_R",
+          "char_base_hair_5",
+          "char_base_head_1",
+          "char_base_head_eyeb_L",
+          "char_base_head_eyeb_L_1",
+          "char_base_head_eyeb_R",
+          "char_base_head_eyeb_R_1",
+          "char_base_head_eyel_L",
+          "char_base_head_eyel_R",
+          "char_base_head_eye_high",
+          "char_base_head_eye_high_L",
+          "char_base_head_eye_shad_L"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_L",
+            "keys": 8,
+            "first": 1,
+            "last": 8,
+            "sample": [
+              1,
+              2.5,
+              4,
+              6,
+              6.9,
+              7,
+              7.9,
+              8
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_R",
+            "keys": 8,
+            "first": 1,
+            "last": 8,
+            "sample": [
+              1,
+              2.5,
+              4,
+              6,
+              6.9,
+              7,
+              7.9,
+              8
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "head",
+            "keys": 8,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              1,
+              1.6,
+              2.5,
+              3.5,
+              4.5,
+              6.5,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 8,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 70,
+        "bones": [
+          "tank_top2",
+          "head",
+          "neck",
+          "tank_top",
+          "container",
+          "shoulder_L",
+          "shoulder_R",
+          "target_forearm_R"
+        ],
+        "slots": [
+          "char_base_arm_L",
+          "char_base_arm_R",
+          "char_base_back_shir",
+          "char_base_chai",
+          "char_base_chai_back",
+          "char_base_elbo_L",
+          "char_base_elbo_R",
+          "char_base_fore_L",
+          "char_base_fore_R",
+          "char_base_hair_5",
+          "char_base_hand_L",
+          "char_base_hand_R_1",
+          "char_base_hand_R_fing",
+          "char_base_hand_R_fing_1",
+          "char_base_hand_R_fing_2",
+          "char_base_hand_R_fing_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_L",
+            "keys": 8,
+            "first": 1,
+            "last": 7.1,
+            "sample": [
+              1,
+              1.1,
+              3,
+              3.1,
+              5,
+              5.1,
+              7,
+              7.1
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "char_base_head_lowe_eyel_R",
+            "keys": 8,
+            "first": 1,
+            "last": 7.1,
+            "sample": [
+              1,
+              1.1,
+              3,
+              3.1,
+              5,
+              5.1,
+              7,
+              7.1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "head",
+            "keys": 7,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.5,
+              2.5,
+              4,
+              4.5,
+              6.5,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "spinify/de-generate/character.json",
+    "sourceUrl": "https://spinify.live.engine.io/de-generate/v110/GameAssets/Character/character.json",
+    "clipCount": 5,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

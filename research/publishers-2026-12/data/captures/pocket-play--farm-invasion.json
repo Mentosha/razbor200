@@ -1,0 +1,99 @@
+{
+  "key": "pocket-play/farm-invasion",
+  "build": "https://pocket-play.live.engine.io/farm-invasion/v1/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/pocket-play/farm-invasion",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.53,
+      "words": "POCKET PLAY powEuEO BY OPAPFRCUP"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 8.34,
+      "words": "IPN MAX VOLATILITY— UFOS ABDUCT YOUR FARM INTO COINS. THEN COLLECT EVERY COIN ON THE BOARD! PRESS TO CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 10.72,
+      "words": "FARM $ '100"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 13.69,
+      "words": "FARM o $1.00 e $1,000.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 15.53,
+      "words": "FARM o $1.00 e $1,000.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 17.84,
+      "words": "FARM e $1,000.00 o $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 19.62,
+      "words": "FARM $999.00 $1.00 o e"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 21.41,
+      "words": "FARM 80 N e $999.00 $1.00 o e"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 24.97,
+      "words": "FARM o e $999.00 $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 27.38,
+      "words": "FARM $999.00 $1.00 o e"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 18.5,
+      "payoutMultiplierRaw": 0.6,
+      "events": [
+        "s",
+        "reveal",
+        "abduct",
+        "collect",
+        "tumbleBoard",
+        "cumulativeTumbleWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 9.01,
+      "action": "click",
+      "xy": [
+        478,
+        481
+      ]
+    },
+    {
+      "t": 11.97,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 17.28,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

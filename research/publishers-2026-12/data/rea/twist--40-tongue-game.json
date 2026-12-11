@@ -1,0 +1,336 @@
+{
+  "versionUrl": "https://twist.live.engine.io/40-tongue-game/v7/",
+  "assets": [
+    {
+      "url": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/anticipation/antic.skel",
+      "path": "twist/40-tongue-game/antic.skel",
+      "sha256": "d89c30710bcd90eef252535dfad9c6c08e911d91deaf6c3aa518e104fbf9c6a8",
+      "bytes": 29011,
+      "occurrenceId": "occ_80d9c1202d926decc588638df2a1bc5d0237330fe29c385299a4c6df54ee58ba"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 56,
+    "slots": 31,
+    "clips": [
+      {
+        "name": "antic_intro",
+        "seconds": 0.66667,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Translate",
+          "Rotate",
+          "PathConstraintPosition",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 88,
+        "bones": [
+          "antic_master",
+          "tendril_01",
+          "tendril_01b",
+          "tendril_01c",
+          "tendril_02",
+          "tendril_02b",
+          "tendril_02c",
+          "tendril_02d",
+          "tendril_03",
+          "tendril_02b2",
+          "tendril_02c2",
+          "tendril_02d2",
+          "tendril_04",
+          "tendril_01b2",
+          "tendril_01c2",
+          "tendril_05"
+        ],
+        "slots": [
+          "backer",
+          "border_glow_a",
+          "border_glow_b",
+          "border_shine_a",
+          "border_shine_b",
+          "border_solid_a",
+          "border_solid_b",
+          "drip_01",
+          "drip_02",
+          "drip_03",
+          "drip_04",
+          "drip_05",
+          "drip_06",
+          "eye",
+          "eye2",
+          "eye3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Alpha",
+            "target": "drip_03",
+            "keys": 6,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.33333,
+              0.43333,
+              0.46667,
+              0.63333,
+              0.66667
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "eye",
+            "keys": 6,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.33333,
+              0.4,
+              0.53333,
+              0.56667,
+              0.66667
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "drip_02",
+            "keys": 5,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.33333,
+              0.5,
+              0.63333,
+              0.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_outro",
+        "seconds": 0.5,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Rotate",
+          "Translate",
+          "PathConstraintPosition",
+          "Deform",
+          "Sequence"
+        ],
+        "timelineCount": 85,
+        "bones": [
+          "tendril_01",
+          "tendril_01b",
+          "tendril_01c",
+          "tendril_02",
+          "tendril_02b",
+          "tendril_02c",
+          "tendril_02d",
+          "tendril_03",
+          "tendril_02b2",
+          "tendril_02c2",
+          "tendril_02d2",
+          "tendril_04",
+          "tendril_01b2",
+          "tendril_01c2",
+          "tendril_05",
+          "tendril_01b3"
+        ],
+        "slots": [
+          "backer",
+          "border_glow_a",
+          "border_glow_b",
+          "border_shine_a",
+          "border_shine_b",
+          "border_solid_a",
+          "border_solid_b",
+          "drip_01",
+          "drip_02",
+          "drip_03",
+          "drip_04",
+          "drip_05",
+          "drip_06",
+          "eye",
+          "eye2",
+          "eye3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Deform",
+            "target": "border_solid_a",
+            "keys": 6,
+            "first": 0,
+            "last": 0.43333,
+            "sample": [
+              0,
+              0.06667,
+              0.1,
+              0.13333,
+              0.3,
+              0.43333
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "border_solid_b",
+            "keys": 6,
+            "first": 0,
+            "last": 0.43333,
+            "sample": [
+              0,
+              0.06667,
+              0.1,
+              0.13333,
+              0.3,
+              0.43333
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "drip_05",
+            "keys": 5,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.3,
+              0.43333,
+              0.46667,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_idle",
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "PathConstraintPosition",
+          "Sequence"
+        ],
+        "timelineCount": 77,
+        "bones": [
+          "border_shine",
+          "drip_01",
+          "drip_02",
+          "drip_03",
+          "drip_04",
+          "drip_05",
+          "drip_06",
+          "eye",
+          "eye2",
+          "eye3",
+          "eye4",
+          "tendril_01",
+          "tendril_01b",
+          "tendril_01c",
+          "tendril_02",
+          "tendril_03"
+        ],
+        "slots": [
+          "backer",
+          "border_glow_a",
+          "border_glow_b",
+          "border_shine_a",
+          "border_shine_b",
+          "border_solid_a",
+          "border_solid_b",
+          "drip_01",
+          "drip_02",
+          "drip_03",
+          "drip_04",
+          "drip_05",
+          "drip_06",
+          "eye",
+          "eye2",
+          "eye3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Alpha",
+            "target": "drip_01",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.4,
+              0.53333,
+              0.56667,
+              0.73333,
+              1
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "drip_03",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.63333,
+              0.76667,
+              0.8,
+              0.96667,
+              1
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "drip_04",
+            "keys": 6,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.13333,
+              0.3,
+              0.96667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_height",
+        "seconds": 0,
+        "channels": [
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 2,
+        "bones": [
+          "bottom_pin",
+          "floaty_bits"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "twist/40-tongue-game/antic.skel",
+    "sourceUrl": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/anticipation/antic.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

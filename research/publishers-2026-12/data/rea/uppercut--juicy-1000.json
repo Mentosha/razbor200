@@ -1,0 +1,62 @@
+{
+  "versionUrl": "https://uppercut.live.engine.io/juicy-1000/v1/",
+  "assets": [
+    {
+      "url": "https://uppercut.live.engine.io/juicy-1000/v1/assets/jy_background.skel",
+      "path": "uppercut/juicy-1000/jy_background.skel",
+      "sha256": "a746de3caa9d2ff2260412425a5eab33f5a5618e1a7b1588720fe9cde7e76650",
+      "bytes": 252,
+      "occurrenceId": "occ_e75e33eec18a5f67d29d7befd1e0d0e1986e247a68b2370b68908ba5b2c45514"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.25",
+    "bones": 1,
+    "slots": 2,
+    "clips": [
+      {
+        "name": "bonus",
+        "seconds": 0.36667,
+        "channels": [
+          "RGBA"
+        ],
+        "timelineCount": 1,
+        "bones": [],
+        "slots": [
+          "bonus_bg"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.36667,
+            "sample": [
+              0,
+              0.36667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 0,
+        "channels": [],
+        "timelineCount": 0,
+        "bones": [],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "uppercut/juicy-1000/jy_background.skel",
+    "sourceUrl": "https://uppercut.live.engine.io/juicy-1000/v1/assets/jy_background.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

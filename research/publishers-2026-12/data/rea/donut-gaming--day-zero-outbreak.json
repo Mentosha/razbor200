@@ -1,0 +1,1659 @@
+{
+  "versionUrl": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/",
+  "assets": [
+    {
+      "url": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/transition/transition.skel",
+      "path": "donut-gaming/day-zero-outbreak/transition.skel",
+      "sha256": "e845f852a85679459ea23dac747dcf86b9445fb7fdc35e86b7cd6aeb4cde3c81",
+      "bytes": 72464,
+      "occurrenceId": "occ_dc640c7831c92f660965d1b788618bb62b8e7105c1963fcd3a4d71f38ea99ae0"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 29,
+    "slots": 56,
+    "clips": [
+      {
+        "name": "b2_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 124,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "brz_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.13333,
+              0.233,
+              0.4,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_i",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.467,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_n",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.26667,
+              0.367,
+              0.533,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b3_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 123,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "brz_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.13333,
+              0.233,
+              0.4,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_i",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.467,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_n",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.26667,
+              0.367,
+              0.533,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b1_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 119,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "support",
+          "bonus"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "brz_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.13333,
+              0.233,
+              0.4,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_i",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.2,
+              0.3,
+              0.467,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_n",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.26667,
+              0.367,
+              0.533,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b2_appear",
+        "seconds": 1.3,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 116,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "element_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.13333,
+              0.3,
+              0.467,
+              0.8,
+              1.13333,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bonus_word",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.25,
+              0.417,
+              0.517,
+              0.583,
+              0.917,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_b",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b3_appear",
+        "seconds": 1.3,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 116,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "element_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.13333,
+              0.3,
+              0.467,
+              0.8,
+              1.13333,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bonus_word",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.25,
+              0.417,
+              0.517,
+              0.583,
+              0.917,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_b",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b1_appear",
+        "seconds": 1.3,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 113,
+        "bones": [
+          "bonus_word",
+          "brz_a",
+          "brz_b",
+          "brz_i",
+          "brz_n",
+          "brz_r",
+          "brz_z",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "support",
+          "bonus"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "element_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.13333,
+              0.3,
+              0.467,
+              0.8,
+              1.13333,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bonus_word",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.25,
+              0.417,
+              0.517,
+              0.583,
+              0.917,
+              1.3
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "brz_b",
+            "keys": 7,
+            "first": 0,
+            "last": 1.3,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t2_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 106,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "tot_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.143,
+              0.243,
+              0.41,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_l",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.19,
+              0.29,
+              0.457,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_o",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.048,
+              0.148,
+              0.314,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t1_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 105,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "tot_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.143,
+              0.243,
+              0.41,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_l",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.19,
+              0.29,
+              0.457,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_o",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.048,
+              0.148,
+              0.314,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t3_disappear",
+        "seconds": 0.6,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 105,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "tot_a",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.143,
+              0.243,
+              0.41,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_l",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.19,
+              0.29,
+              0.457,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_o",
+            "keys": 5,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.048,
+              0.148,
+              0.314,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t1_appear",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 104,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bg_fx",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.26667,
+              0.367,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_t",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_o_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.367,
+              0.533,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t2_appear",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 104,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bg_fx",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.26667,
+              0.367,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_t",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_o_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.367,
+              0.533,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t3_appear",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 104,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "tot_a",
+          "tot_l",
+          "tot_o",
+          "tot_t",
+          "tot_t2",
+          "win_i",
+          "win_n",
+          "win_w",
+          "totalwin",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bg_fx",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.26667,
+              0.367,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "tot_t",
+            "keys": 8,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.16667,
+              0.433,
+              0.56667,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_o_add",
+            "keys": 7,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.367,
+              0.533,
+              0.7,
+              1.033,
+              1.36667,
+              1.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b2_idle",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 103,
+        "bones": [
+          "bonus_word",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_word_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_b_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b3_idle",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 102,
+        "bones": [
+          "bonus_word",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "second",
+          "smoke_00",
+          "support",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_word_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_b_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b1_idle",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 99,
+        "bones": [
+          "bonus_word",
+          "element",
+          "fs_label",
+          "bg_fx",
+          "number",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "support",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_word_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "brz_b_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t2_idle",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 87,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "fx",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_l_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t1_idle",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 86,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "fx",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_l_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "t3_idle",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 86,
+        "bones": [
+          "bg_fx",
+          "bg_overlay",
+          "bg_portal",
+          "smoke_00",
+          "brainz_offset"
+        ],
+        "slots": [
+          "bonus_word",
+          "bonus_word_add",
+          "bonus_word_shadow",
+          "brz_a",
+          "brz_a_add",
+          "brz_a_shadow",
+          "brz_b",
+          "brz_b_add",
+          "brz_b_shadow",
+          "brz_i",
+          "brz_i_add",
+          "brz_i_shadow",
+          "brz_n",
+          "brz_n_add",
+          "brz_n_shadow",
+          "brz_r"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "fx",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_a_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tot_l_add",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "donut-gaming/day-zero-outbreak/transition.skel",
+    "sourceUrl": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/transition/transition.skel",
+    "clipCount": 18,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

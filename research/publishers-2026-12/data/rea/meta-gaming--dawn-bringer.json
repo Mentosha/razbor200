@@ -1,0 +1,439 @@
+{
+  "versionUrl": "https://meta-gaming.live.engine.io/dawn-bringer/v32/",
+  "assets": [
+    {
+      "url": "https://meta-gaming.live.engine.io/dawn-bringer/v32/images/spine/CHARACTER.json",
+      "path": "meta-gaming/dawn-bringer/CHARACTER.json",
+      "sha256": "69f11b93a0e92fd0c718500770c8c0121dff937d163e79fd27a27afce67330e3",
+      "bytes": 138906,
+      "occurrenceId": "occ_993dda81f3e2bdd3afb01474c8c63c4240e4bd357658114d36a89c1b4cccd352"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 41,
+    "slots": 27,
+    "clips": [
+      {
+        "name": "hit",
+        "seconds": 2.3333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintInertia",
+          "PhysicsConstraintStrength",
+          "PhysicsConstraintDamping",
+          "PhysicsConstraintWind",
+          "PhysicsConstraintGravity",
+          "Deform"
+        ],
+        "timelineCount": 68,
+        "bones": [
+          "char-chest",
+          "char-body",
+          "char-hip",
+          "char-cape3",
+          "char-chest-ctrl",
+          "char-head-ctrl",
+          "char-helm",
+          "char-pupil",
+          "char-armR",
+          "char-armL",
+          "char-handR2",
+          "char-handL2",
+          "char-handR",
+          "char-handL",
+          "footR",
+          "footL"
+        ],
+        "slots": [
+          "char-arm-lift",
+          "char-armL",
+          "char-hammer2",
+          "char-hammer3",
+          "char-handL",
+          "char-handR",
+          "char-shoulderL",
+          "fx-ene-bst-upw",
+          "fx-ene-ecl",
+          "wld-arms-smite",
+          "char-hammer"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "char-hip",
+            "keys": 15,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.2667,
+              0.4667,
+              0.5333,
+              0.6,
+              0.7,
+              1.1667,
+              1.2333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "char-chest",
+            "keys": 12,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.2,
+              0.2667,
+              0.5333,
+              0.6,
+              0.7,
+              1.1667,
+              1.2333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "char-handR2",
+            "keys": 12,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.1333,
+              0.2,
+              0.5333,
+              0.6,
+              0.7,
+              1.1667,
+              1.2333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sad",
+        "seconds": 2.3333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "IkConstraint",
+          "Deform"
+        ],
+        "timelineCount": 33,
+        "bones": [
+          "char-hip",
+          "char-helm",
+          "char-chest",
+          "char-body",
+          "char-armR",
+          "char-handR",
+          "char-handR2-sad",
+          "char-armR-sad",
+          "char-handR-sad",
+          "bone",
+          "char-shoulderL",
+          "footR",
+          "char-chest-ctrl",
+          "char-shoulderR",
+          "char-pupil"
+        ],
+        "slots": [
+          "char-eyelid",
+          "char-hammer2",
+          "char-handR",
+          "char-handR-sad",
+          "char-handR-worry",
+          "char-head-worry",
+          "char-armR"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "char-handR-sad",
+            "keys": 8,
+            "first": 0,
+            "last": 1.9333,
+            "sample": [
+              0,
+              0.1333,
+              0.2667,
+              0.6,
+              0.9,
+              1.6667,
+              1.8,
+              1.9333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "char-hip",
+            "keys": 6,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.1333,
+              0.2667,
+              1.6667,
+              1.9333,
+              2.3333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "char-handR2-sad",
+            "keys": 6,
+            "first": 0,
+            "last": 1.9333,
+            "sample": [
+              0,
+              0.1333,
+              0.2667,
+              1.6667,
+              1.8,
+              1.9333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle2",
+        "seconds": 2.3333,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 24,
+        "bones": [
+          "char-chest",
+          "char-body",
+          "char-hip",
+          "char-cape",
+          "char-cape3",
+          "char-legL",
+          "char-helm",
+          "char-head-ctrl",
+          "char-pupil",
+          "bone",
+          "char-armR",
+          "char-handR",
+          "char-handR2",
+          "char-shoulderL",
+          "char-shoulderR",
+          "char-chest-ctrl"
+        ],
+        "slots": [
+          "char-hammer2",
+          "char-hammer",
+          "char-hammer-sign"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "char-head-ctrl",
+            "keys": 7,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.4,
+              1,
+              1.2,
+              1.5333,
+              2.1333,
+              2.3333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "char-chest",
+            "keys": 6,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.2667,
+              1.0667,
+              1.4667,
+              2,
+              2.3333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "char-body",
+            "keys": 6,
+            "first": 0,
+            "last": 2.3333,
+            "sample": [
+              0,
+              0.2667,
+              1.0667,
+              1.4667,
+              2,
+              2.3333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle3",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "char-chest",
+          "char-body",
+          "char-hip",
+          "char-cape",
+          "char-cape3",
+          "char-helm",
+          "char-handL2",
+          "char-armL",
+          "char-pupil",
+          "char-head-ctrl",
+          "char-armR",
+          "char-handR"
+        ],
+        "slots": [
+          "char-hammer2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "char-chest",
+            "keys": 5,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.3333,
+              0.8667,
+              1.2,
+              2
+            ]
+          },
+          {
+            "channel": "TranslateX",
+            "target": "char-handL2",
+            "keys": 5,
+            "first": 0,
+            "last": 1.4,
+            "sample": [
+              0,
+              0.3333,
+              0.6667,
+              1.0667,
+              1.4
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "char-handL2",
+            "keys": 5,
+            "first": 0,
+            "last": 1.4,
+            "sample": [
+              0,
+              0.3333,
+              0.6667,
+              1.0667,
+              1.4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 7,
+        "bones": [
+          "char-chest",
+          "char-body",
+          "char-hip",
+          "char-cape",
+          "char-cape3"
+        ],
+        "slots": [
+          "char-hammer2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "char-chest",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.8667,
+              2
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "char-chest",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1.1333,
+              2
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "char-body",
+            "keys": 3,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "meta-gaming/dawn-bringer/CHARACTER.json",
+    "sourceUrl": "https://meta-gaming.live.engine.io/dawn-bringer/v32/images/spine/CHARACTER.json",
+    "clipCount": 5,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

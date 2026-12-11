@@ -1,0 +1,120 @@
+{
+  "key": "terminal-games/bearclaw",
+  "build": "https://terminal-games.live.engine.io/bearclaw/v2/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/terminal-games/bearclaw",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 8.05,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 11.67,
+      "words": ""
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 13.89,
+      "words": ""
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 15.41,
+      "words": ""
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 18.31,
+      "words": ""
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 21.88,
+      "words": "BALANCE $1,000.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 23.67,
+      "words": "BALANCE $1,000.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 26.08,
+      "words": "BALANCE $1,000.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 28.41,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 31.38,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 35.53,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 39.09,
+      "words": "BALANCE $999.00 TERMINAL GAMES $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 27.22,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 12.44,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 13.95,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 16.66,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 20.12,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 25.45,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

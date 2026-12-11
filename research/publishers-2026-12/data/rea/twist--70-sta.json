@@ -1,0 +1,322 @@
+{
+  "versionUrl": "https://twist.live.engine.io/70-sta/v10/",
+  "assets": [
+    {
+      "url": "https://twist.live.engine.io/70-sta/v10/assets/spines/anticipation/antic.skel",
+      "path": "twist/70-sta/antic.skel",
+      "sha256": "f2ebff53de81931056097f66891be42f5334802dabb45a0ebe1588b07771c13c",
+      "bytes": 18600,
+      "occurrenceId": "occ_57a7ef5472e9eb759638a00406bf9fe9ff504f9e67d3be279c42a55b7d57a6d7"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 15,
+    "slots": 21,
+    "clips": [
+      {
+        "name": "antic_intro",
+        "seconds": 0.66667,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGB",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "PathConstraintPosition",
+          "Sequence",
+          "Deform"
+        ],
+        "timelineCount": 51,
+        "bones": [
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6"
+        ],
+        "slots": [
+          "glow_fill",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "orbs",
+          "orbs2",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Deform",
+            "target": "rectangle_glow_solid2",
+            "keys": 9,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.3,
+              0.33333,
+              0.36667
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "rectangle_glow_solid3",
+            "keys": 9,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.06667,
+              0.1,
+              0.13333,
+              0.16667,
+              0.3,
+              0.33333,
+              0.36667
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "midas_anticipation_twinkle6",
+            "keys": 5,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.06667,
+              0.2,
+              0.6,
+              0.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_idle",
+        "seconds": 1,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "PathConstraintPosition",
+          "Sequence"
+        ],
+        "timelineCount": 51,
+        "bones": [
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "glow_straight2",
+          "glow_straight3"
+        ],
+        "slots": [
+          "glow_fill",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "orbs",
+          "orbs2",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Alpha",
+            "target": "glow_straight2",
+            "keys": 8,
+            "first": 0,
+            "last": 0.96667,
+            "sample": [
+              0,
+              0.1,
+              0.36667,
+              0.46667,
+              0.5,
+              0.6,
+              0.86667,
+              0.96667
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "glow_straight3",
+            "keys": 8,
+            "first": 0,
+            "last": 0.96667,
+            "sample": [
+              0,
+              0.1,
+              0.36667,
+              0.46667,
+              0.5,
+              0.6,
+              0.86667,
+              0.96667
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "glow_straight4",
+            "keys": 8,
+            "first": 0,
+            "last": 0.96667,
+            "sample": [
+              0,
+              0.1,
+              0.36667,
+              0.46667,
+              0.5,
+              0.6,
+              0.86667,
+              0.96667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_outro",
+        "seconds": 0.46667,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "TransformConstraint",
+          "Sequence",
+          "Deform"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "height_pin",
+          "rectangle_glow_solid3",
+          "rectangle_glow_solid2"
+        ],
+        "slots": [
+          "glow_fill",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "orbs",
+          "orbs2",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Deform",
+            "target": "rectangle_glow_solid2",
+            "keys": 6,
+            "first": 0,
+            "last": 0.4,
+            "sample": [
+              0,
+              0.06667,
+              0.13333,
+              0.26667,
+              0.33333,
+              0.4
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "rectangle_glow_solid3",
+            "keys": 6,
+            "first": 0,
+            "last": 0.4,
+            "sample": [
+              0,
+              0.06667,
+              0.13333,
+              0.26667,
+              0.33333,
+              0.4
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "midas_anticipation_twinkle6",
+            "keys": 5,
+            "first": 0,
+            "last": 0.43333,
+            "sample": [
+              0,
+              0.03333,
+              0.13333,
+              0.36667,
+              0.43333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "antic_height",
+        "seconds": 0,
+        "channels": [
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 2,
+        "bones": [
+          "antic_height_cntrl",
+          "twinkle_height"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "twist/70-sta/antic.skel",
+    "sourceUrl": "https://twist.live.engine.io/70-sta/v10/assets/spines/anticipation/antic.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

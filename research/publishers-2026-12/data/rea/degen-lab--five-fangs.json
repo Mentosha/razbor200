@@ -1,0 +1,1549 @@
+{
+  "versionUrl": "https://degen-lab.live.engine.io/five-fangs/v3/",
+  "assets": [
+    {
+      "url": "https://degen-lab.live.engine.io/five-fangs/v3/",
+      "path": "degen-lab/five-fangs/index.html",
+      "sha256": "1e1eccd8bb9233bd38c9f6e0dea91e4fd0cb05edafc007a6091e81be8d3f0621",
+      "bytes": 1855946,
+      "coverage": "complete",
+      "occurrenceId": "occ_caa150bb94c2790ac4731fe8b88b026221fff28147d9668d9fa7c497cee76280"
+    },
+    {
+      "path": "degen-lab/five-fangs/bigwin.json",
+      "url": "https://degen-lab.live.engine.io/five-fangs/v3/assets/spines/bigwin/bigwin.json",
+      "bytes": 460567,
+      "sha256": "5d38a516f8d3834bb63568a60c6a654bb2d5a81fcb9a3b5cf18252c0e7bbd160",
+      "occurrenceId": "occ_94d1547df1112be49c3f0127f14173b272edaf43f2eb3e1f1f25b6eaffd71d18"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 87,
+    "slots": 38,
+    "clips": [
+      {
+        "name": "maxwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 62,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 36,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 32,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "degenwin",
+          "glow",
+          "rays",
+          "shine_degenwin_1",
+          "shine_degenwin_2",
+          "shine_degenwin_3",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_degenwin_1",
+          "SHINE_degenwin_2",
+          "SHINE_degenwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "degenwin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textdegen",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "maxwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "glow",
+          "maxwin",
+          "rays",
+          "shine_maxwin_1",
+          "shine_maxwin_2",
+          "shine_maxwin_3",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_maxwin_1",
+          "SHINE_maxwin_2",
+          "SHINE_maxwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "maxwin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textmax",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "glow",
+          "megawin",
+          "rays",
+          "shine_megawin_1",
+          "shine_megawin_2",
+          "shine_megawin_3",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_megawin_1",
+          "SHINE_megawin_2",
+          "SHINE_megawin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "megawin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textmega",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 30,
+        "bones": [
+          "glow",
+          "rays",
+          "shine_superwin_1",
+          "shine_superwin_2",
+          "shine_superwin_3",
+          "superwin",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_superwin_1",
+          "SHINE_superwin_2",
+          "SHINE_superwin_3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "superwin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textsuper",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 28,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 28,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_in",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintReset"
+        ],
+        "timelineCount": 28,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.1,
+              0.24,
+              0.34,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.122,
+              0.262,
+              0.362,
+              0.63333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 5,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.144,
+              0.284,
+              0.384,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 27,
+        "bones": [
+          "glow",
+          "rays",
+          "shine_totalwin_1",
+          "shine_totalwin_2",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "totalwin",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_totalwin_1",
+          "SHINE_totalwin_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "texttotal",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "totalwin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_loop",
+        "seconds": 1.33333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 23,
+        "bones": [
+          "bigwin",
+          "glow",
+          "rays",
+          "shine_bigwin_1",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays",
+          "SHINE_bigwin_1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bigwin",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "textbig",
+            "keys": 13,
+            "first": 0,
+            "last": 1.33333,
+            "sample": [
+              0,
+              0.11111,
+              0.22222,
+              0.33333,
+              0.44444,
+              0.55556,
+              0.66667,
+              0.77778
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 11,
+            "first": 0,
+            "last": 0.8867,
+            "sample": [
+              0,
+              0.04,
+              0.0401,
+              0.09,
+              0.1233,
+              0.22,
+              0.7067,
+              0.7068
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bigwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      },
+      {
+        "name": "degenwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      },
+      {
+        "name": "maxwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      },
+      {
+        "name": "megawin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      },
+      {
+        "name": "totalwin_out",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 20,
+        "bones": [
+          "glow",
+          "rays",
+          "textbig",
+          "textdegen",
+          "textmax",
+          "textmega",
+          "textsuper",
+          "texttotal",
+          "winbons"
+        ],
+        "slots": [
+          "eclair_1",
+          "eclair_2",
+          "eclair_3",
+          "eclair_4",
+          "eclair_5",
+          "eclair_6",
+          "eclair_8",
+          "glow",
+          "GLOWUIHIT",
+          "rays"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "eclair_1",
+            "keys": 3,
+            "first": 0,
+            "last": 0.22,
+            "sample": [
+              0,
+              0.05,
+              0.22
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_2",
+            "keys": 3,
+            "first": 0,
+            "last": 0.232,
+            "sample": [
+              0,
+              0.062,
+              0.232
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "eclair_3",
+            "keys": 3,
+            "first": 0,
+            "last": 0.244,
+            "sample": [
+              0,
+              0.074,
+              0.244
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "degen-lab/five-fangs/bigwin.json",
+    "sourceUrl": "https://degen-lab.live.engine.io/five-fangs/v3/assets/spines/bigwin/bigwin.json",
+    "clipCount": 18,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [
+    {
+      "path": "degen-lab/five-fangs/index.html",
+      "literalAssetPaths": [
+        "../../assets/spines/bigwin/bigwin.atlas",
+        "../../assets/spines/bigwin/bigwin.json",
+        "../../assets/spines/background/background.json",
+        "../../assets/spines/background/background.atlas",
+        "../../assets/sprites/slotintro/introslot.json",
+        "../../assets/spines/transition/transition.json",
+        "../../assets/spines/transition/transition.atlas",
+        "../../assets/spines/slotframeanimation/slotframeanimation.json",
+        "../../assets/spines/slotframeanimation/slotframeanimation.atlas",
+        "../../assets/spines/slotlogoanimation/logo.json",
+        "../../assets/spines/slotlogoanimation/logo.atlas",
+        "../../assets/spines/character/character.json",
+        "../../assets/spines/character/character.atlas",
+        "../../assets/audio/sound/sounds.json",
+        "../../assets/spines/symbols/symbols.json",
+        "../../assets/spines/symbols/symbols.atlas",
+        "../../assets/spines/bonus/freespins.json",
+        "../../assets/spines/bonus/freespins.atlas",
+        "../../assets/spines/vsextend/vsextend.json",
+        "../../assets/spines/vsextend/vsextend.atlas",
+        "../../assets/spines/swapfx/swapfx.json",
+        "../../assets/spines/swapfx/swapfx.atlas",
+        "../../assets/spines/hiddenpanel/ailpanel.json",
+        "../../assets/spines/hiddenpanel/ailpanel.atlas"
+      ],
+      "literalAnimationCalls": []
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "Эффект swapfx получает строку и барабан из события swapFx и запускает клип swap. Отдельный компонент vsextend обновляет число множителя. Перед новым движением счётчика он останавливает прежнее, а увеличение проверяет отдельно. Это свидетельство двух самостоятельных реакций на обмен символа и изменение числа.",
+  "codeEvidence": [
+    {
+      "assetPath": "degen-lab/five-fangs/index.html",
+      "byteStart": 1536301,
+      "byteEndExclusive": 1536320,
+      "literal": "n=\"swapfx\",r=\"swap\""
+    },
+    {
+      "assetPath": "degen-lab/five-fangs/index.html",
+      "byteStart": 1532191,
+      "byteEndExclusive": 1532203,
+      "literal": "n=\"vsextend\""
+    }
+  ]
+}

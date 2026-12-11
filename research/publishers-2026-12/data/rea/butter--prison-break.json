@@ -1,0 +1,1357 @@
+{
+  "versionUrl": "https://butter.live.engine.io/prison-break/v40/",
+  "assets": [
+    {
+      "url": "https://butter.live.engine.io/prison-break/v40/spine/FreespinsIntroOutro/fs_popup.runtime.json",
+      "path": "butter/prison-break/fs_popup.runtime.json",
+      "sha256": "31e432a211405030426e3a95c3a36c9cbe7a4e6b50b449392d6147250045ac11",
+      "bytes": 105903,
+      "occurrenceId": "occ_db297b97ab2c66ff058ec94f6664073ab5a6dfa2441db2e4cde4ca7da174714d"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.74",
+    "bones": 59,
+    "slots": 54,
+    "clips": [
+      {
+        "name": "youwon_in",
+        "seconds": 1.0667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Shear",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 123,
+        "bones": [
+          "explosion",
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "you won",
+          "you won2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2",
+          "coin",
+          "CASH",
+          "coin2",
+          "CASH2",
+          "coin3",
+          "coin4"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "CASH",
+          "CASH2",
+          "CASH3",
+          "CASH4",
+          "CASH5",
+          "CASH6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "cash_2",
+          "cash_4",
+          "cash_5"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "explosion",
+            "keys": 18,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "youwon_loop",
+        "seconds": 3,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 84,
+        "bones": [
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "you won",
+          "you won2",
+          "CASH",
+          "CASH2",
+          "CASH3",
+          "cash_2",
+          "cash_4",
+          "cash_5",
+          "cash_6",
+          "cash_7",
+          "cash_8",
+          "cash_9"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "CASH",
+          "CASH2",
+          "CASH3",
+          "CASH4",
+          "CASH5",
+          "CASH6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "cash_2",
+          "cash_4",
+          "cash_5"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.9667,
+            "sample": [
+              0,
+              0.4333,
+              0.6667,
+              0.8,
+              0.9,
+              0.9667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 6,
+            "first": 0.4333,
+            "last": 1.0333,
+            "sample": [
+              0.4333,
+              0.5333,
+              0.7667,
+              0.9,
+              1,
+              1.0333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 0.5333,
+            "last": 0.8333,
+            "sample": [
+              0.5333,
+              0.6,
+              0.6667,
+              0.7667,
+              0.8333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "youwon_out",
+        "seconds": 1.7333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Shear",
+          "Deform"
+        ],
+        "timelineCount": 83,
+        "bones": [
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "you won",
+          "you won2",
+          "CASH",
+          "CASH2",
+          "CASH3",
+          "cash_2",
+          "cash_4",
+          "cash_5",
+          "cash_6",
+          "cash_7",
+          "cash_8",
+          "cash_9"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "CASH",
+          "CASH2",
+          "CASH3",
+          "CASH4",
+          "CASH5",
+          "CASH6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "Glow 12",
+          "Glow Ray3",
+          "cash_2",
+          "cash_4",
+          "cash_5",
+          "cash_6"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.9667,
+            "sample": [
+              0,
+              0.4333,
+              0.6667,
+              0.8,
+              0.9,
+              0.9667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 0.5333,
+            "last": 0.8333,
+            "sample": [
+              0.5333,
+              0.6,
+              0.6667,
+              0.7667,
+              0.8333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "HAT",
+            "keys": 4,
+            "first": 0,
+            "last": 0.7667,
+            "sample": [
+              0,
+              0.4333,
+              0.5667,
+              0.7667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_in",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "explosion",
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_1",
+          "rock_2",
+          "rock_4",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_5",
+          "rock_6",
+          "rock_8"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "explosion",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "explosion",
+            "keys": 18,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 0.1,
+            "last": 0.5,
+            "sample": [
+              0.1,
+              0.2667,
+              0.3333,
+              0.4333,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_in",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "explosion",
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_1",
+          "rock_2",
+          "rock_4",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_5",
+          "rock_6",
+          "rock_8"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "explosion",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "explosion",
+            "keys": 18,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 0.1,
+            "last": 0.5,
+            "sample": [
+              0.1,
+              0.2667,
+              0.3333,
+              0.4333,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superhidden_in",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "explosion",
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_1",
+          "rock_2",
+          "rock_4",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_5",
+          "rock_6",
+          "rock_8"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "explosion",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "explosion",
+            "keys": 18,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 0.1,
+            "last": 0.5,
+            "sample": [
+              0.1,
+              0.2667,
+              0.3333,
+              0.4333,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_in",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 48,
+        "bones": [
+          "explosion",
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_1",
+          "rock_2",
+          "rock_4",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_5",
+          "rock_6",
+          "rock_8"
+        ],
+        "slots": [
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "explosion",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "explosion",
+            "keys": 18,
+            "first": 0,
+            "last": 0.5667,
+            "sample": [
+              0,
+              0.0333,
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 6,
+            "first": 0,
+            "last": 0.6,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.4667,
+              0.5667,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_out",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "Glow 12",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "Glow Ray3",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 1.7,
+            "sample": [
+              0,
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "glow_mask",
+            "keys": 5,
+            "first": 0.5,
+            "last": 2.1,
+            "sample": [
+              0.5,
+              0.8333,
+              1.2333,
+              1.2667,
+              2.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_out",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "Glow 12",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "Glow Ray3",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 1.7,
+            "sample": [
+              0,
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "glow_mask",
+            "keys": 5,
+            "first": 0.5,
+            "last": 2.1,
+            "sample": [
+              0.5,
+              0.8333,
+              1.2333,
+              1.2667,
+              2.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superhidden_out",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 29,
+        "bones": [
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "Glow 12",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "Glow Ray3",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 1.7,
+            "sample": [
+              0,
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "glow_mask",
+            "keys": 5,
+            "first": 0.5,
+            "last": 2.1,
+            "sample": [
+              0.5,
+              0.8333,
+              1.2333,
+              1.2667,
+              2.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_out",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Deform"
+        ],
+        "timelineCount": 28,
+        "bones": [
+          "ALL",
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "Glow 12",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2"
+        ],
+        "slots": [
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "Glow Ray3",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 6,
+            "first": 0,
+            "last": 1.7,
+            "sample": [
+              0,
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Deform",
+            "target": "glow_mask",
+            "keys": 5,
+            "first": 0.5,
+            "last": 2.1,
+            "sample": [
+              0.5,
+              0.8333,
+              1.2333,
+              1.2667,
+              2.1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hidden_loop",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 27,
+        "bones": [
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2",
+          "board3"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "super_loop",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 27,
+        "bones": [
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2",
+          "board3"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "superhidden_loop",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 27,
+        "bones": [
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2",
+          "board3"
+        ],
+        "slots": [
+          "BONUS SPIN",
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_loop",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 26,
+        "bones": [
+          "board",
+          "CUFF",
+          "HAT",
+          "Glow Ray",
+          "rock_2",
+          "you won",
+          "BONUS SPIN",
+          "you won2",
+          "BONUS SPIN2",
+          "rock_6",
+          "DOT_SPARKS3",
+          "DOT_SPARKS2",
+          "board3"
+        ],
+        "slots": [
+          "BONUS SPIN2",
+          "DOT_SPARKS3",
+          "DOT_SPARKS4",
+          "DOT_SPARKS5",
+          "DOT_SPARKS6",
+          "Glow 12",
+          "glow_mask"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "board",
+            "keys": 5,
+            "first": 1.2,
+            "last": 1.6,
+            "sample": [
+              1.2,
+              1.3667,
+              1.4333,
+              1.5333,
+              1.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "CUFF",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "board3",
+            "keys": 5,
+            "first": 1.1667,
+            "last": 1.7,
+            "sample": [
+              1.1667,
+              1.4,
+              1.5333,
+              1.6333,
+              1.7
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "butter/prison-break/fs_popup.runtime.json",
+    "sourceUrl": "https://butter.live.engine.io/prison-break/v40/spine/FreespinsIntroOutro/fs_popup.runtime.json",
+    "clipCount": 15,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

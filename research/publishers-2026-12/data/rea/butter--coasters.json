@@ -1,0 +1,396 @@
+{
+  "versionUrl": "https://butter.live.engine.io/coasters/v75/",
+  "assets": [
+    {
+      "url": "https://butter.live.engine.io/coasters/v75/spine/Symbols/Wild/wild.json",
+      "path": "butter/coasters/wild.json",
+      "sha256": "09bcaa774f7ad6d0a59c2cd045fa91b5af4d1d685b6fb986f16a7d51f636e405",
+      "bytes": 9926,
+      "occurrenceId": "occ_c965f135983158995edf5d873f25324fe8b03f2a5d15690d603113860ac2ba6f"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 8,
+    "slots": 9,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 1.3333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 17,
+        "bones": [
+          "wild_text",
+          "ticket_main",
+          "number",
+          "wild_bg_1"
+        ],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_bg_3",
+          "wild_text",
+          "wild_text2",
+          "_1"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "ticket_main",
+            "keys": 7,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.5333,
+              0.6667,
+              0.7333,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ticket_main",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.7333,
+              1
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "wild_text2",
+            "keys": 4,
+            "first": 0.0667,
+            "last": 1.2667,
+            "sample": [
+              0.0667,
+              0.5333,
+              1,
+              1.2667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "win_multiplier",
+        "seconds": 0.6667,
+        "channels": [
+          "Attachment",
+          "Scale"
+        ],
+        "timelineCount": 4,
+        "bones": [
+          "number"
+        ],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "number",
+            "keys": 3,
+            "first": 0,
+            "last": 0.6667,
+            "sample": [
+              0,
+              0.3333,
+              0.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "reveal_Dim",
+        "seconds": 0.8333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 11,
+        "bones": [
+          "blast"
+        ],
+        "slots": [
+          "1",
+          "2",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "1",
+            "keys": 13,
+            "first": 0.1333,
+            "last": 0.5333,
+            "sample": [
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.1333,
+            "sample": [
+              0,
+              0.1333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "2",
+            "keys": 2,
+            "first": 0,
+            "last": 0.1333,
+            "sample": [
+              0,
+              0.1333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "reveal_normal",
+        "seconds": 0.5667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 9,
+        "bones": [
+          "blast"
+        ],
+        "slots": [
+          "1",
+          "2",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Attachment",
+            "target": "1",
+            "keys": 13,
+            "first": 0.1333,
+            "last": 0.5333,
+            "sample": [
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "2",
+            "keys": 13,
+            "first": 0.1333,
+            "last": 0.5333,
+            "sample": [
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "1",
+            "keys": 2,
+            "first": 0,
+            "last": 0.1333,
+            "sample": [
+              0,
+              0.1333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fade_out",
+        "seconds": 0.6667,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "timelineCount": 7,
+        "bones": [],
+        "slots": [
+          "image (5)",
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wild_text",
+            "keys": 3,
+            "first": 0,
+            "last": 0.6667,
+            "sample": [
+              0,
+              0.3333,
+              0.6667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "number",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3333,
+            "sample": [
+              0,
+              0.3333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "wild_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3333,
+            "sample": [
+              0,
+              0.3333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "dimmed",
+        "seconds": 0.6667,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "timelineCount": 6,
+        "bones": [],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wild_text",
+            "keys": 2,
+            "first": 0,
+            "last": 0.6667,
+            "sample": [
+              0,
+              0.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fade_in",
+        "seconds": 0.6667,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "timelineCount": 6,
+        "bones": [],
+        "slots": [
+          "number",
+          "wild_bg",
+          "wild_text"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "wild_text",
+            "keys": 3,
+            "first": 0,
+            "last": 0.6667,
+            "sample": [
+              0,
+              0.3333,
+              0.6667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "number",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3333,
+            "sample": [
+              0,
+              0.3333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "wild_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.3333,
+            "sample": [
+              0,
+              0.3333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "butter/coasters/wild.json",
+    "sourceUrl": "https://butter.live.engine.io/coasters/v75/spine/Symbols/Wild/wild.json",
+    "clipCount": 7,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

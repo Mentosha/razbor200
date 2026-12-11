@@ -1,0 +1,2583 @@
+{
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Character/gummy_character.json": {
+    "version": "4.2.43",
+    "bones": 58,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 3.2,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "r_arm2"
+        ],
+        "slots": [
+          "eyes",
+          "mouth_closed"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "mischief": {
+        "seconds": 4,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "nose",
+          "core_mischief",
+          "core_mischief2",
+          "l_arm_mischief",
+          "r_arm_target",
+          "r_arm_behind",
+          "core_mischief3",
+          "buckle",
+          "buckle2",
+          "buckle3",
+          "body",
+          "l_arm_target",
+          "l_arm_mischief2",
+          "eyes",
+          "bandana",
+          "ears",
+          "nose2"
+        ],
+        "slots": [
+          "core",
+          "core_mischief",
+          "eyes",
+          "l_arm",
+          "l_arm_mischief",
+          "l_LEG",
+          "L_leg_mischief",
+          "mouth_closed",
+          "ref_over",
+          "r_LEG",
+          "r_leg_mischief",
+          "vest",
+          "vest2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment",
+          "transform"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.5,
+        "bones": [
+          "hips",
+          "body2",
+          "HEAD",
+          "HAT_top",
+          "bag",
+          "bag_stripe_2",
+          "body",
+          "l_arm_target",
+          "r_arm_target",
+          "l_arm_up",
+          "l_arm_up_target",
+          "L_LEG_win",
+          "l_leg_target",
+          "l_foot_target",
+          "l_arm_up3"
+        ],
+        "slots": [
+          "eyes",
+          "l_arm",
+          "l_arm_up",
+          "l_LEG",
+          "L_LEG_win",
+          "mouth_closed"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/scatter/scatter.json": {
+    "version": "4.2.40",
+    "bones": 12,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2.0008,
+        "bones": [
+          "s",
+          "star_b",
+          "star_y"
+        ],
+        "slots": [
+          "glow_white",
+          "glow_white2",
+          "letter_s2",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "y5",
+          "y2",
+          "y3",
+          "y4",
+          "y1",
+          "star_y",
+          "s",
+          "star_b",
+          "bone"
+        ],
+        "slots": [
+          "glow_white",
+          "glow_white2",
+          "letter_s2",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/CanMeter/can_meter.json": {
+    "version": "4.2.43",
+    "bones": 4,
+    "measure": "last_key",
+    "clips": {
+      "transition_01": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_02": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_03": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_04": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_05": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_06": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_07": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_08": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_09": {
+        "seconds": 1,
+        "bones": [
+          "can",
+          "can_pile"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "transition_10": {
+        "seconds": 1,
+        "bones": [
+          "can_pile",
+          "can"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Can/TT_special_symbol.json": {
+    "version": "3.8.75",
+    "bones": 7,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "green3"
+        ],
+        "slots": [
+          "impact0001"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "impact": {
+        "seconds": 0.6667,
+        "bones": [
+          "green3",
+          "mid",
+          "impact0001"
+        ],
+        "slots": [
+          "green",
+          "impact0001"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.6667,
+        "bones": [
+          "green3",
+          "top",
+          "mid",
+          "bottom"
+        ],
+        "slots": [
+          "impact0001"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL01/LVL01.json": {
+    "version": "4.2.40",
+    "bones": 2,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "bullet"
+        ],
+        "slots": [
+          "glow_white",
+          "star",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "bullet"
+        ],
+        "slots": [
+          "bullet2",
+          "glow_white",
+          "Neon Yellow Magenta Speed Trails",
+          "star",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL02/LVL02.json": {
+    "version": "4.2.40",
+    "bones": 8,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [],
+        "slots": [
+          "glow_white",
+          "nail_06",
+          "nail_07",
+          "nail_08",
+          "nail_09",
+          "nail_010",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "horseshoe",
+          "nail_01",
+          "nail_02",
+          "nail_03",
+          "nail_04",
+          "nail_05"
+        ],
+        "slots": [
+          "glow_white",
+          "nail_06",
+          "nail_07",
+          "nail_08",
+          "nail_09",
+          "nail_010",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL03/LVL03.json": {
+    "version": "4.2.40",
+    "bones": 10,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2.6667,
+        "bones": [
+          "center"
+        ],
+        "slots": [
+          "bottle2",
+          "glow_white",
+          "star",
+          "star_bloom"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "center",
+          "bone",
+          "cork",
+          "rope_1",
+          "rope_2",
+          "bottle",
+          "Glossy Pink Jelly Candy Dot",
+          "Glossy Pink Jelly Candy Dot2"
+        ],
+        "slots": [
+          "bottle2",
+          "cork",
+          "Glossy Pink Jelly Candy Dot",
+          "Glossy Pink Jelly Candy Dot2",
+          "glow_white",
+          "star",
+          "star_bloom"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL04/LVL04.json": {
+    "version": "4.2.40",
+    "bones": 5,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2.0008,
+        "bones": [
+          "mug",
+          "bone"
+        ],
+        "slots": [
+          "beer_mug_body2",
+          "beer_mug_handle2",
+          "master",
+          "master2",
+          "master3",
+          "master4",
+          "master5",
+          "master6",
+          "mug",
+          "mug2",
+          "mug3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "mug",
+          "bone"
+        ],
+        "slots": [
+          "beer_mug_body2",
+          "beer_mug_handle2",
+          "master",
+          "master2",
+          "master3",
+          "master4",
+          "master5",
+          "master6",
+          "mug",
+          "mug2",
+          "mug3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL05/LVL05.json": {
+    "version": "4.2.40",
+    "bones": 21,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2.0011,
+        "bones": [
+          "bone17",
+          "bone18",
+          "bone19",
+          "bone",
+          "bone15",
+          "bone16",
+          "bone3"
+        ],
+        "slots": [
+          "master",
+          "star",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3342,
+        "bones": [
+          "bone",
+          "bone2",
+          "bone16",
+          "bone15",
+          "bone8",
+          "bone12",
+          "bone13",
+          "bone14",
+          "bone17",
+          "bone18",
+          "bone19"
+        ],
+        "slots": [
+          "master",
+          "star",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "physics",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL06/LVL06.json": {
+    "version": "4.2.40",
+    "bones": 3,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "hat"
+        ],
+        "slots": [
+          "glow_white",
+          "star",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "hat"
+        ],
+        "slots": [
+          "glow_white",
+          "hat_back2",
+          "hat_base2",
+          "hat_brim2",
+          "hat_color_stroke2",
+          "hat_crown2",
+          "hat_frosting2",
+          "star",
+          "star_bloom",
+          "star_bloom2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL07/LVL07.json": {
+    "version": "4.2.40",
+    "bones": 8,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2.0011,
+        "bones": [
+          "3d"
+        ],
+        "slots": [
+          "bear_buckle2",
+          "boot2",
+          "candy_band2",
+          "glow_white",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "shoe",
+          "3d"
+        ],
+        "slots": [
+          "bear_buckle2",
+          "glow_white",
+          "star",
+          "star2",
+          "star_bloom",
+          "star_bloom2",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/LVL08/LVL08.json": {
+    "version": "4.2.40",
+    "bones": 11,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "3d",
+          "candy3",
+          "candy2",
+          "candy1"
+        ],
+        "slots": [
+          "candy_1",
+          "candy_2",
+          "candy_3",
+          "glow_white",
+          "star",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5",
+          "star_bloom6"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "bone",
+          "3d",
+          "bone3",
+          "bone2",
+          "bone4",
+          "candy3",
+          "candy2",
+          "candy1"
+        ],
+        "slots": [
+          "candy_1",
+          "candy_2",
+          "candy_3",
+          "glow_white",
+          "glow_white2",
+          "star",
+          "star_bloom3",
+          "star_bloom4",
+          "star_bloom5",
+          "star_bloom6"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/blast/blast.json": {
+    "version": "4.2.43",
+    "bones": 14,
+    "measure": "last_key",
+    "clips": {
+      "blast": {
+        "seconds": 1,
+        "bones": [
+          "blast_",
+          "bone",
+          "bone3",
+          "bone2",
+          "bone4",
+          "bone5",
+          "bone6",
+          "bbbb",
+          "bone7",
+          "bone8",
+          "bone9",
+          "bone10"
+        ],
+        "slots": [
+          "bloom",
+          "candy_1",
+          "candy_2",
+          "candy_3",
+          "candy_4",
+          "candy_5",
+          "candy_6",
+          "candy_7",
+          "candy_8",
+          "candy_9",
+          "candy_10",
+          "glow_white",
+          "splash_0",
+          "star",
+          "star2",
+          "star3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Gummy/candy_bomb/candy_bomb.json": {
+    "version": "4.2.43",
+    "bones": 25,
+    "measure": "last_key",
+    "clips": {
+      "_idle": {
+        "seconds": 1.1,
+        "bones": [
+          "up",
+          "grounded",
+          "multiplier_digits_2",
+          "multiplier_digits_x",
+          "multiplier_digits_0"
+        ],
+        "slots": [
+          "spark_1"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "_win": {
+        "seconds": 1.5333,
+        "bones": [
+          "candy_bomb",
+          "spark_particle_010",
+          "spark_particle_09",
+          "spark_particle_011",
+          "spark_particle_08",
+          "spark_particle_06",
+          "spark_1",
+          "spark_particle_07",
+          "Explosion00000"
+        ],
+        "slots": [
+          "candy_bomb",
+          "candy_fuse",
+          "candy_fuse_mask",
+          "candy_fus_stroke_mask2",
+          "Explosion00000",
+          "multiplier_digits_0",
+          "multiplier_digits_2",
+          "multiplier_digits_x",
+          "rainbow_stroke",
+          "spark_1",
+          "spark_particle_06",
+          "spark_particle_07",
+          "spark_particle_08",
+          "spark_particle_09",
+          "spark_particle_010",
+          "spark_particle_011",
+          "string_stroke"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "path",
+          "slots.alpha",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/High/high_symbols.json": {
+    "version": "3.8.75",
+    "bones": 61,
+    "measure": "last_key",
+    "clips": {
+      "boombax_idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "boombox",
+          "controller2",
+          "controller1",
+          "note",
+          "Note 2",
+          "Note 1",
+          "hp_boombox3_controller",
+          "grill",
+          "grill_cover",
+          "hp_grill4",
+          "hp_grill3",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10"
+        ],
+        "slots": [
+          "smoke6",
+          "grill_cover",
+          "speaker_2",
+          "hp_grill",
+          "hp_boombox",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "hp_old_tv",
+          "speaker_1",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "boombax_win": {
+        "seconds": 1.6667,
+        "bones": [
+          "boombox",
+          "controller2",
+          "controller1",
+          "note",
+          "Note 2",
+          "Note 1"
+        ],
+        "slots": [
+          "grill_cover",
+          "hp_old_tv",
+          "speaker_2",
+          "hp_grill",
+          "hp_boombox",
+          "Note 2",
+          "CENTER GLOW",
+          "speaker_1",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "grill_idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "boombox",
+          "root",
+          "controller2",
+          "controller1",
+          "note",
+          "Note 2",
+          "Note 1",
+          "hp_boombox3_controller",
+          "grill",
+          "grill_cover",
+          "hp_grill4",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10",
+          "hp_grill3"
+        ],
+        "slots": [
+          "smoke6",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "hp_old_tv",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "grill_win": {
+        "seconds": 1.6667,
+        "bones": [
+          "boombox",
+          "controller2",
+          "controller1",
+          "note",
+          "Note 2",
+          "Note 1",
+          "hp_boombox3_controller",
+          "grill",
+          "grill_cover",
+          "hp_grill4",
+          "hp_grill3",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10"
+        ],
+        "slots": [
+          "smoke6",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "hp_old_tv",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "sofa_idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "note",
+          "Note 2",
+          "Note 1",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10",
+          "pillow7",
+          "sofa_root_all",
+          "incline_footrest3",
+          "incline_footrest",
+          "pillow10",
+          "pillow8",
+          "pillow9",
+          "pillow4",
+          "pillow",
+          "pillow3",
+          "pillow5",
+          "pillow6",
+          "hp_sofa3"
+        ],
+        "slots": [
+          "smoke6",
+          "grill_cover",
+          "hp_sofa",
+          "pillow",
+          "hp_grill",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "incline_footrest",
+          "hp_old_tv",
+          "armrest",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "sofa_win": {
+        "seconds": 1.6667,
+        "bones": [
+          "root",
+          "note",
+          "Note 2",
+          "Note 1",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10",
+          "sofa_root_all",
+          "incline_footrest3",
+          "incline_footrest",
+          "pillow10",
+          "pillow8",
+          "pillow9",
+          "pillow4",
+          "pillow"
+        ],
+        "slots": [
+          "smoke6",
+          "grill_cover",
+          "hp_sofa",
+          "pillow",
+          "hp_grill",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "incline_footrest",
+          "hp_old_tv",
+          "armrest",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "tv_idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "root",
+          "note",
+          "Note 2",
+          "Note 1",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10",
+          "sofa_root_all",
+          "incline_footrest3",
+          "incline_footrest",
+          "pillow10",
+          "pillow8",
+          "pillow9",
+          "pillow4",
+          "pillow",
+          "tv"
+        ],
+        "slots": [
+          "smoke6",
+          "grill_cover",
+          "hp_grill",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "tv_win": {
+        "seconds": 1.6667,
+        "bones": [
+          "root",
+          "note",
+          "Note 2",
+          "Note 1",
+          "smoke",
+          "smoke2",
+          "smoke4",
+          "smoke6",
+          "smoke8",
+          "smoke10",
+          "sofa_root_all",
+          "incline_footrest3",
+          "incline_footrest",
+          "pillow10",
+          "pillow8",
+          "pillow9",
+          "pillow4",
+          "pillow",
+          "Sparkle",
+          "shine",
+          "hp_old_tv7_right2",
+          "tv",
+          "hp_old_tv6_right1",
+          "hp_old_tv5_left2",
+          "hp_old_tv4_left1"
+        ],
+        "slots": [
+          "smoke6",
+          "Sparkle",
+          "grill_cover",
+          "hp_grill",
+          "smoke4",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke2",
+          "shine",
+          "smoke",
+          "smoke3",
+          "smoke5",
+          "Note 1"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "deform",
+          "slots.attachment",
+          "slots.color"
+        ],
+        "events": []
+      },
+      "win_out": {
+        "seconds": 0.6667,
+        "bones": [
+          "win_out"
+        ],
+        "slots": [
+          "1",
+          "hp_boombox",
+          "speaker_1",
+          "speaker_2",
+          "hp_old_tv",
+          "grill_cover",
+          "hp_grill",
+          "hp_sofa",
+          "incline_footrest",
+          "pillow",
+          "Note 1",
+          "Note 2",
+          "CENTER GLOW",
+          "smoke",
+          "smoke2",
+          "smoke3",
+          "smoke4",
+          "smoke5",
+          "smoke6",
+          "Sparkle",
+          "shine",
+          "armrest"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Low/low_symbol.json": {
+    "version": "4.2.43",
+    "bones": 6,
+    "measure": "last_key",
+    "clips": {
+      "10": {
+        "seconds": 2,
+        "bones": [
+          "10"
+        ],
+        "slots": [
+          "10",
+          "A"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "A": {
+        "seconds": 2,
+        "bones": [
+          "A"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale"
+        ],
+        "events": []
+      },
+      "J": {
+        "seconds": 2,
+        "bones": [
+          "J"
+        ],
+        "slots": [
+          "A",
+          "J"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "K": {
+        "seconds": 2,
+        "bones": [
+          "K"
+        ],
+        "slots": [
+          "A",
+          "K"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "preview": {
+        "seconds": 2,
+        "bones": [
+          "A",
+          "10",
+          "Q",
+          "K",
+          "J"
+        ],
+        "slots": [
+          "10",
+          "J",
+          "K",
+          "Q"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "Q": {
+        "seconds": 2,
+        "bones": [
+          "Q"
+        ],
+        "slots": [
+          "A",
+          "Q"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/S/bonus_symbol.json": {
+    "version": "4.2.43",
+    "bones": 10,
+    "measure": "last_key",
+    "clips": {
+      "_idle": {
+        "seconds": 1.6667,
+        "bones": [
+          "bone",
+          "TEXT"
+        ],
+        "slots": [
+          "sparkle_1",
+          "sparkle_2",
+          "sparkle_3",
+          "sparkle_4",
+          "sparkle_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "_win": {
+        "seconds": 1.6667,
+        "bones": [
+          "symbol",
+          "sparkle_1",
+          "sparkle_2",
+          "sparkle_3",
+          "sparkle_4",
+          "sparkle_5",
+          "TEXT"
+        ],
+        "slots": [
+          "Lightsweep_00000"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Wheel/wheel_symbol.json": {
+    "version": "4.2.43",
+    "bones": 35,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 3.6,
+        "bones": [
+          "shadow",
+          "rim_glow",
+          "bulb_01",
+          "bulb_02",
+          "bulb_03",
+          "bulb_04",
+          "bulb_05",
+          "bulb_06",
+          "bulb_07",
+          "bulb_08",
+          "star_01",
+          "star_02",
+          "star_03",
+          "star_04",
+          "main",
+          "frame",
+          "tilt",
+          "wheel_spin",
+          "pointer_root",
+          "center_btn"
+        ],
+        "slots": [
+          "bulb_01",
+          "bulb_02",
+          "bulb_03",
+          "bulb_04",
+          "bulb_05",
+          "bulb_06",
+          "bulb_07",
+          "bulb_08",
+          "rim_glow",
+          "shadow",
+          "star_01",
+          "star_02",
+          "star_03",
+          "star_04"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha"
+        ],
+        "events": []
+      },
+      "land": {
+        "seconds": 0.5,
+        "bones": [
+          "shadow",
+          "dust_01",
+          "dust_02",
+          "dust_03",
+          "dust_04",
+          "main",
+          "tilt",
+          "frame",
+          "wheel_spin",
+          "pointer_root",
+          "center_btn"
+        ],
+        "slots": [
+          "bulb_01",
+          "bulb_02",
+          "bulb_03",
+          "bulb_04",
+          "bulb_05",
+          "bulb_06",
+          "bulb_07",
+          "bulb_08",
+          "dust_01",
+          "dust_02",
+          "dust_03",
+          "dust_04",
+          "rim_glow",
+          "shadow"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "events",
+          "slots.alpha"
+        ],
+        "events": [
+          [
+            0.1,
+            "land"
+          ]
+        ]
+      },
+      "win": {
+        "seconds": 3.5,
+        "bones": [
+          "shadow",
+          "rim_glow",
+          "center_btn",
+          "glow_back",
+          "star_01",
+          "star_02",
+          "star_03",
+          "star_04",
+          "star_05",
+          "star_06",
+          "star_07",
+          "star_08",
+          "dust_01",
+          "dust_02",
+          "dust_03",
+          "dust_04",
+          "dust_05",
+          "dust_06",
+          "main",
+          "tilt",
+          "frame",
+          "wheel_spin",
+          "pointer_root"
+        ],
+        "slots": [
+          "bulb_01",
+          "bulb_02",
+          "bulb_03",
+          "bulb_04",
+          "bulb_05",
+          "bulb_06",
+          "bulb_07",
+          "bulb_08",
+          "center_flash",
+          "dust_01",
+          "dust_02",
+          "dust_03",
+          "dust_04",
+          "dust_05",
+          "dust_06",
+          "glow_back",
+          "glow_burst",
+          "rim_glow",
+          "shadow",
+          "star_01",
+          "star_02",
+          "star_03",
+          "star_04",
+          "star_05",
+          "star_06",
+          "star_07",
+          "star_08",
+          "wheel_blur_1",
+          "wheel_blur_2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "events",
+          "slots.alpha"
+        ],
+        "events": [
+          [
+            1.55,
+            "tick"
+          ],
+          [
+            1.62,
+            "tick"
+          ],
+          [
+            1.7,
+            "tick"
+          ],
+          [
+            1.79,
+            "tick"
+          ],
+          [
+            1.9,
+            "tick"
+          ],
+          [
+            2,
+            "stop"
+          ],
+          [
+            2.3,
+            "burst"
+          ]
+        ]
+      },
+      "win_out": {
+        "seconds": 0.6,
+        "bones": [
+          "glow_back",
+          "rim_glow",
+          "center_btn",
+          "pointer_root",
+          "main",
+          "tilt"
+        ],
+        "slots": [
+          "bulb_01",
+          "bulb_02",
+          "bulb_03",
+          "bulb_04",
+          "bulb_05",
+          "bulb_06",
+          "bulb_07",
+          "bulb_08",
+          "center",
+          "frame",
+          "glow_back",
+          "pointer",
+          "rim_glow",
+          "shadow",
+          "wheel"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Wild/expanding_wild.json": {
+    "version": "4.2.43",
+    "bones": 164,
+    "measure": "last_key",
+    "clips": {
+      "expand_idle": {
+        "seconds": 2,
+        "bones": [
+          "cog",
+          "bone2",
+          "bone3",
+          "bone6",
+          "bone7",
+          "bone10",
+          "bone11",
+          "bone13",
+          "bone14",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone26",
+          "bone27",
+          "hair_09",
+          "hair_010",
+          "hair_011",
+          "hair_012",
+          "hair_013",
+          "hair_014",
+          "hair_03",
+          "hair_026",
+          "hair_02",
+          "hair_01",
+          "hair_ribbon2",
+          "hair_ribbon3",
+          "hair_ribbon4",
+          "hair_ribbon5",
+          "hair_045",
+          "hair_11",
+          "hair_10",
+          "bone29",
+          "bone30",
+          "bone31",
+          "bone32",
+          "bone33",
+          "bone34",
+          "bone35",
+          "bone36",
+          "cloth_knot2",
+          "cloth_knot3",
+          "cloth_knot4",
+          "cloth_knot5",
+          "cloth_knot6",
+          "cloth_knot7",
+          "mouth",
+          "right_pupil",
+          "left_pupil",
+          "hair_ribbon_3",
+          "hair_ribbon_4",
+          "hair_ribbon_5",
+          "cloth_knot",
+          "WILD Glow",
+          "WILD White",
+          "expanded_WILD",
+          "sparkle",
+          "placeholder_multiplier"
+        ],
+        "slots": [
+          "expanded_base2",
+          "expanded_WILD",
+          "expanded_WILD2",
+          "sparkle",
+          "WILD Glow",
+          "WILD White"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "expand_win": {
+        "seconds": 1.3333,
+        "bones": [
+          "expanded_base",
+          "cog",
+          "bone2",
+          "bone3",
+          "r_ik",
+          "bone4",
+          "bone5",
+          "bone6",
+          "bone7",
+          "l_ik",
+          "bone8",
+          "bone9",
+          "bone10",
+          "bone11",
+          "bone12",
+          "bone13",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone18",
+          "bone19",
+          "bone20",
+          "bone21",
+          "bone23",
+          "bone24",
+          "bone25",
+          "bone26",
+          "bone27",
+          "bone28",
+          "hair_05",
+          "hair_06",
+          "hair_07",
+          "hair_08",
+          "hair_09",
+          "hair_010",
+          "hair_011",
+          "hair_012",
+          "hair_013",
+          "hair_04",
+          "hair_015",
+          "hair_016",
+          "hair_017",
+          "hair_018",
+          "hair_03",
+          "hair_019",
+          "hair_020",
+          "hair_021",
+          "hair_022",
+          "hair_023",
+          "hair_024",
+          "hair_025",
+          "hair_026",
+          "hair_027",
+          "hair_028",
+          "hair_029",
+          "hair_030",
+          "hair_02",
+          "hair_031",
+          "hair_032",
+          "hair_034",
+          "hair_035",
+          "hair_01",
+          "hair_036",
+          "hair_037",
+          "hair_038",
+          "hair_039",
+          "hair_040",
+          "hair_041",
+          "hair_042",
+          "hair_043",
+          "hair_044",
+          "hair_ribbon",
+          "hair_ribbon2",
+          "hair_ribbon4",
+          "hair_045",
+          "hair_046",
+          "hair_11",
+          "hair_12",
+          "hair_13",
+          "hair_10",
+          "hair_14",
+          "hair_15",
+          "bone29",
+          "bone30",
+          "bone31",
+          "bone32",
+          "bone33",
+          "bone34",
+          "bone35",
+          "bone36",
+          "bone",
+          "right_pupil",
+          "left_pupil",
+          "hair_047",
+          "hair_048",
+          "hair_049",
+          "hair_050",
+          "bone38",
+          "bone39",
+          "bone40",
+          "cloth_knot",
+          "cloth_knot2",
+          "cloth_knot3",
+          "cloth_knot4",
+          "cloth_knot7",
+          "hair_ribbon_3",
+          "hair_ribbon_4",
+          "hair_ribbon_5",
+          "mouth",
+          "expanded_WILD",
+          "placeholder_multiplier",
+          "sparkle",
+          "glow_white",
+          "left_short3",
+          "left_short4",
+          "left_short2",
+          "right_short3",
+          "right_short4",
+          "right_short2",
+          "center",
+          "Golden Sunburst Light Burst",
+          "Dot",
+          "Dot2",
+          "Dot3",
+          "Dot4",
+          "Dot5",
+          "Dot6",
+          "Dot7",
+          "Dot8",
+          "Dot9",
+          "fx2",
+          "fx3",
+          "fx4",
+          "Dot10",
+          "Dot11",
+          "Dot12",
+          "fx5",
+          "Dot13",
+          "Dot14",
+          "Dot15",
+          "fx6",
+          "Dot16",
+          "Dot17",
+          "Dot18",
+          "fx7",
+          "glow_white2",
+          "glow_white3"
+        ],
+        "slots": [
+          "Dot",
+          "Dot2",
+          "Dot3",
+          "Dot4",
+          "Dot5",
+          "Dot6",
+          "Dot7",
+          "Dot8",
+          "Dot9",
+          "Dot10",
+          "Dot11",
+          "Dot12",
+          "Dot13",
+          "Dot14",
+          "Dot15",
+          "Dot16",
+          "Dot17",
+          "Dot18",
+          "expanded_base2",
+          "expanded_WILD",
+          "expanded_WILD2",
+          "glow_white",
+          "glow_white2",
+          "glow_white3",
+          "Golden Sunburst Light Burst",
+          "sparkle",
+          "WILD Glow",
+          "WILD White"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "short_idle": {
+        "seconds": 2,
+        "bones": [
+          "cog",
+          "bone2",
+          "bone3",
+          "bone6",
+          "bone7",
+          "bone10",
+          "bone11",
+          "bone13",
+          "bone14",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone26",
+          "bone27",
+          "hair_09",
+          "hair_010",
+          "hair_011",
+          "hair_012",
+          "hair_013",
+          "hair_014",
+          "hair_03",
+          "hair_026",
+          "hair_02",
+          "hair_01",
+          "hair_040",
+          "hair_ribbon2",
+          "hair_ribbon3",
+          "hair_ribbon4",
+          "hair_ribbon5",
+          "hair_045",
+          "hair_11",
+          "hair_10",
+          "bone29",
+          "bone30",
+          "bone31",
+          "bone32",
+          "bone33",
+          "bone34",
+          "bone35",
+          "bone36",
+          "bone",
+          "cloth_knot2",
+          "cloth_knot3",
+          "cloth_knot4",
+          "cloth_knot5",
+          "cloth_knot6",
+          "cloth_knot7",
+          "mouth",
+          "right_pupil",
+          "left_pupil",
+          "hair_ribbon_3",
+          "hair_ribbon_4",
+          "hair_ribbon_5",
+          "expanded_WILD",
+          "placeholder_multiplier",
+          "WILD White",
+          "WILD Glow",
+          "cloth_knot",
+          "sparkle"
+        ],
+        "slots": [
+          "expanded_base2",
+          "expanded_WILD",
+          "expanded_WILD2",
+          "sparkle",
+          "WILD Glow",
+          "WILD White"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "short_to_expand": {
+        "seconds": 0.7667,
+        "bones": [
+          "cog",
+          "bone2",
+          "bone3",
+          "r_ik",
+          "bone4",
+          "bone5",
+          "bone6",
+          "bone7",
+          "l_ik",
+          "bone9",
+          "bone10",
+          "bone11",
+          "bone12",
+          "bone13",
+          "bone14",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone18",
+          "bone19",
+          "bone20",
+          "bone21",
+          "bone22",
+          "bone24",
+          "bone25",
+          "bone26",
+          "bone27",
+          "bone28",
+          "hair_07",
+          "hair_010",
+          "hair_012",
+          "hair_013",
+          "hair_014",
+          "hair_04",
+          "hair_016",
+          "hair_017",
+          "hair_018",
+          "hair_019",
+          "hair_023",
+          "hair_024",
+          "hair_026",
+          "hair_027",
+          "hair_030",
+          "hair_02",
+          "hair_031",
+          "hair_033",
+          "hair_035",
+          "hair_036",
+          "hair_037",
+          "hair_038",
+          "hair_040",
+          "hair_041",
+          "hair_043",
+          "hair_044",
+          "hair_ribbon",
+          "hair_ribbon2",
+          "hair_ribbon4",
+          "hair_ribbon5",
+          "hair_045",
+          "hair_046",
+          "hair_11",
+          "hair_12",
+          "hair_13",
+          "hair_15",
+          "bone30",
+          "bone31",
+          "bone32",
+          "bone33",
+          "bone34",
+          "bone35",
+          "bone36",
+          "bone",
+          "cloth_knot2",
+          "cloth_knot3",
+          "cloth_knot4",
+          "cloth_knot5",
+          "cloth_knot6",
+          "mouth",
+          "left_pupil",
+          "hair_ribbon_4",
+          "hair_ribbon_5",
+          "expanded_WILD",
+          "placeholder_multiplier",
+          "cloth_knot",
+          "sparkle",
+          "bone38",
+          "bone39",
+          "glow_white",
+          "glow_white2",
+          "glow_white3"
+        ],
+        "slots": [
+          "expanded_base2",
+          "expanded_WILD",
+          "expanded_WILD2",
+          "glow_white",
+          "glow_white2",
+          "glow_white3",
+          "sparkle",
+          "WILD Glow",
+          "WILD White"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "short_win": {
+        "seconds": 1.3333,
+        "bones": [
+          "expanded_base",
+          "cog",
+          "bone2",
+          "bone3",
+          "r_ik",
+          "bone4",
+          "bone5",
+          "bone6",
+          "bone7",
+          "l_ik",
+          "bone8",
+          "bone9",
+          "bone10",
+          "bone11",
+          "bone12",
+          "bone13",
+          "bone14",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone18",
+          "bone19",
+          "bone20",
+          "bone21",
+          "bone22",
+          "bone23",
+          "bone25",
+          "bone26",
+          "bone27",
+          "bone28",
+          "hair_05",
+          "hair_06",
+          "hair_07",
+          "hair_08",
+          "hair_09",
+          "hair_010",
+          "hair_011",
+          "hair_012",
+          "hair_013",
+          "hair_014",
+          "hair_015",
+          "hair_016",
+          "hair_017",
+          "hair_018",
+          "hair_03",
+          "hair_019",
+          "hair_020",
+          "hair_021",
+          "hair_022",
+          "hair_023",
+          "hair_024",
+          "hair_025",
+          "hair_026",
+          "hair_027",
+          "hair_028",
+          "hair_029",
+          "hair_030",
+          "hair_02",
+          "hair_031",
+          "hair_032",
+          "hair_033",
+          "hair_034",
+          "hair_01",
+          "hair_036",
+          "hair_037",
+          "hair_038",
+          "hair_039",
+          "hair_040",
+          "hair_041",
+          "hair_042",
+          "hair_043",
+          "hair_044",
+          "hair_ribbon",
+          "hair_ribbon2",
+          "hair_ribbon3",
+          "hair_ribbon4",
+          "hair_ribbon5",
+          "hair_045",
+          "hair_046",
+          "hair_11",
+          "hair_12",
+          "hair_13",
+          "hair_10",
+          "hair_14",
+          "hair_15",
+          "bone29",
+          "bone30",
+          "bone31",
+          "bone32",
+          "bone33",
+          "bone34",
+          "bone35",
+          "bone36",
+          "bone",
+          "right_pupil",
+          "left_pupil",
+          "hair_047",
+          "hair_048",
+          "hair_050",
+          "bone38",
+          "bone39",
+          "bone40",
+          "cloth_knot",
+          "cloth_knot2",
+          "cloth_knot3",
+          "cloth_knot4",
+          "cloth_knot5",
+          "cloth_knot6",
+          "cloth_knot7",
+          "hair_ribbon_2",
+          "hair_ribbon_3",
+          "hair_ribbon_4",
+          "hair_ribbon_5",
+          "mouth",
+          "expanded_WILD",
+          "placeholder_multiplier",
+          "sparkle",
+          "rays",
+          "glow_white",
+          "left_short3",
+          "left_short4",
+          "left_short2",
+          "right_short3",
+          "right_short4",
+          "right_short2",
+          "Golden Sunburst Light Burst",
+          "Dot",
+          "Dot2",
+          "Dot3",
+          "Dot4",
+          "Dot5",
+          "Dot6",
+          "Dot7",
+          "Dot8",
+          "Dot9",
+          "fx2",
+          "fx3",
+          "fx4",
+          "Dot10",
+          "Dot11",
+          "Dot12",
+          "fx5",
+          "Dot13",
+          "Dot14",
+          "Dot15",
+          "fx6",
+          "Dot16",
+          "Dot17",
+          "Dot18",
+          "fx7",
+          "glow_white2",
+          "glow_white3"
+        ],
+        "slots": [
+          "Dot",
+          "Dot2",
+          "Dot3",
+          "Dot4",
+          "Dot5",
+          "Dot6",
+          "Dot7",
+          "Dot8",
+          "Dot9",
+          "Dot10",
+          "Dot11",
+          "Dot12",
+          "Dot13",
+          "Dot14",
+          "Dot15",
+          "Dot16",
+          "Dot17",
+          "Dot18",
+          "expanded_base2",
+          "expanded_WILD",
+          "expanded_WILD2",
+          "glow_white",
+          "glow_white2",
+          "glow_white3",
+          "Golden Sunburst Light Burst",
+          "sparkle",
+          "WILD Glow",
+          "WILD White"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "ik",
+          "physics",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://spinify.live.engine.io/gummy-outlaws/v73/GameAssets/Symbols/Wild/wild02.json": {
+    "version": "4.2.43",
+    "bones": 42,
+    "measure": "last_key",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "bones": [
+          "bone",
+          "bone2",
+          "bone3",
+          "bone5",
+          "bone6",
+          "bone7",
+          "bone8",
+          "bone9",
+          "bone10",
+          "bone11",
+          "bone12",
+          "bone13",
+          "bone14",
+          "bone15",
+          "bone16",
+          "bone17",
+          "bone24",
+          "bone25a",
+          "bone26a",
+          "bone25b",
+          "bone26b",
+          "bone25",
+          "left_pupil",
+          "right_pupil",
+          "mouth",
+          "left_pupil2",
+          "left_pupil3",
+          "left_pupil4",
+          "placeholder_multiplier2",
+          "WILD",
+          "WILD Glow",
+          "fx2 copy",
+          "sparkle"
+        ],
+        "slots": [
+          "fx2 copy2",
+          "right_fingers",
+          "right_forearm",
+          "right_hand",
+          "sparkle",
+          "WILD Glow"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "win": {
+        "seconds": 1.3333,
+        "bones": [
+          "bone",
+          "bone2",
+          "bone3",
+          "bone4",
+          "bone5",
+          "bone6",
+          "bone8",
+          "bone9",
+          "bone10",
+          "bone11",
+          "bone12",
+          "bone13",
+          "bone15",
+          "bone16",
+          "bone18",
+          "bone19",
+          "bone20",
+          "bone21",
+          "bone22",
+          "bone23",
+          "bone24",
+          "bone25a",
+          "bone26a",
+          "bone25b",
+          "bone26b",
+          "bone25",
+          "left_pupil",
+          "right_pupil",
+          "mouth",
+          "left_pupil3",
+          "left_pupil4",
+          "WILD",
+          "placeholder_multiplier2",
+          "WILD Glow",
+          "fx2 copy",
+          "bone26",
+          "sparkle"
+        ],
+        "slots": [
+          "fx2 copy2",
+          "sparkle",
+          "WILD Glow"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "drawOrder",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  }
+}

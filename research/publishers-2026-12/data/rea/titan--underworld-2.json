@@ -1,0 +1,368 @@
+{
+  "versionUrl": "https://titan.live.engine.io/underworld-2/v9/",
+  "assets": [
+    {
+      "url": "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/character.skel",
+      "path": "titan/underworld-2/character.skel",
+      "sha256": "682827652eb30f251db6124a0d16c2b85c04892fb8f461dfe9510ebc435d3c6d",
+      "bytes": 43908,
+      "occurrenceId": "occ_8a3cf566e2c14baac74f0cf8a4441c6a40276cc4783b410e7ddc277582d627cb"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 64,
+    "slots": 29,
+    "clips": [
+      {
+        "name": "activate3",
+        "seconds": 2.86667,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "timelineCount": 81,
+        "bones": [
+          "wolf2Control1",
+          "wolf2Control2",
+          "wolf1Control1",
+          "wolf1Control2",
+          "fireBreathe3",
+          "fireBreathe4",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "masterControl",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "neckControl"
+        ],
+        "slots": [
+          "arm_L2",
+          "fire_01",
+          "fire_02",
+          "fire_breathv2_00",
+          "fire_breathv2_01",
+          "fire_breathv2_02",
+          "fire_breathv2_03",
+          "hand_L",
+          "hand_L_Open",
+          "hand_R",
+          "hand_R_Open",
+          "head2",
+          "torso2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "masterControl",
+            "keys": 7,
+            "first": 0,
+            "last": 2.33333,
+            "sample": [
+              0,
+              0.2,
+              0.53333,
+              0.8,
+              1.6,
+              1.93333,
+              2.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "shoulder2Control",
+            "keys": 6,
+            "first": 0,
+            "last": 2.6,
+            "sample": [
+              0,
+              0.2,
+              0.86667,
+              1.66667,
+              2.13333,
+              2.6
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "arm2Control1",
+            "keys": 6,
+            "first": 0,
+            "last": 2.66667,
+            "sample": [
+              0,
+              0.26667,
+              0.93333,
+              1.73333,
+              2.2,
+              2.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate1",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "timelineCount": 69,
+        "bones": [
+          "masterControl",
+          "leg1IKTarget",
+          "leg1IKTarget2",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "hand2Control2"
+        ],
+        "slots": [
+          "fireBase_01",
+          "fire_breathv2_00",
+          "fire_breathv2_01",
+          "fire_breathv2_02",
+          "fire_breathv2_03",
+          "head2",
+          "torso2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "masterControl",
+            "keys": 7,
+            "first": 0,
+            "last": 1.26667,
+            "sample": [
+              0,
+              0.23333,
+              0.46667,
+              0.66667,
+              0.86667,
+              0.93333,
+              1.26667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "masterControl",
+            "keys": 7,
+            "first": 0,
+            "last": 1.26667,
+            "sample": [
+              0,
+              0.23333,
+              0.46667,
+              0.66667,
+              0.86667,
+              0.93333,
+              1.26667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "neckControl",
+            "keys": 6,
+            "first": 0,
+            "last": 1.93333,
+            "sample": [
+              0,
+              0.33333,
+              0.73333,
+              1.06667,
+              1.5,
+              1.93333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "activate2",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "PhysicsConstraintMix",
+          "PhysicsConstraintWind",
+          "Sequence"
+        ],
+        "timelineCount": 44,
+        "bones": [
+          "masterControl",
+          "leg1IKTarget",
+          "leg1IKTarget2",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "shoulder1Control",
+          "arm1Control1",
+          "arm1Control2",
+          "hand1Control1",
+          "skirt1Control1"
+        ],
+        "slots": [
+          "fireBase_01"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "masterControl",
+            "keys": 7,
+            "first": 0,
+            "last": 1.26667,
+            "sample": [
+              0,
+              0.23333,
+              0.46667,
+              0.66667,
+              0.86667,
+              0.93333,
+              1.26667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "masterControl",
+            "keys": 7,
+            "first": 0,
+            "last": 1.26667,
+            "sample": [
+              0,
+              0.23333,
+              0.46667,
+              0.66667,
+              0.86667,
+              0.93333,
+              1.26667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "shoulder2Control",
+            "keys": 6,
+            "first": 0,
+            "last": 1.73333,
+            "sample": [
+              0,
+              0.26667,
+              0.53333,
+              0.93333,
+              1.33333,
+              1.73333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 3,
+        "channels": [
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 37,
+        "bones": [
+          "masterControl",
+          "bodyControl1",
+          "bodyControl2",
+          "neckControl",
+          "headControl",
+          "shoulder2Control",
+          "arm2Control1",
+          "arm2Control2",
+          "hand2Control1",
+          "hand2Control2",
+          "hand2Control3",
+          "hand2Control4",
+          "thumb2Control1",
+          "thumb2Control2",
+          "thumb2Control3",
+          "shoulder1Control"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "masterControl",
+            "keys": 4,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.93333,
+              2.53333,
+              3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "masterControl",
+            "keys": 4,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.86667,
+              2.46667,
+              3
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "neckControl",
+            "keys": 4,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.6,
+              2.2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "titan/underworld-2/character.skel",
+    "sourceUrl": "https://titan.live.engine.io/underworld-2/v9/assets/default/common/spine/character.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

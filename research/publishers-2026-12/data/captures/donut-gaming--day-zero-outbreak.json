@@ -1,0 +1,94 @@
+{
+  "key": "donut-gaming/day-zero-outbreak",
+  "build": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/donut-gaming/day-zero-outbreak",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 3.56,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 17.36,
+      "words": "DAY ZEROIZ CK.TO CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 32.08,
+      "words": ""
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 46.91,
+      "words": "\"Y mowr—uIOM1 10 $1,000.00 $1.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 57.61,
+      "words": "\"Y mowr—uIOM1 'SÄ 10 $1,000.00 ÆTSIZE $1.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 70.66,
+      "words": "\"Y mowr—uIOM1 $1,000.00 OUTB ÆTSIZE $1.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 82.53,
+      "words": "•i] 10 10 $999.00 $1.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 95.0,
+      "words": "O K ZIO 10 A I J 10 10 u 10 $999.00 ÆTSUE $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 107.47,
+      "words": "$999.00 Q 10 A 10 10 u $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 120.53,
+      "words": "OUTB O K MIO 10 A I 10 10 u $999.00 ÆTSIZE $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 75.5,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 30.34,
+      "action": "click",
+      "xy": [
+        479,
+        481
+      ]
+    },
+    {
+      "t": 45.19,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 70.12,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

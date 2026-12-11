@@ -1,0 +1,239 @@
+{
+  "versionUrl": "https://valkyrie.live.engine.io/waylanders-forge/v15/",
+  "assets": [
+    {
+      "url": "https://valkyrie.live.engine.io/waylanders-forge/v15/assets/spines/character/character.json",
+      "path": "valkyrie/waylanders-forge/character.json",
+      "sha256": "5403f612ec6f491aa23ea9c350f5d5ceebd89f92af8fb3e4c089007eea2f3c7f",
+      "bytes": 279861,
+      "occurrenceId": "occ_e9585d2349e05c5c4d759a3a93cb54c545078ed1edd526609ade56ba11622eb6"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 125,
+    "slots": 287,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 2.0151,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "timelineCount": 119,
+        "bones": [
+          "1_point",
+          "armor_torso3",
+          "armor_torso4",
+          "armor_leg2_copy",
+          "chr_armor_hummer",
+          "armor_finger3",
+          "armor_finger4",
+          "armor_finger7",
+          "armor_finger10",
+          "armor_finger5",
+          "armor_finger8",
+          "armor_finger11",
+          "armor_finger6",
+          "armor_finger9",
+          "armor_2_finger4",
+          "armor_2_finger5"
+        ],
+        "slots": [
+          "armor_hand_r",
+          "candle_1",
+          "candle_2",
+          "crack_camp",
+          "crack_forge",
+          "crack_miner",
+          "crack_vulcane",
+          "forge_closed_eyes_l",
+          "miner_closed_eyes_r",
+          "miner_halmet_light2",
+          "miner_halmet_light3",
+          "vulcano_hummer_add",
+          "vulcano_hummer_add2",
+          "vulcano_hummer_handle_add",
+          "vulcano_hummer_light_add",
+          "Mix"
+        ],
+        "events": [
+          {
+            "t": 0.7557,
+            "name": "win_sfx"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "miner_halmet_light2",
+            "keys": 11,
+            "first": 0,
+            "last": 2.0151,
+            "sample": [
+              0,
+              0.0756,
+              0.3526,
+              0.3778,
+              0.6549,
+              1.0076,
+              1.0831,
+              1.4106
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "miner_halmet_light3",
+            "keys": 11,
+            "first": 0,
+            "last": 2.0151,
+            "sample": [
+              0,
+              0.0756,
+              0.3526,
+              0.3778,
+              0.6549,
+              1.0076,
+              1.0831,
+              1.4106
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "armor_whisker_l",
+            "keys": 10,
+            "first": 0,
+            "last": 1.5113,
+            "sample": [
+              0,
+              0.4282,
+              0.7053,
+              0.806,
+              0.932,
+              1.0579,
+              1.2091,
+              1.335
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 2.0151,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "Sequence",
+          "Deform"
+        ],
+        "timelineCount": 98,
+        "bones": [
+          "1_point",
+          "armor_torso3",
+          "armor_torso4",
+          "armor_leg2_copy",
+          "chr_armor_hummer",
+          "armor_finger",
+          "armor_finger2",
+          "armor_finger3",
+          "armor_finger4",
+          "armor_finger7",
+          "armor_finger10",
+          "armor_finger5",
+          "armor_finger8",
+          "armor_finger11",
+          "armor_finger6",
+          "armor_finger9"
+        ],
+        "slots": [
+          "armor_closed_eyes_l",
+          "armor_closed_eyes_r",
+          "armor_hand_r",
+          "camp_closed_eyes_l",
+          "camp_closed_eyes_r",
+          "candle_1",
+          "candle_2",
+          "forge_closed_eyes_l",
+          "forge_closed_eyes_r",
+          "miner_closed_eyes_l",
+          "miner_closed_eyes_r",
+          "miner_halmet_light2",
+          "miner_halmet_light3",
+          "volcano_closed_eyes_l",
+          "volcano_closed_eyes_r",
+          "volcano_back_hair_l"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "miner_halmet_light2",
+            "keys": 11,
+            "first": 0,
+            "last": 2.0151,
+            "sample": [
+              0,
+              0.0756,
+              0.3526,
+              0.3778,
+              0.6549,
+              1.0076,
+              1.0831,
+              1.4106
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "miner_halmet_light3",
+            "keys": 11,
+            "first": 0,
+            "last": 2.0151,
+            "sample": [
+              0,
+              0.0756,
+              0.3526,
+              0.3778,
+              0.6549,
+              1.0076,
+              1.0831,
+              1.4106
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "armor_finger",
+            "keys": 8,
+            "first": 0,
+            "last": 1.2594,
+            "sample": [
+              0,
+              0.5038,
+              0.6297,
+              0.7557,
+              0.8816,
+              1.0076,
+              1.1335,
+              1.2594
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "valkyrie/waylanders-forge/character.json",
+    "sourceUrl": "https://valkyrie.live.engine.io/waylanders-forge/v15/assets/spines/character/character.json",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,134 @@
+{
+  "key": "twist/48-bank-basher-2",
+  "build": "https://twist.live.engine.io/48-bank-basher-2/v14/",
+  "source": "https://launcher.juiceplay.com/?engine=1&game=48-bank-basher-2&provider=twist",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 7.0,
+      "words": "tullSt GAMING"
+    },
+    {
+      "file": "opening.jpg",
+      "t": 39.97,
+      "words": "FP'C 20,000M MAY up to BASHQ IL. VEGA TIKE MYSON A mat Nb as wth Ngwr 290* 3 PUNCH UP MULTIPLIER Purxh naM up 200x PRESS ANYWHERE TO CONTINUE"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 43.53,
+      "words": "PYNCH UP PLmch dgM up 2001"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 45.91,
+      "words": ""
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 48.28,
+      "words": ""
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 50.66,
+      "words": ""
+    },
+    {
+      "file": "entry-5.jpg",
+      "t": 53.64,
+      "words": "OMO 11 VEGAS •VEGAS*I . 100 $1.00 BUY eoxus $20,000.00"
+    },
+    {
+      "file": "field.jpg",
+      "t": 55.44,
+      "words": "OMO 11 VEGAS 100 $1.00 BUY eoxus $20,000.00"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 58.38,
+      "words": "u VEGAS {VEGAS- $1.00 BALANCE $20,000.00"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 60.77,
+      "words": "omo BAWBASHER 11 VEGAS VEGAS;] aag $1.00 BONO BALANCE $19,999.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 64.33,
+      "words": "OMO BAWBASHER 11 VEGAS twist @NSHER BON SO-SO BALANCE $19,999.00 $1.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 68.47,
+      "words": "OMO BAWBASHER 11 VEGAS twist BWSHER J.- •VEGAS*' BON SO-SO BALANCE $19,999.00 $1.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 72.62,
+      "words": "OMI BANCBASHER VEGAS twist *VEGAS\" SO-SO BALANCE $19,999.00 $1.00"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 60.25,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 41.8,
+      "action": "click",
+      "xy": [
+        574,
+        521
+      ]
+    },
+    {
+      "t": 44.2,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 46.55,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 48.94,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 51.89,
+      "action": "click",
+      "xy": [
+        440,
+        275
+      ]
+    },
+    {
+      "t": 57.81,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

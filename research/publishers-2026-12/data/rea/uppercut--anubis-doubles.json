@@ -1,0 +1,134 @@
+{
+  "versionUrl": "https://uppercut.live.engine.io/anubis-doubles/v2/",
+  "assets": [
+    {
+      "url": "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_background.skel",
+      "path": "uppercut/anubis-doubles/ad_background.skel",
+      "sha256": "463d34fac0f8999eddb9c6e3e6cf85520e92e63e8b4a88a131a9bbe9ff28511a",
+      "bytes": 806,
+      "occurrenceId": "occ_ea321ab82151c69db63d97ee68b30e8630b01175715ec9ba087f0e6274c2b8a2"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 1,
+    "slots": 6,
+    "clips": [
+      {
+        "name": "bonus_torch",
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Sequence"
+        ],
+        "timelineCount": 7,
+        "bones": [],
+        "slots": [
+          "bonus_bg",
+          "bonus_bg_left",
+          "bonus_bg_right",
+          "torch_fire_00000",
+          "torch_fire_00001"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Sequence",
+            "target": "torch_fire_00000",
+            "keys": 2,
+            "first": 0,
+            "last": 0.63333,
+            "sample": [
+              0,
+              0.63333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus",
+        "seconds": 0.36667,
+        "channels": [
+          "RGBA"
+        ],
+        "timelineCount": 5,
+        "bones": [],
+        "slots": [
+          "bonus_bg",
+          "bonus_bg_left",
+          "bonus_bg_right",
+          "torch_fire_00000",
+          "torch_fire_00001"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg",
+            "keys": 2,
+            "first": 0,
+            "last": 0.36667,
+            "sample": [
+              0,
+              0.36667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg_left",
+            "keys": 2,
+            "first": 0,
+            "last": 0.36667,
+            "sample": [
+              0,
+              0.36667
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "bonus_bg_right",
+            "keys": 2,
+            "first": 0,
+            "last": 0.36667,
+            "sample": [
+              0,
+              0.36667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bonus_eyes",
+        "seconds": 0,
+        "channels": [
+          "RGBA"
+        ],
+        "timelineCount": 2,
+        "bones": [],
+        "slots": [
+          "base_bg",
+          "bonus_bg"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "idle",
+        "seconds": 0,
+        "channels": [],
+        "timelineCount": 0,
+        "bones": [],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "uppercut/anubis-doubles/ad_background.skel",
+    "sourceUrl": "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_background.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

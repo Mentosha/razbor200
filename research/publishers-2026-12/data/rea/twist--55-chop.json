@@ -1,0 +1,792 @@
+{
+  "versionUrl": "https://twist.live.engine.io/55-chop/v11/",
+  "assets": [
+    {
+      "url": "https://twist.live.engine.io/55-chop/v11/assets/spines/bigWins/big_wins.json",
+      "path": "twist/55-chop/big_wins.json",
+      "sha256": "d6ea3897bd5f7e6b9cdb59056b42c2a433b3c850f6bfdecb21898d7c28a75ada",
+      "bytes": 190413,
+      "occurrenceId": "occ_2bf3223440cfa23051523173cf0421cbc8c58241336c0e2aa6bb7ad06353c528"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 109,
+    "slots": 57,
+    "clips": [
+      {
+        "name": "d_max_only_intro",
+        "seconds": 0.66667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintInertia",
+          "DrawOrder",
+          "Event"
+        ],
+        "timelineCount": 92,
+        "bones": [
+          "a_bw",
+          "backing",
+          "b_mw",
+          "confetti",
+          "counter_scale",
+          "c_ew",
+          "d_max_glow"
+        ],
+        "slots": [
+          "backing",
+          "confetti",
+          "confetti2",
+          "confetti3",
+          "confetti4",
+          "confetti5",
+          "confetti6",
+          "confetti7",
+          "confetti8",
+          "confetti9",
+          "confetti10",
+          "confetti11",
+          "confetti12",
+          "confetti13",
+          "confetti14",
+          "confetti15"
+        ],
+        "events": [
+          {
+            "t": 0.16667,
+            "name": "bw_switch"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "a_bw",
+            "keys": 4,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.1,
+              0.26667,
+              0.66667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "b_mw",
+            "keys": 4,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.1,
+              0.26667,
+              0.66667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "c_ew",
+            "keys": 4,
+            "first": 0,
+            "last": 0.66667,
+            "sample": [
+              0,
+              0.1,
+              0.26667,
+              0.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "d_max_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintInertia",
+          "DrawOrder",
+          "Event"
+        ],
+        "timelineCount": 83,
+        "bones": [
+          "a_bw",
+          "backing",
+          "bws_bg",
+          "b_mw",
+          "confetti",
+          "counter_scale",
+          "c_ew",
+          "slot_bw_header"
+        ],
+        "slots": [
+          "backing",
+          "confetti",
+          "confetti2",
+          "confetti3",
+          "confetti4",
+          "confetti5",
+          "confetti6",
+          "confetti7",
+          "confetti8",
+          "confetti9",
+          "confetti10",
+          "confetti11",
+          "confetti12",
+          "confetti13",
+          "confetti14",
+          "confetti15"
+        ],
+        "events": [
+          {
+            "t": 0.5,
+            "name": "bw_switch"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "c_ew",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3,
+              0.33333,
+              0.6,
+              1
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "r_blood_drips",
+            "keys": 4,
+            "first": 0.06667,
+            "last": 0.6,
+            "sample": [
+              0.06667,
+              0.3,
+              0.33333,
+              0.6
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "r_brows",
+            "keys": 4,
+            "first": 0.06667,
+            "last": 0.6,
+            "sample": [
+              0.06667,
+              0.3,
+              0.33333,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b_mega_intro",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Event"
+        ],
+        "timelineCount": 35,
+        "bones": [
+          "a_bw",
+          "backing",
+          "bws_bg",
+          "b_mw",
+          "counter_scale",
+          "slot_bw_header"
+        ],
+        "slots": [
+          "backing",
+          "l_blood_mouth",
+          "l_brows",
+          "l_eye_l",
+          "l_eye_r",
+          "l_hair",
+          "l_hair_back",
+          "l_head",
+          "m_blood_drips",
+          "m_brows",
+          "m_earring",
+          "m_hair_back_02",
+          "m_hair_back_03",
+          "m_head"
+        ],
+        "events": [
+          {
+            "t": 0.5,
+            "name": "bw_switch"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "backing",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_bg",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "slot_bw_header",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "c_epic_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Event"
+        ],
+        "timelineCount": 32,
+        "bones": [
+          "backing",
+          "bws_bg",
+          "b_mw",
+          "counter_scale",
+          "c_ew",
+          "slot_bw_header"
+        ],
+        "slots": [
+          "backing",
+          "m_blood_drips",
+          "m_brows",
+          "m_earring",
+          "m_hair_back_02",
+          "m_hair_back_03",
+          "m_head",
+          "r_blood_drips",
+          "r_brows",
+          "r_hair_ponytail",
+          "r_hair_rolls",
+          "r_head",
+          "r_nose_blood"
+        ],
+        "events": [
+          {
+            "t": 0.5,
+            "name": "bw_switch"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "backing",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_bg",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "slot_bw_header",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "f_bigwins_outro",
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "RGB",
+          "Scale"
+        ],
+        "timelineCount": 58,
+        "bones": [
+          "bws_master"
+        ],
+        "slots": [
+          "backing",
+          "confetti",
+          "confetti2",
+          "confetti3",
+          "confetti4",
+          "confetti5",
+          "confetti6",
+          "confetti7",
+          "confetti8",
+          "confetti9",
+          "confetti10",
+          "confetti11",
+          "confetti12",
+          "confetti13",
+          "confetti14",
+          "confetti15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bws_master",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.23333,
+              0.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "backing",
+            "keys": 2,
+            "first": 0.33333,
+            "last": 0.5,
+            "sample": [
+              0.33333,
+              0.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "confetti",
+            "keys": 2,
+            "first": 0.33333,
+            "last": 0.5,
+            "sample": [
+              0.33333,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "a_big_intro",
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Translate",
+          "Scale",
+          "Deform"
+        ],
+        "timelineCount": 22,
+        "bones": [
+          "a_bw",
+          "backing",
+          "bws_bg",
+          "paper_phys"
+        ],
+        "slots": [
+          "backing",
+          "l_blood_mouth",
+          "l_brows",
+          "l_eye_l",
+          "l_eye_r",
+          "l_hair",
+          "l_hair_back",
+          "l_head",
+          "slot_bw_header"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "backing",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.23333,
+              0.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_bg",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.23333,
+              0.5
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "backing",
+            "keys": 2,
+            "first": 0,
+            "last": 0.13333,
+            "sample": [
+              0,
+              0.13333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "f_bigwins_loop",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 8,
+        "bones": [
+          "backing",
+          "bws_bg",
+          "bws_fg",
+          "slot_bigwincounter",
+          "slot_bw_header"
+        ],
+        "slots": [
+          "slot_bigwincounter",
+          "slot_bw_header"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateX",
+            "target": "bws_fg",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.23333,
+              0.5,
+              0.76667,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "backing",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.5,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_bg",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "confetti_slider",
+        "seconds": 1.00221,
+        "channels": [
+          "Rotate",
+          "Translate",
+          "Shear"
+        ],
+        "timelineCount": 96,
+        "bones": [
+          "confetti2",
+          "confetti3",
+          "confetti4",
+          "confetti5",
+          "confetti6",
+          "confetti7",
+          "confetti8",
+          "confetti9",
+          "confetti10",
+          "confetti11",
+          "confetti12",
+          "confetti13",
+          "confetti14",
+          "confetti15",
+          "confetti16",
+          "confetti17"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "confetti3",
+            "keys": 5,
+            "first": 0,
+            "last": 1.00221,
+            "sample": [
+              0,
+              0.09779,
+              0.1,
+              0.6,
+              1.00221
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "confetti3",
+            "keys": 5,
+            "first": 0,
+            "last": 1.00221,
+            "sample": [
+              0,
+              0.09779,
+              0.1,
+              0.6,
+              1.00221
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "confetti4",
+            "keys": 5,
+            "first": 0,
+            "last": 1.00221,
+            "sample": [
+              0,
+              0.03112,
+              0.03333,
+              0.53333,
+              1.00221
+            ]
+          }
+        ]
+      },
+      {
+        "name": "d_max_idle",
+        "seconds": 3,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 67,
+        "bones": [
+          "a_bw",
+          "backing",
+          "bws_bg",
+          "b_mw",
+          "confetti",
+          "counter_scale",
+          "c_ew",
+          "slot_bw_header"
+        ],
+        "slots": [
+          "backing",
+          "confetti",
+          "confetti2",
+          "confetti3",
+          "confetti4",
+          "confetti5",
+          "confetti6",
+          "confetti7",
+          "confetti8",
+          "confetti9",
+          "confetti10",
+          "confetti11",
+          "confetti12",
+          "confetti13",
+          "confetti14",
+          "confetti15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "d_max_glow",
+            "keys": 7,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.5,
+              1,
+              1.5,
+              2,
+              2.5,
+              3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "confetti",
+            "keys": 2,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "a_big_idle",
+        "seconds": 0,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 10,
+        "bones": [
+          "a_bw"
+        ],
+        "slots": [
+          "backing",
+          "l_blood_mouth",
+          "l_brows",
+          "l_eye_l",
+          "l_eye_r",
+          "l_hair",
+          "l_hair_back",
+          "l_head"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "b_mega_idle",
+        "seconds": 0,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 9,
+        "bones": [
+          "b_mw",
+          "counter_scale"
+        ],
+        "slots": [
+          "backing",
+          "m_blood_drips",
+          "m_brows",
+          "m_earring",
+          "m_hair_back_02",
+          "m_hair_back_03",
+          "m_head"
+        ],
+        "events": [],
+        "tracks": []
+      },
+      {
+        "name": "c_epic_idle",
+        "seconds": 0,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 9,
+        "bones": [
+          "counter_scale",
+          "c_ew"
+        ],
+        "slots": [
+          "backing",
+          "r_blood_drips",
+          "r_brows",
+          "r_hair_ponytail",
+          "r_hair_rolls",
+          "r_head",
+          "r_nose_blood"
+        ],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "twist/55-chop/big_wins.json",
+    "sourceUrl": "https://twist.live.engine.io/55-chop/v11/assets/spines/bigWins/big_wins.json",
+    "clipCount": 12,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

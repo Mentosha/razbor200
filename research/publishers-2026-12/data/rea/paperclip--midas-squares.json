@@ -1,0 +1,352 @@
+{
+  "versionUrl": "https://paperclip.live.engine.io/midas-squares/v4/",
+  "assets": [
+    {
+      "url": "https://paperclip.live.engine.io/midas-squares/v4/assets/ms_character.skel",
+      "path": "paperclip/midas-squares/ms_character.skel",
+      "sha256": "580b71ea1eb57bd68b800f9e2c9607471b31c1f825903245ab5085c0fe5f46d9",
+      "bytes": 268232,
+      "occurrenceId": "occ_5e1c5b64ae09349feaf43d6b90d97324236814885ecdaf26ca318efdf2c68a6e"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 217,
+    "slots": 138,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 8.1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "TranslateX",
+          "TranslateY",
+          "TransformConstraint",
+          "Sequence",
+          "Event"
+        ],
+        "timelineCount": 176,
+        "bones": [
+          "character_apple",
+          "character_apple14",
+          "character_body",
+          "character_body2",
+          "character_body3",
+          "character_body4",
+          "character_body5",
+          "character_body9",
+          "character_body10",
+          "character_body21",
+          "character_body23",
+          "character_body26",
+          "character_body27",
+          "character_body29",
+          "character_body30",
+          "character_b_arm"
+        ],
+        "slots": [
+          "character_apple",
+          "character_apple2",
+          "character_b_eyes_close",
+          "character_f_eyes_close",
+          "character_mouth_2",
+          "flare_1",
+          "flare_2",
+          "flare_3",
+          "flare_4",
+          "flare_5",
+          "flare_6",
+          "flare_7",
+          "flare_8",
+          "flare_9",
+          "radial",
+          "radial2"
+        ],
+        "events": [
+          {
+            "t": 3.06667,
+            "name": "transition_trigger"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "character_f_eyes_close2",
+            "keys": 23,
+            "first": 0,
+            "last": 8.1,
+            "sample": [
+              0,
+              0.13333,
+              0.2,
+              0.26667,
+              0.4,
+              0.63333,
+              0.76667,
+              0.9
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "character_head",
+            "keys": 23,
+            "first": 0,
+            "last": 8.1,
+            "sample": [
+              0,
+              0.4,
+              0.66667,
+              0.73333,
+              1.36667,
+              1.8,
+              2.16667,
+              2.43333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "character_head10",
+            "keys": 23,
+            "first": 0,
+            "last": 8.1,
+            "sample": [
+              0,
+              0.13333,
+              0.2,
+              0.26667,
+              0.4,
+              0.63333,
+              0.76667,
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "name": "upgrade",
+        "seconds": 3,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Translate",
+          "Scale",
+          "TransformConstraint",
+          "Sequence"
+        ],
+        "timelineCount": 212,
+        "bones": [
+          "character_apple",
+          "character_body",
+          "character_body2",
+          "character_body3",
+          "character_body4",
+          "character_body5",
+          "character_body9",
+          "character_body10",
+          "character_body21",
+          "character_body23",
+          "character_body26",
+          "character_body27",
+          "character_b_arm",
+          "character_b_arm2",
+          "character_b_cloak_2",
+          "character_b_finger_1_1"
+        ],
+        "slots": [
+          "character_b_eyes_close",
+          "character_f_eyes_close",
+          "flare_1",
+          "flare_2",
+          "flare_3",
+          "flare_4",
+          "flare_5",
+          "flare_6",
+          "flare_8",
+          "flare_9",
+          "hit_toon_1",
+          "hit_toon_2",
+          "impact_snap_1",
+          "radial",
+          "radial2",
+          "radial3"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "character_head",
+            "keys": 14,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.23333,
+              0.56667,
+              0.73333,
+              0.86667,
+              1.1,
+              1.16667,
+              1.26667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "character_body26",
+            "keys": 12,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.16667,
+              0.5,
+              0.66667,
+              0.8,
+              1.03333,
+              1.46667,
+              1.7
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "character_body27",
+            "keys": 12,
+            "first": 0,
+            "last": 3,
+            "sample": [
+              0,
+              0.16667,
+              0.5,
+              0.66667,
+              0.8,
+              1.03333,
+              1.46667,
+              1.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 13.7,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 148,
+        "bones": [
+          "character_body",
+          "character_body2",
+          "character_body3",
+          "character_body4",
+          "character_body5",
+          "character_body9",
+          "character_body10",
+          "character_body21",
+          "character_body23",
+          "character_body26",
+          "character_body27",
+          "character_b_arm",
+          "character_b_arm2",
+          "character_b_cloak_2",
+          "character_b_cloak_3",
+          "character_b_cloak_4"
+        ],
+        "slots": [
+          "character_b_eyes_close",
+          "character_f_eyes_close",
+          "character_mouth_2",
+          "flare_1",
+          "flare_2",
+          "flare_3",
+          "flare_4",
+          "flare_5",
+          "flare_6",
+          "flare_7",
+          "flare_8",
+          "flare_9",
+          "radial",
+          "radial2",
+          "radial3",
+          "radial4"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "radial",
+            "keys": 29,
+            "first": 0,
+            "last": 13.7,
+            "sample": [
+              0,
+              0.5,
+              0.96667,
+              1.46667,
+              1.96667,
+              2.46667,
+              2.93333,
+              3.43333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "radial2",
+            "keys": 29,
+            "first": 0,
+            "last": 13.7,
+            "sample": [
+              0,
+              0.5,
+              0.96667,
+              1.46667,
+              1.96667,
+              2.46667,
+              2.93333,
+              3.43333
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "radial3",
+            "keys": 29,
+            "first": 0,
+            "last": 13.7,
+            "sample": [
+              0,
+              0.5,
+              0.96667,
+              1.46667,
+              1.96667,
+              2.46667,
+              2.93333,
+              3.43333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "paperclip/midas-squares/ms_character.skel",
+    "sourceUrl": "https://paperclip.live.engine.io/midas-squares/v4/assets/ms_character.skel",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

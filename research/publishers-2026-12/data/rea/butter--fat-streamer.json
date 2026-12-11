@@ -1,0 +1,96 @@
+{
+  "versionUrl": "https://butter.live.engine.io/fat-streamer/v17/",
+  "assets": [
+    {
+      "url": "https://butter.live.engine.io/fat-streamer/v17/assets/butter/butter_logo_default.json",
+      "path": "butter/fat-streamer/butter_logo_default.json",
+      "sha256": "1334e7c5b783259d8a7d0bff812317f120e76bbf3edbd812321ab1141d19ffb8",
+      "bytes": 13803,
+      "occurrenceId": "occ_01eb4232314fda572293e51abff573d26b016f19b8ce8588e41f5b536c52ac99"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 27,
+    "slots": 10,
+    "clips": [
+      {
+        "name": "animation",
+        "seconds": 1.5,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Translate",
+          "PhysicsConstraintMix",
+          "DrawOrder"
+        ],
+        "timelineCount": 16,
+        "bones": [
+          "b",
+          "u",
+          "t1",
+          "r",
+          "t2",
+          "e",
+          "Bbutter",
+          "liq",
+          "slots"
+        ],
+        "slots": [
+          "Bbutter",
+          "liq"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "liq",
+            "keys": 5,
+            "first": 0,
+            "last": 1.5,
+            "sample": [
+              0,
+              0.4,
+              0.6667,
+              1,
+              1.5
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "Bbutter",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.6,
+              0.8333,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "Bbutter",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.7,
+              0.8333,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "butter/fat-streamer/butter_logo_default.json",
+    "sourceUrl": "https://butter.live.engine.io/fat-streamer/v17/assets/butter/butter_logo_default.json",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

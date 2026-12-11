@@ -1,0 +1,54 @@
+{
+  "versionUrl": "https://degen-lab.live.engine.io/bone-lich/v4/",
+  "assets": [
+    {
+      "url": "https://degen-lab.live.engine.io/bone-lich/v4/",
+      "path": "degen-lab/bone-lich/index.html",
+      "sha256": "4c8fd57e9c31333790a6051e9109f8edf3a0f72d6ae44cfa7cac0df573e14eac",
+      "bytes": 1969334,
+      "coverage": "complete",
+      "occurrenceId": "occ_32dec925590a23fe9093ddb447abe8b3466f2a7ce2a1697f153a789e981bfd3d"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [
+    {
+      "path": "degen-lab/bone-lich/index.html",
+      "literalAssetPaths": [
+        "../../assets/sprites/slotintro/introslot.json",
+        "../../assets/audio/sound/sounds.json"
+      ],
+      "literalAnimationCalls": [
+        {
+          "call": "setAnimation",
+          "clip": "intro",
+          "loop": false,
+          "byteOffset": 1581361
+        },
+        {
+          "call": "setAnimation",
+          "clip": "outro",
+          "loop": false,
+          "byteOffset": 1581716
+        }
+      ]
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "У круглого индикатора две независимые дорожки. В момент инициализации level_fill получает timeScale=0, а level_loop запускается циклически. Это позволяет сохранить отметку заполнения и оставить индикатор в движении. Колесо ставит intro, затем в очередь spin_ для выбранного сегмента. При старте вращения отправляется звуковая команда sfx_wheel, после завершения появляется outro на другой дорожке.",
+  "codeEvidence": [
+    {
+      "assetPath": "degen-lab/bone-lich/index.html",
+      "byteStart": 1563392,
+      "byteEndExclusive": 1563419,
+      "literal": "setAnimation(r,\"level_fill\""
+    },
+    {
+      "assetPath": "degen-lab/bone-lich/index.html",
+      "byteStart": 1581476,
+      "byteEndExclusive": 1581509,
+      "literal": "addAnimation(0,`spin_${e.segment}"
+    }
+  ]
+}

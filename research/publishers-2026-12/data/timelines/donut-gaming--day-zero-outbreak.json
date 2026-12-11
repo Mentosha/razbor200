@@ -1,0 +1,395 @@
+[
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/b3_symbol_fs/b3_symbol_fs.skel",
+    "sha256": "bc04bc799c6e4ad04f0d39c96838c0b45830f73f0a3c2d27442dafa2c27f96a8",
+    "version": "4.2.43",
+    "spine_bones": 22,
+    "clip_duration_s": {
+      "activate": 1,
+      "fall": 0.5,
+      "idle": 3.2
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/background/background.skel",
+    "sha256": "e0d200d6388465a62a33ed257cccf403326a956ad7490a317bdba2a4abaeb0a9",
+    "version": "4.2.43",
+    "spine_bones": 47,
+    "clip_duration_s": {
+      "b3_idle": 6,
+      "b3_transition_bg": 1,
+      "bg_idle": 6,
+      "bg_transition_b": 1,
+      "bg_transition_b3": 1,
+      "b_idle": 6,
+      "b_transition_bg": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/background_overlay/background_overlay.skel",
+    "sha256": "4d8c0adf6ee7e1b01f12610e8ca6d35ba2c893111f520b1a4d6e7fb5456d7648",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "b3_start": 1,
+      "start": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x4_paylines/lc_5x4_payline.skel",
+    "sha256": "e98334012e5f5bbff3e4cd68238b6886203fa961ebf08aa6f9168b766bd76f56",
+    "version": "4.2.37",
+    "spine_bones": 19,
+    "clip_duration_s": {
+      "activate": 0.86667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x5_bait/lc_5x5_bait.skel",
+    "sha256": "767750ed2aa534026eccd7c60fc1bf79982087a75d3e4f2732fb2851d686a311",
+    "version": "4.2.43",
+    "spine_bones": 2,
+    "clip_duration_s": {
+      "appear": 0.66667,
+      "b3_appear": 0.66667,
+      "b3_disappear": 0.66667,
+      "b3_idle": 0.66667,
+      "disappear": 0.66667,
+      "idle": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x5_board_border/lc_5x5_board_border.skel",
+    "sha256": "68c5522b5375c86e60583a7a82e0f37ba49c147dc84b609918a8b4205b399a5b",
+    "version": "4.2.43",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "bg_idle": 0.33333,
+      "b_idle": 0.33333,
+      "b3_idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x5_board_container/lc_5x5_board_container.skel",
+    "sha256": "36bb2cad341ff3791af8cf155f806b05cb63d708d978775a11fb13042c5ed4c2",
+    "version": "4.2.43",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "bg_idle": 0.33333,
+      "b_idle": 0.33333,
+      "b3_idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_symbol_f1/lc_5x6_wa_symbol_f1.skel",
+    "sha256": "7e5d7b4604bd858927238ee0956fd1e0908996a67334dc1cfd04c2c0cae21cfb",
+    "version": "4.2.43",
+    "spine_bones": 13,
+    "clip_duration_s": {
+      "2_activate": 0.6673,
+      "2_appear": 0.66667,
+      "2_fall": 0.5,
+      "2_idle": 1.33333,
+      "2_on": 0.66667,
+      "3_activate": 0.6673,
+      "3_appear": 0.66667,
+      "3_fall": 0.5,
+      "3_idle": 1.33333,
+      "3_on": 0.66667,
+      "5_activate": 0.6673,
+      "5_appear": 0.66667,
+      "5_fall": 0.5,
+      "5_idle": 1.33333,
+      "5_on": 0.66667,
+      "8_activate": 0.6673,
+      "8_appear": 0.66667,
+      "8_fall": 0.5,
+      "8_idle": 1.33333,
+      "8_on": 0.66667,
+      "10_activate": 0.6673,
+      "10_appear": 0.66667,
+      "10_fall": 0.5,
+      "10_idle": 1.33333,
+      "10_on": 0.66667,
+      "12_activate": 0.6673,
+      "12_appear": 0.66667,
+      "12_fall": 0.5,
+      "12_idle": 1.33333,
+      "12_on": 0.66667,
+      "25_activate": 0.6673,
+      "25_appear": 0.66667,
+      "25_fall": 0.5,
+      "25_idle": 1.33333,
+      "25_on": 0.66667,
+      "50_activate": 0.6673,
+      "50_appear": 0.66667,
+      "50_fall": 0.5,
+      "50_idle": 1.33333,
+      "50_on": 0.66667,
+      "activate": 0.6673,
+      "appear": 0.66667,
+      "fall": 0.5,
+      "Idle": 1.33333,
+      "on": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_symbol_f2/lc_5x6_wa_symbol_f2.skel",
+    "sha256": "a537122968c7ff577ea78c701ed0a0e96f6d13f9b8d6f44f9d12f6c730f77506",
+    "version": "4.2.43",
+    "spine_bones": 13,
+    "clip_duration_s": {
+      "2_activate": 0.6673,
+      "2_appear": 0.66667,
+      "2_fall": 0.5,
+      "2_idle": 1.33333,
+      "2_on": 0.66667,
+      "3_activate": 0.6673,
+      "3_appear": 0.66667,
+      "3_fall": 0.5,
+      "3_idle": 1.33333,
+      "3_on": 0.66667,
+      "5_activate": 0.6673,
+      "5_appear": 0.66667,
+      "5_fall": 0.5,
+      "5_idle": 1.33333,
+      "5_on": 0.66667,
+      "8_activate": 0.6673,
+      "8_appear": 0.66667,
+      "8_fall": 0.5,
+      "8_idle": 1.33333,
+      "8_on": 0.66667,
+      "10_activate": 0.6673,
+      "10_appear": 0.66667,
+      "10_fall": 0.5,
+      "10_idle": 1.33333,
+      "10_on": 0.66667,
+      "20_activate": 0.6673,
+      "20_appear": 0.66667,
+      "20_fall": 0.5,
+      "20_idle": 1.33333,
+      "20_on": 0.66667,
+      "activate": 0.6673,
+      "appear": 0.66667,
+      "fall": 0.5,
+      "Idle": 1.33333,
+      "on": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_symbol_f3/lc_5x6_wa_symbol_f3.skel",
+    "sha256": "b0143410d2ee42fe783789352a06c1af83cced1110119f2e2bf3ae3d38af8960",
+    "version": "4.2.43",
+    "spine_bones": 13,
+    "clip_duration_s": {
+      "activate": 0.6673,
+      "appear": 0.66667,
+      "fall": 0.5,
+      "Idle": 1.33333,
+      "on": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_wm_wet_rwa_symbol_f4/lc_5x6_wa_wm_wet_rwa_symbol_f4.skel",
+    "sha256": "f91dbe5cbe05bbb1c511859a11f06292a29a9526064fc3e66d3a48fcff67b024",
+    "version": "4.2.43",
+    "spine_bones": 10,
+    "clip_duration_s": {
+      "activate": 0.66667,
+      "activate2": 0.83333,
+      "fall": 0.5,
+      "idle": 1.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_wm_wet_symbol_f3/lc_5x6_wa_wm_wet_symbol_f3.skel",
+    "sha256": "021cb231bff0e734262db17843bf1b56784714c7773b2bf85e5d26b1fa151e3f",
+    "version": "4.2.43",
+    "spine_bones": 53,
+    "clip_duration_s": {
+      "1_appear": 0.66667,
+      "1_fall": 0.5,
+      "1_idle": 0.5,
+      "1_on": 0.66734,
+      "1_upgrade2": 0.66667,
+      "1_upgrade3": 0.66734,
+      "1_upgrade4": 0.66667,
+      "1_upgrade5": 0.66667,
+      "2_idle": 0.33333,
+      "2_on": 0.66667,
+      "2_reset": 0.66667,
+      "2_upgrade3": 0.66667,
+      "2_upgrade4": 0.66667,
+      "2_upgrade5": 0.66667,
+      "3_idle": 0.33333,
+      "3_on": 0.66734,
+      "3_reset": 0.65992,
+      "3_upgrade4": 0.66667,
+      "3_upgrade5": 0.66667,
+      "4_idle": 0.33333,
+      "4_on": 0.66667,
+      "4_reset": 0.66667,
+      "4_upgrade5": 0.66667,
+      "5_idle": 0.33333,
+      "5_on": 0.66667,
+      "5_reset": 0.6
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_5x6_wa_wm_wet_symbol_f3_2/lc_5x6_wa_wm_wet_symbol_f3_2.skel",
+    "sha256": "4f95224ef5063ed8bddc67443a14eac306b77bb995e3be305f6aa303edf3d8fb",
+    "version": "4.2.43",
+    "spine_bones": 53,
+    "clip_duration_s": {
+      "1_appear": 0.66667,
+      "1_fall": 0.5,
+      "1_idle": 0.5,
+      "1_on": 0.66734,
+      "1_upgrade2": 0.66667,
+      "1_upgrade3": 0.66734,
+      "1_upgrade4": 0.66667,
+      "1_upgrade5": 0.66667,
+      "2_idle": 0.33333,
+      "2_on": 0.66667,
+      "2_reset": 0.66667,
+      "2_upgrade3": 0.66667,
+      "2_upgrade4": 0.66667,
+      "2_upgrade5": 0.66667,
+      "3_idle": 0.33333,
+      "3_on": 0.66734,
+      "3_reset": 0.65992,
+      "3_upgrade4": 0.66667,
+      "3_upgrade5": 0.66667,
+      "4_idle": 0.33333,
+      "4_on": 0.66667,
+      "4_reset": 0.66667,
+      "4_upgrade5": 0.66667,
+      "5_idle": 0.33333,
+      "5_on": 0.66667,
+      "5_reset": 0.6
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/lc_symbol/lc_symbol.skel",
+    "sha256": "c41426ffd6087a42f6e4cfb141ba77f9e260ee619b5b8e14b96b5aa8ff636794",
+    "version": "4.2.43",
+    "spine_bones": 234,
+    "clip_duration_s": {
+      "h1_fall": 0.5,
+      "h1_idle": 0.33333,
+      "h1_on": 0.66667,
+      "h2_fall": 0.5,
+      "h2_idle": 0.33333,
+      "h2_on": 0.66667,
+      "h3_fall": 0.5,
+      "h3_idle": 0.33333,
+      "h3_on": 0.66667,
+      "h4_fall": 0.5,
+      "h4_idle": 0.33333,
+      "h4_on": 0.66667,
+      "l1_idle": 0.33333,
+      "l1_on": 0.66667,
+      "l2_idle": 0.33333,
+      "l2_on": 0.66667,
+      "l3_idle": 0.33333,
+      "l3_on": 0.66667,
+      "l4_idle": 0.33333,
+      "l4_on": 0.66667,
+      "l5_idle": 0.33333,
+      "l5_on": 0.66667
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/logo/logo.skel",
+    "sha256": "4dbdb121081b02a7fe5d59e31ac899229b7913039eb03ce3640e40538fae8253",
+    "version": "4.2.43",
+    "spine_bones": 20,
+    "clip_duration_s": {
+      "activate": 1,
+      "idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/random_symbol/random_symbol.skel",
+    "sha256": "95003d63dcaf8cdb2196b03d31459eaf858c9974dd3c515eacdaebbfacac90bf",
+    "version": "4.2.43",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/reel_overlay/reel_overlay.skel",
+    "sha256": "22542128b5721070bdd1b920390acc179a6bda7c17c72824d3601abb3e128d5c",
+    "version": "4.2.43",
+    "spine_bones": 27,
+    "clip_duration_s": {
+      "start": 0.5991
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/symbol_fs/symbol_fs.skel",
+    "sha256": "91c753f0c76c7476dbd971414f606867f4ce5228b587ca851206d45a41dea6a5",
+    "version": "4.2.43",
+    "spine_bones": 22,
+    "clip_duration_s": {
+      "activate": 0.66667,
+      "fall": 0.5,
+      "idle": 0.33333
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/transition/transition.skel",
+    "sha256": "e845f852a85679459ea23dac747dcf86b9445fb7fdc35e86b7cd6aeb4cde3c81",
+    "version": "4.2.43",
+    "spine_bones": 29,
+    "clip_duration_s": {
+      "b1_appear": 1.3,
+      "b1_disappear": 0.6,
+      "b1_idle": 2,
+      "b2_appear": 1.3,
+      "b2_disappear": 0.6,
+      "b2_idle": 2,
+      "b3_appear": 1.3,
+      "b3_disappear": 0.6,
+      "b3_idle": 2,
+      "t1_appear": 1.5,
+      "t1_disappear": 0.6,
+      "t1_idle": 2,
+      "t2_appear": 1.5,
+      "t2_disappear": 0.6,
+      "t2_idle": 2,
+      "t3_appear": 1.5,
+      "t3_disappear": 0.6,
+      "t3_idle": 2
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/transition_fx/transition_fx.skel",
+    "sha256": "8519d611f181ee9c38d4dfaa11227f18592eae2d76c4fd9d095b5779add61123",
+    "version": "4.2.43",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "b1_start": 1,
+      "b2_start": 1,
+      "b3_start": 1
+    }
+  },
+  {
+    "source": "https://donut-gaming.live.engine.io/day-zero-outbreak/v8/assets/components/win/win.skel",
+    "sha256": "9700664502443804d6c478c9f19feceff18b844c6f25eaf5fa5ea2eb9ba73f2b",
+    "version": "4.2.43",
+    "spine_bones": 58,
+    "clip_duration_s": {
+      "win1_appear": 2.66667,
+      "win1_disappear": 0.6,
+      "win2_appear": 2.66667,
+      "win2_disappear": 0.6,
+      "win3_appear": 2.66667,
+      "win3_disappear": 0.6,
+      "win4_appear": 0.83333,
+      "win4_disappear": 0.6,
+      "win4_idle": 4
+    }
+  }
+]

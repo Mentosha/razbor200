@@ -1,0 +1,20 @@
+{
+  "versionUrl": "https://colorful-play.live.engine.io/wild-storm-2/v9/",
+  "assets": [
+    {
+      "url": "https://colorful-play.live.engine.io/wild-storm-2/v9/",
+      "path": "colorful-play/wild-storm-2/index.html",
+      "sha256": "a7d8004112cecd4644f8741efbee7de9c55c46b18b46c89ecf65ed4aad885327",
+      "bytes": 1031412,
+      "coverage": "prefix",
+      "occurrenceId": "occ_60e82bc804a431a02a2a7501d5c83ca677c5347c7029337f2fc58e80088a3a53"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны.",
+    "HTML сохранён только до указанного числа байтов."
+  ]
+}

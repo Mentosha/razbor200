@@ -1,0 +1,215 @@
+[
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/FX_OUT_OCEAN.skel",
+    "sha256": "26634c571558bbf72db33d3727dc0e7ff4ae46299e5d5526cb9fea9c96b3bd7f",
+    "version": "4.3.26",
+    "spine_bones": 1,
+    "clip_duration_s": {
+      "explosion": 0.73333
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/background.skel",
+    "sha256": "82e1d6eb5a202daba367ada1649d65223aef63e19ea3ea08faf6d21c1e60229d",
+    "version": "4.3.26",
+    "spine_bones": 3,
+    "clip_duration_s": {
+      "bg_idle": 10,
+      "bg_static": 0
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/board.skel",
+    "sha256": "3c5b28d9b06634631ab0e803849d4f3d57a03d9c7ab84f8fac3d757c0df0b566",
+    "version": "4.3.26",
+    "spine_bones": 23,
+    "clip_duration_s": {
+      "board_col_anticipation_1": 1,
+      "board_col_anticipation_2": 1,
+      "board_col_anticipation_3": 1,
+      "board_col_anticipation_4": 1,
+      "board_col_anticipation_5": 1,
+      "board_idle": 4,
+      "board_in": 0.33333,
+      "board_spin": 1
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/boardmotion.skel",
+    "sha256": "72b124d7cf22ad30904cc83689a48f65a443af6b5d71a190beb2bb21f91e9e09",
+    "version": "4.3.26",
+    "spine_bones": 13,
+    "clip_duration_s": {
+      "amount_in": 0.48,
+      "amount_out": 0.18,
+      "amount_punch": 0.26,
+      "anticip_shake": 0.22,
+      "board_out": 1,
+      "bust_mix": 0.55,
+      "chara_fade_in": 0.25,
+      "counter_pop": 0.38,
+      "dim_mix": 0.31,
+      "fade_mix": 0.55,
+      "fall_blur": 1,
+      "fs_breath": 1.66667,
+      "label_pop": 0.32,
+      "land_bounce": 1,
+      "line_clear": 0.25,
+      "line_sweep": 1,
+      "pop_clear": 0.15,
+      "spin_bump": 0.35,
+      "sym_fall": 1,
+      "upgrade_fly": 0.36,
+      "upgrade_in": 0.26,
+      "veil_mix": 0.7,
+      "vs_multi_in": 0.25,
+      "vs_multi_pop": 0.36,
+      "vs_open_blur": 0.47,
+      "vs_sticky_move": 0.42,
+      "win_pop": 1.25
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/boost.skel",
+    "sha256": "2678d2600c98c6a62ac47b5237bcbf08a298313e20d0d1834f351ecb17133c3d",
+    "version": "4.3.26",
+    "spine_bones": 45,
+    "clip_duration_s": {
+      "sp2_arm_1": 1.13333,
+      "sp2_arm_2": 1.13333,
+      "sp2_arm_3": 1.13333,
+      "sp2_arm_4": 1.13333,
+      "sp2_arm_5": 1.13333,
+      "sp2_arm_6": 1.13333,
+      "sp2_arm_7": 1.13333,
+      "sp2_arm_8": 1.13333,
+      "sp2_boost": 1.4,
+      "sp2_boost_core": 1.4,
+      "sp2_idle": 2.5,
+      "sp2_land": 0.66667,
+      "sp2_out": 0.6,
+      "sp2_static": 0,
+      "sp2_zone": 1.06667
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/chara.skel",
+    "sha256": "fdb8dcae96b74ec119ccdd38ff41858188d870b5cac0a433fab8439f707b69cd",
+    "version": "4.3.26",
+    "spine_bones": 58,
+    "clip_duration_s": {
+      "action": 2.03333,
+      "bigwin_loop": 1.06667,
+      "idle": 10,
+      "idle2": 8,
+      "maxwin_in": 1,
+      "maxwin_loop": 1.33333,
+      "maxwin_out": 0.7,
+      "static": 0
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/freespins.skel",
+    "sha256": "e92b533895f34c470674c899e22dab416d3c5c29d667012628b3f914d190fd16",
+    "version": "4.3.26",
+    "spine_bones": 27,
+    "clip_duration_s": {
+      "counter_bump": 0.5,
+      "freespin_idle": 4,
+      "freespin_in": 1.1,
+      "freespin_out": 0.5,
+      "static": 0
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/logo.skel",
+    "sha256": "400e0487799a55fddce0eaa192b74e233fa91a3213633f66534ca89952bcc814",
+    "version": "4.3.26",
+    "spine_bones": 31,
+    "clip_duration_s": {
+      "logo_idle": 3.33333
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/maxpanel.skel",
+    "sha256": "03ee2fdc38f1200fa793d5eafb6d17c5eb2571355cfeb7e24fdc077c54c8c090",
+    "version": "4.3.26",
+    "spine_bones": 35,
+    "clip_duration_s": {
+      "maxwin_in": 4,
+      "maxwin_loop": 4,
+      "maxwin_out": 1
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/multi.skel",
+    "sha256": "216b1bd54ca103c94bfed30134785c9953aba90a8da0380174527a17949f22e7",
+    "version": "4.3.26",
+    "spine_bones": 6,
+    "clip_duration_s": {
+      "multi_drop": 0.4,
+      "multi_idle": 2.5,
+      "multi_merge": 0.8
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/symbols.skel",
+    "sha256": "cff98fe00a1d69677c07e46f87d019cd0de2dd5d1f756dd40cfaa2cb709d1895",
+    "version": "4.3.26",
+    "spine_bones": 170,
+    "clip_duration_s": {
+      "fs_idle": 2,
+      "fs_land": 0.8,
+      "fs_static": 0,
+      "fs_win": 1,
+      "h1_idle": 2.4,
+      "h1_land": 0.66667,
+      "h1_static": 0,
+      "h1_win": 1,
+      "h2_idle": 2.7,
+      "h2_land": 0.66667,
+      "h2_static": 0,
+      "h2_win": 1,
+      "h3_idle": 2.3,
+      "h3_land": 0.66667,
+      "h3_static": 0,
+      "h3_win": 1,
+      "h4_idle": 2.8,
+      "h4_land": 0.66667,
+      "h4_static": 0,
+      "h4_win": 1,
+      "h5_idle": 2.5,
+      "h5_land": 0.66667,
+      "h5_static": 0,
+      "h5_win": 1,
+      "l1_static": 0,
+      "l1_win": 1,
+      "l2_static": 0,
+      "l2_win": 1,
+      "l3_static": 0,
+      "l3_win": 1,
+      "l4_static": 0,
+      "l4_win": 1,
+      "l5_static": 0,
+      "l5_win": 1,
+      "max_idle": 2,
+      "max_land": 0.8,
+      "max_static": 0,
+      "max_win": 1,
+      "wild_idle": 2,
+      "wild_land": 0.8,
+      "wild_static": 0,
+      "wild_win": 1
+    }
+  },
+  {
+    "source": "https://degen-lab.live.engine.io/kraken-beard/v3/assets/spine/transition.skel",
+    "sha256": "efb861282d3886cd3d0e1aa066f15bcc943a9863d3c0cf7e0c8921a322dd24aa",
+    "version": "4.3.26",
+    "spine_bones": 25,
+    "clip_duration_s": {
+      "static": 0,
+      "transition": 3.6
+    }
+  }
+]

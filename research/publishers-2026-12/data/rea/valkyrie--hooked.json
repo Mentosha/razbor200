@@ -1,0 +1,227 @@
+{
+  "versionUrl": "https://valkyrie.live.engine.io/hooked/v12/",
+  "assets": [
+    {
+      "url": "https://valkyrie.live.engine.io/hooked/v12/assets/spines/background/transition.skel",
+      "path": "valkyrie/hooked/transition.skel",
+      "sha256": "5735bd225771f2b83b934908b6dadb9fef1f00bbe30140ccf26d5ea5d1634754",
+      "bytes": 71777,
+      "occurrenceId": "occ_40863d1d53fc577b924f1a20b517e6a60282308d947abf4e06036c3d83757933"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 105,
+    "slots": 67,
+    "clips": [
+      {
+        "name": "transition",
+        "seconds": 5,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 144,
+        "bones": [
+          "green_wing_01",
+          "green_wing_03",
+          "green_wing_05",
+          "green_wing_07",
+          "green_wing_09",
+          "green_wing_011",
+          "green_wing_013",
+          "green_wing_015",
+          "light_bug_green_dup3",
+          "light_bug_green_dup8",
+          "light_bug_green_dup11",
+          "light_bug_green_dup14",
+          "fireflies11",
+          "fireflies10",
+          "fireflies3",
+          "fireflies2"
+        ],
+        "slots": [
+          "fireflies_right_01",
+          "fireflies_right_02",
+          "fireflies_right_03",
+          "fireflies_right_04",
+          "fireflies_right_05",
+          "fireflies_right_06",
+          "fireflies_right_07",
+          "fireflies_right_08",
+          "fireflies_right_09",
+          "fireflies_right_010",
+          "fireflies_right_011",
+          "fireflies_right_012",
+          "fireflies_right_013",
+          "fireflies_right_014",
+          "fireflies_right_015",
+          "fireflies_right_016"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "green_wing_01",
+            "keys": 14,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.16667,
+              0.58333,
+              1,
+              1.41667,
+              1.83333,
+              2.25,
+              2.66667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "green_wing_03",
+            "keys": 14,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.16667,
+              0.58333,
+              1,
+              1.41667,
+              1.83333,
+              2.25,
+              2.66667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "green_wing_05",
+            "keys": 14,
+            "first": 0,
+            "last": 5,
+            "sample": [
+              0,
+              0.16667,
+              0.58333,
+              1,
+              1.41667,
+              1.83333,
+              2.25,
+              2.66667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "transition2",
+        "seconds": 2.5,
+        "channels": [
+          "RGBA",
+          "Rotate",
+          "Translate"
+        ],
+        "timelineCount": 141,
+        "bones": [
+          "green_wing_01",
+          "green_wing_03",
+          "green_wing_05",
+          "green_wing_07",
+          "green_wing_09",
+          "green_wing_011",
+          "green_wing_013",
+          "green_wing_015",
+          "light_bug_green_dup3",
+          "light_bug_green_dup8",
+          "light_bug_green_dup11",
+          "light_bug_green_dup14",
+          "fireflies11",
+          "fireflies10",
+          "fireflies3",
+          "fireflies2"
+        ],
+        "slots": [
+          "fireflies_right_01",
+          "fireflies_right_02",
+          "fireflies_right_03",
+          "fireflies_right_04",
+          "fireflies_right_05",
+          "fireflies_right_06",
+          "fireflies_right_07",
+          "fireflies_right_08",
+          "fireflies_right_09",
+          "fireflies_right_010",
+          "fireflies_right_011",
+          "fireflies_right_012",
+          "fireflies_right_013",
+          "fireflies_right_014",
+          "fireflies_right_015",
+          "fireflies_right_016"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "green_wing_01",
+            "keys": 14,
+            "first": 0,
+            "last": 2.5,
+            "sample": [
+              0,
+              0.08333,
+              0.3,
+              0.5,
+              0.71667,
+              0.91667,
+              1.13333,
+              1.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "green_wing_03",
+            "keys": 14,
+            "first": 0,
+            "last": 2.5,
+            "sample": [
+              0,
+              0.08333,
+              0.3,
+              0.5,
+              0.71667,
+              0.91667,
+              1.13333,
+              1.33333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "green_wing_05",
+            "keys": 14,
+            "first": 0,
+            "last": 2.5,
+            "sample": [
+              0,
+              0.08333,
+              0.3,
+              0.5,
+              0.71667,
+              0.91667,
+              1.13333,
+              1.33333
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "valkyrie/hooked/transition.skel",
+    "sourceUrl": "https://valkyrie.live.engine.io/hooked/v12/assets/spines/background/transition.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

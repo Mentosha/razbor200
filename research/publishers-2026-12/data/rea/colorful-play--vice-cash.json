@@ -1,0 +1,18 @@
+{
+  "versionUrl": "https://colorful-play.live.engine.io/vice-cash/v6/",
+  "assets": [
+    {
+      "url": "https://colorful-play.live.engine.io/vice-cash/v6/_app/immutable/entry/start.Bb3RKH9G.js",
+      "path": "colorful-play/vice-cash/start.Bb3RKH9G.js",
+      "sha256": "4cda605f0c65e7ff97b883292957561ebaef09d6d72fe4839255dd418aec5f38",
+      "bytes": 26655,
+      "occurrenceId": "occ_c373a04fb2b8ce5a0731f51eeb6e873eddecd55bf9dd9a2b5f62080911bac6a5"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "В исследованной загрузочной части клиента не удалось выделить игровые таймлайны."
+  ]
+}

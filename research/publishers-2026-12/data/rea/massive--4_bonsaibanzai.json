@@ -1,0 +1,19 @@
+{
+  "versionUrl": "https://massive.live.engine.io/4_bonsaibanzai/v1/",
+  "assets": [
+    {
+      "url": "https://games.juiceplay.com/massive/",
+      "path": "massive/4_bonsaibanzai/index.html",
+      "sha256": "2bfec6b5ed29403a2131d21bf78680fada2ee077b665547114f286f0d10c291d",
+      "bytes": 380,
+      "note": "Общий HTML-загрузчик Massive. Временный идентификатор сессии из редиректа исключён.",
+      "occurrenceId": "occ_2818ecef691fd7a4e1b6859e9443ce3592134c968d034a7a3a17eac9d2a04a02"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "Получен общий HTML загрузчика Massive, анимации конкретной игры по нему установить нельзя."
+  ]
+}

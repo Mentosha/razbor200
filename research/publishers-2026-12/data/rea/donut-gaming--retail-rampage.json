@@ -1,0 +1,359 @@
+{
+  "versionUrl": "https://donut-gaming.live.engine.io/retail-rampage/v13/",
+  "assets": [
+    {
+      "url": "https://donut-gaming.live.engine.io/retail-rampage/v13/assets/cam/character/character.skel",
+      "path": "donut-gaming/retail-rampage/character.skel",
+      "sha256": "c24a73d12bc2d07bdbdc9c6371a41ce0900255beac33f9873c5d1ba125e06191",
+      "bytes": 199639,
+      "occurrenceId": "occ_4885c726875cfa8a48b3c9fd6f3c856cb900cf84785a77687be58154668a70aa"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 103,
+    "slots": 91,
+    "clips": [
+      {
+        "name": "scan",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGB",
+          "Alpha",
+          "Rotate",
+          "Translate",
+          "Event"
+        ],
+        "timelineCount": 120,
+        "bones": [
+          "cashier/look",
+          "cashier/root",
+          "cashier/scanner_wrist",
+          "cashier/iris-pupil-far",
+          "cashier/iris-pupil-near",
+          "cashier/scanner_forearm",
+          "cashier/receipt_elbow",
+          "cashier/knee-left",
+          "cashier/knee-right",
+          "cashier/feet-anchor",
+          "cashier/mouth-soft",
+          "cashier/jaw-open",
+          "cashier/blink-far-upper",
+          "cashier/blink-far-lower",
+          "cashier/blink-near-upper",
+          "cashier/blink-near-lower"
+        ],
+        "slots": [
+          "action/leg/lFoot",
+          "action/leg/lShin",
+          "action/leg/lThigh",
+          "action/leg/pelvis",
+          "action/leg/rFoot",
+          "action/leg/rShin",
+          "action/leg/rThigh",
+          "action/head",
+          "action/headSilhouette",
+          "action/neck",
+          "action/pants",
+          "action/paperTurnPath_long",
+          "action/paperTurnPath_short",
+          "action/paperTurn_long_0",
+          "action/paperTurn_long_1",
+          "action/paperTurn_long_2"
+        ],
+        "events": [
+          {
+            "t": 0.31818,
+            "name": "cashier/scan_start"
+          },
+          {
+            "t": 0.40909,
+            "name": "cashier/scan_hit"
+          },
+          {
+            "t": 0.50909,
+            "name": "cashier/scan_end"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "cashier/scanner_forearm",
+            "keys": 81,
+            "first": 0,
+            "last": 0.94545,
+            "sample": [
+              0,
+              0.00758,
+              0.01515,
+              0.02273,
+              0.0303,
+              0.03788,
+              0.04545,
+              0.07576
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "cashier/scanner_wrist",
+            "keys": 66,
+            "first": 0,
+            "last": 0.97727,
+            "sample": [
+              0,
+              0.00758,
+              0.01515,
+              0.02273,
+              0.0303,
+              0.03788,
+              0.06818,
+              0.07576
+            ]
+          },
+          {
+            "channel": "Alpha",
+            "target": "cashier/lower-lip-cheek-reserve",
+            "keys": 51,
+            "first": 0,
+            "last": 0.92424,
+            "sample": [
+              0,
+              0.03788,
+              0.04545,
+              0.05303,
+              0.06061,
+              0.06818,
+              0.07576,
+              0.08333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "scanner_frenzy",
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Alpha",
+          "RGBA",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "ScaleX",
+          "Translate",
+          "Scale",
+          "ScaleY",
+          "ShearY",
+          "TransformConstraint",
+          "PathConstraintMix",
+          "Deform",
+          "DrawOrder"
+        ],
+        "timelineCount": 267,
+        "bones": [
+          "action/pelvis",
+          "action/paper0",
+          "action/rFore",
+          "action/rHand",
+          "action/torso",
+          "action/sHand",
+          "action/head",
+          "action/rUpper",
+          "action/lThigh",
+          "action/lShin",
+          "action/lFoot",
+          "action/rThigh",
+          "action/rShin",
+          "action/rFoot",
+          "action/sUpper",
+          "action/muzzle"
+        ],
+        "slots": [
+          "action/leg/lFoot",
+          "action/leg/lShin",
+          "action/leg/lThigh",
+          "action/leg/pelvis",
+          "action/leg/rFoot",
+          "action/leg/rShin",
+          "action/leg/rThigh",
+          "action/head",
+          "action/headSilhouette",
+          "action/neck",
+          "action/pants",
+          "action/paperTurnPath_long",
+          "action/paperTurnPath_short",
+          "action/paperTurn_long_0",
+          "action/paperTurn_long_1",
+          "action/paperTurn_long_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "TranslateY",
+            "target": "action/cb",
+            "keys": 32,
+            "first": 0,
+            "last": 1.97667,
+            "sample": [
+              0,
+              0.12083,
+              0.14792,
+              0.16042,
+              0.2,
+              0.22917,
+              0.3,
+              0.48542
+            ]
+          },
+          {
+            "channel": "TranslateY",
+            "target": "action/pelvis",
+            "keys": 30,
+            "first": 0,
+            "last": 1.96667,
+            "sample": [
+              0,
+              0.13333,
+              0.2,
+              0.3,
+              0.56667,
+              0.6,
+              0.66667,
+              0.8
+            ]
+          },
+          {
+            "channel": "ScaleX",
+            "target": "action/rFore",
+            "keys": 30,
+            "first": 0,
+            "last": 1.96667,
+            "sample": [
+              0,
+              0.13333,
+              0.2,
+              0.3,
+              0.56667,
+              0.6,
+              0.66667,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 8,
+        "channels": [
+          "Attachment",
+          "RGB",
+          "Alpha",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "TranslateX",
+          "TranslateY"
+        ],
+        "timelineCount": 121,
+        "bones": [
+          "cashier/look",
+          "cashier/root",
+          "cashier/scanner_wrist",
+          "cashier/iris-pupil-far",
+          "cashier/iris-pupil-near",
+          "cashier/scanner_forearm",
+          "cashier/receipt_elbow",
+          "cashier/knee-left",
+          "cashier/knee-right",
+          "cashier/feet-anchor",
+          "cashier/mouth-soft",
+          "cashier/jaw-open",
+          "cashier/blink-far-upper",
+          "cashier/blink-far-lower",
+          "cashier/blink-near-upper",
+          "cashier/blink-near-lower"
+        ],
+        "slots": [
+          "action/leg/lFoot",
+          "action/leg/lShin",
+          "action/leg/lThigh",
+          "action/leg/pelvis",
+          "action/leg/rFoot",
+          "action/leg/rShin",
+          "action/leg/rThigh",
+          "action/head",
+          "action/headSilhouette",
+          "action/neck",
+          "action/pants",
+          "action/paperTurnPath_long",
+          "action/paperTurnPath_short",
+          "action/paperTurn_long_0",
+          "action/paperTurn_long_1",
+          "action/paperTurn_long_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "cashier/scanner_forearm",
+            "keys": 96,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.33333,
+              0.58333,
+              0.8,
+              0.91667,
+              1.01667,
+              1.13333,
+              1.23333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "cashier/scanner_wrist",
+            "keys": 61,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.8,
+              1.18333,
+              1.6,
+              1.91667,
+              1.93333,
+              1.96667,
+              1.98333
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "cashier/feet-anchor",
+            "keys": 55,
+            "first": 0,
+            "last": 8,
+            "sample": [
+              0,
+              0.11667,
+              0.23333,
+              0.35,
+              0.46667,
+              0.58333,
+              0.71667,
+              1.21667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "donut-gaming/retail-rampage/character.skel",
+    "sourceUrl": "https://donut-gaming.live.engine.io/retail-rampage/v13/assets/cam/character/character.skel",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

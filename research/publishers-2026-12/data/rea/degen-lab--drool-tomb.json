@@ -1,0 +1,41 @@
+{
+  "versionUrl": "https://degen-lab.live.engine.io/drool-tomb/v2/",
+  "assets": [
+    {
+      "url": "https://degen-lab.live.engine.io/drool-tomb/v2/",
+      "path": "degen-lab/drool-tomb/index.html",
+      "sha256": "627bbecbbb1fc8041d7d92dede8ba3f76e27eb2b9555f285a329a891d0683aff",
+      "bytes": 2128156,
+      "coverage": "complete",
+      "occurrenceId": "occ_ac82828ee6f42db10557b14d4bed580c9c7d3f9502adcbbd878943fab31984d6"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [
+    {
+      "path": "degen-lab/drool-tomb/index.html",
+      "literalAssetPaths": [
+        "../../assets/sprites/slotintro/introslot.json",
+        "../../assets/audio/sound/sounds.json"
+      ],
+      "literalAnimationCalls": []
+    }
+  ],
+  "limitations": [],
+  "codeObservation": "Компонент Spine сначала задаёт основную позу на дорожке 0. Если у состояния есть overlayAnimation, на дорожку 1 кладётся независимый цикл с нулевым смешиванием. При следующем состоянии без overlayAnimation эта дорожка явно очищается. Имена приходят в компонент параметрами, поэтому конкретный вид слоя устанавливается по кадрам раунда.",
+  "codeEvidence": [
+    {
+      "assetPath": "degen-lab/drool-tomb/index.html",
+      "byteStart": 1582113,
+      "byteEndExclusive": 1582146,
+      "literal": "setAnimation(1,e.overlayAnimation"
+    },
+    {
+      "assetPath": "degen-lab/drool-tomb/index.html",
+      "byteStart": 1582177,
+      "byteEndExclusive": 1582198,
+      "literal": "A.state.clearTrack(1)"
+    }
+  ]
+}

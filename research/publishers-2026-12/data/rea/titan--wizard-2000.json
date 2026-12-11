@@ -1,0 +1,80 @@
+{
+  "versionUrl": "https://titan.live.engine.io/wizard-2000/v10/",
+  "assets": [
+    {
+      "url": "https://titan.live.engine.io/wizard-2000/v10/assets/default/common/spine/anticipation.skel",
+      "path": "titan/wizard-2000/anticipation.skel",
+      "sha256": "d20c664683e1d6794ee766b5230bb6b115ee488fde6681e91524ef6eabbc43dd",
+      "bytes": 31707,
+      "occurrenceId": "occ_43cd3042f06da8cb43f823bea4a9b5b1f0c53a7f49adf895a13f7d2152e692b0"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 121,
+    "slots": 8,
+    "clips": [
+      {
+        "name": "loop",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "PathConstraintPosition",
+          "Sequence"
+        ],
+        "timelineCount": 10,
+        "bones": [],
+        "slots": [
+          "glow",
+          "glow2",
+          "lightning_line_00",
+          "lightning_line_01",
+          "lightning_line_02",
+          "lightning_line_03"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "glow",
+            "keys": 7,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1,
+              1.33333,
+              1.66667,
+              2
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "glow2",
+            "keys": 7,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.33333,
+              0.66667,
+              1,
+              1.33333,
+              1.66667,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "titan/wizard-2000/anticipation.skel",
+    "sourceUrl": "https://titan.live.engine.io/wizard-2000/v10/assets/default/common/spine/anticipation.skel",
+    "clipCount": 1,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

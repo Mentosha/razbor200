@@ -1,0 +1,19 @@
+{
+  "versionUrl": "https://massive.live.engine.io/24_roosters3/v2/",
+  "assets": [
+    {
+      "url": "https://games.juiceplay.com/massive/",
+      "path": "massive/24_roosters3/index.html",
+      "sha256": "2bfec6b5ed29403a2131d21bf78680fada2ee077b665547114f286f0d10c291d",
+      "bytes": 380,
+      "note": "Общий HTML-загрузчик Massive. Временный идентификатор сессии из редиректа исключён.",
+      "occurrenceId": "occ_74449244ebd0d6c1fd5d41736e433f5864777b5571d04c4c5a76751fb8f6c4f9"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "Получен общий HTML загрузчика Massive, анимации конкретной игры по нему установить нельзя."
+  ]
+}

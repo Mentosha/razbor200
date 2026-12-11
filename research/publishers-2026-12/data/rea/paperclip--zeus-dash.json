@@ -1,0 +1,236 @@
+{
+  "versionUrl": "https://paperclip.live.engine.io/zeus-dash/v1/",
+  "assets": [
+    {
+      "url": "https://paperclip.live.engine.io/zeus-dash/v1/assets/zd_character.skel",
+      "path": "paperclip/zeus-dash/zd_character.skel",
+      "sha256": "568d64d04d57e14700466513cb63d25b6986a3941df99833438fcc39f9e453ae",
+      "bytes": 155873,
+      "occurrenceId": "occ_89f8abe60440480fd964e9d217621ab28a03ce3388eddce9e67d1e7e8b3d2c20"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 166,
+    "slots": 92,
+    "clips": [
+      {
+        "name": "win",
+        "seconds": 4.36667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 280,
+        "bones": [
+          "ALL",
+          "ALL2",
+          "ALL3",
+          "ALL4",
+          "ALL5",
+          "ALL6",
+          "ALL7",
+          "ALL8",
+          "ALL9",
+          "ALL10",
+          "ALL11",
+          "ALL12",
+          "ALL13",
+          "ALL17",
+          "ALL19",
+          "ALL20"
+        ],
+        "slots": [
+          "character_armor",
+          "character_belt",
+          "character_body",
+          "character_b_arm",
+          "character_b_bread_1",
+          "character_b_cloth",
+          "character_b_cloud",
+          "character_b_eyebrow",
+          "character_b_forearm",
+          "character_b_hair_1",
+          "character_b_hair_2",
+          "character_b_hand",
+          "character_b_hand_b_fingers",
+          "character_b_hand_f_finger",
+          "character_b_leg_1",
+          "character_b_leg_2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "ALL38",
+            "keys": 9,
+            "first": 0,
+            "last": 4.36667,
+            "sample": [
+              0,
+              0.66667,
+              1.83333,
+              2.16667,
+              3.16667,
+              3.63333,
+              4.06667,
+              4.16667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ALL53",
+            "keys": 9,
+            "first": 0,
+            "last": 4.36667,
+            "sample": [
+              0,
+              0.4,
+              0.9,
+              1.66667,
+              1.8,
+              3.33333,
+              3.4,
+              4.1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ALL54",
+            "keys": 9,
+            "first": 0,
+            "last": 4.36667,
+            "sample": [
+              0,
+              0.23333,
+              0.4,
+              1.56667,
+              1.66667,
+              1.8,
+              3.33333,
+              3.73333
+            ]
+          }
+        ]
+      },
+      {
+        "name": "idle",
+        "seconds": 16,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "TranslateX",
+          "TranslateY",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 175,
+        "bones": [
+          "ALL",
+          "ALL2",
+          "ALL3",
+          "ALL4",
+          "ALL5",
+          "ALL6",
+          "ALL7",
+          "ALL9",
+          "ALL10",
+          "ALL13",
+          "ALL17",
+          "ALL28",
+          "ALL29",
+          "ALL30",
+          "ALL31",
+          "ALL32"
+        ],
+        "slots": [
+          "character_lightning_3",
+          "Electricity_00",
+          "Electricity_01",
+          "Electricity_02",
+          "Electricity_03",
+          "Electricity_04",
+          "Electricity_05",
+          "Electricity_06",
+          "Electricity_07",
+          "glow",
+          "glow2",
+          "glow3",
+          "glow4",
+          "glow5",
+          "glow6",
+          "glow7"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "ALL53",
+            "keys": 19,
+            "first": 0,
+            "last": 16,
+            "sample": [
+              0,
+              0.4,
+              0.9,
+              2.23333,
+              3.56667,
+              4.9,
+              5.33333,
+              5.73333
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ALL54",
+            "keys": 19,
+            "first": 0,
+            "last": 16,
+            "sample": [
+              0,
+              0.23333,
+              0.4,
+              1.56667,
+              2.9,
+              4.23333,
+              5.33333,
+              5.56667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "ALL60",
+            "keys": 19,
+            "first": 0,
+            "last": 16,
+            "sample": [
+              0,
+              0.23333,
+              1.13333,
+              2.46667,
+              3.8,
+              5.13333,
+              5.33333,
+              5.56667
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "paperclip/zeus-dash/zd_character.skel",
+    "sourceUrl": "https://paperclip.live.engine.io/zeus-dash/v1/assets/zd_character.skel",
+    "clipCount": 2,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/anticipation/antic.skel",
+    "sha256": "d89c30710bcd90eef252535dfad9c6c08e911d91deaf6c3aa518e104fbf9c6a8",
+    "version": "4.2.43",
+    "spine_bones": 56,
+    "clip_duration_s": {
+      "antic_height": 0,
+      "antic_idle": 1,
+      "antic_intro": 0.66667,
+      "antic_outro": 0.5
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/background/bg.skel",
+    "sha256": "01f786eb62b5336f372c0e666ef40a291422a3ec7d89f449dade1490898d6323",
+    "version": "4.2.43",
+    "spine_bones": 166,
+    "clip_duration_s": {
+      "base_intro": 2,
+      "bg_shake": 0.5,
+      "bg_zoom_idle": 0,
+      "bg_zoom_intro": 2,
+      "bg_zoom_outro": 1,
+      "bonus_idle": 4,
+      "bonus_intro": 1,
+      "combine": 1.16667,
+      "loop": 10,
+      "multi_update": 0.33333,
+      "prize_update": 0.33333
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/background/bg_portrait.skel",
+    "sha256": "769bddab900b871ae34ef7edfffa3df6a264b0cc5d8c96d3da14298a3100bc6a",
+    "version": "4.2.43",
+    "spine_bones": 65,
+    "clip_duration_s": {
+      "base_intro": 2,
+      "bg_shake": 0.5,
+      "bg_zoom_idle": 0,
+      "bg_zoom_intro": 2,
+      "bg_zoom_outro": 1,
+      "bonus_idle": 4,
+      "bonus_intro": 1.13333,
+      "combine": 1.16667,
+      "landscape": 0,
+      "loop": 10,
+      "multi_update": 0.33333,
+      "prize_update": 0.33333
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/fsBanner/fs_banner.skel",
+    "sha256": "c021197c1696ea2b65b54e31def196d81e52375b2aba71da7eea23ed66aabd5b",
+    "version": "4.2.43",
+    "spine_bones": 62,
+    "clip_duration_s": {
+      "fs_idle": 1,
+      "fs_intro": 1,
+      "fs_outro": 0.6
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/fsBanner/fs_retrigger.skel",
+    "sha256": "7cdcf278e0a9c528d8122e6a50bf1f6c9bb682492672d5e49098effcb7624a36",
+    "version": "4.2.43",
+    "spine_bones": 61,
+    "clip_duration_s": {
+      "fs_outro": 0.6,
+      "retrigger_active": 2.5
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/fsCounter/fs_counter.skel",
+    "sha256": "a08e0de57f133c3f62424c3ed9ad5f2947054b986a61499f7f66d1e69e106d57",
+    "version": "4.2.43",
+    "spine_bones": 7,
+    "clip_duration_s": {
+      "fscounter_idle": 2,
+      "fscounter_intro": 0.5,
+      "fscounter_shake": 0.5,
+      "fscounter_valueswap": 0.23333
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/symbols/big_wins.skel",
+    "sha256": "d5767345ccb3dd9378ffa2a880aad1530e33dcebeb10c04aeb8d16653b721e51",
+    "version": "4.2.43",
+    "spine_bones": 69,
+    "clip_duration_s": {
+      "a_big_idle": 0,
+      "a_big_intro": 0.5,
+      "b_mega_idle": 0,
+      "b_mega_intro": 1,
+      "c_epic_idle": 0,
+      "c_epic_intro": 1,
+      "d_max_idle": 1,
+      "d_max_intro": 1,
+      "d_max_only_intro": 0.5,
+      "f_bigwins_loop": 4.66667,
+      "f_bigwins_outro": 0.5
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/symbols/symbols.skel",
+    "sha256": "05d23b4136f25d294f3ffe3ca22acf912e91dc6d4a491bf0e6e8f33d128561b7",
+    "version": "4.2.43",
+    "spine_bones": 358,
+    "clip_duration_s": {
+      "bomb_active": 1.5,
+      "bomb_idle": 1,
+      "bomb_land": 0.5,
+      "bomb_static": 0,
+      "bonus_idle": 1,
+      "bonus_land": 0.5,
+      "bonus_static": 0,
+      "bonus_win": 1.16667,
+      "collect_idle": 1,
+      "collect_land": 0.66667,
+      "collect_prize_1": 1.5,
+      "collect_prize_2": 1.9,
+      "collect_static1": 0,
+      "collect_static2": 0,
+      "dissolve": 0.5,
+      "h1_idle": 0,
+      "h1_land": 0.5,
+      "h1_static": 0,
+      "h1_win": 1.16667,
+      "h2_land": 0.5,
+      "h2_static": 0,
+      "h2_win": 1.16667,
+      "h3_land": 0.5,
+      "h3_static": 0,
+      "h3_win": 1.16667,
+      "h4_land": 0.5,
+      "h4_static": 0,
+      "h4_win": 1.16667,
+      "l1_static": 0,
+      "l1_win": 1.16667,
+      "l2_static": 0,
+      "l2_win": 1.16667,
+      "l3_static": 0,
+      "l3_win": 1.16667,
+      "l4_static": 0,
+      "l4_win": 1.16667,
+      "l5_static": 0,
+      "l5_win": 1.16667,
+      "max_idle": 1,
+      "max_land": 0.5,
+      "max_spawn": 0.66667,
+      "max_static": 0,
+      "multi_idle": 1.33333,
+      "multi_land": 0.5,
+      "multi_spawn": 0.66667,
+      "multi_static": 0,
+      "prize_idle": 1.53333,
+      "prize_land": 0.5,
+      "prize_spawn": 0.66667,
+      "prize_static": 0,
+      "prize_super": 0,
+      "shield": 1.5,
+      "slice_active": 0.46667,
+      "slice_active_long": 1.36667,
+      "slice_disolve": 1.2,
+      "slice_idle": 2,
+      "slice_land": 0.5,
+      "slice_static": 0
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/twBanner/title.skel",
+    "sha256": "324d44292f45cd4032e23652b75875585c13c8c50eb28db7fea23b77d48d68fd",
+    "version": "4.2.43",
+    "spine_bones": 58,
+    "clip_duration_s": {
+      "fog_loop": 2,
+      "splash_idle": 2,
+      "splash_idle_portrait": 12.63333,
+      "splash_intro": 1.13333,
+      "splash_intro_portrait": 1.13333,
+      "splash_outro": 1,
+      "splash_outro_portrait": 1,
+      "title_idle": 2,
+      "title_idle_game": 2,
+      "title_intro": 3,
+      "title_intro_portrait": 3
+    }
+  },
+  {
+    "source": "https://twist.live.engine.io/40-tongue-game/v7/assets/spines/twBanner/tw_banner.skel",
+    "sha256": "133c634bba22c03ba9ed5c7a1fa7d46eb72623283c3545e2c66bcd8319f95098",
+    "version": "4.2.43",
+    "spine_bones": 20,
+    "clip_duration_s": {
+      "tw_idle": 2,
+      "tw_intro": 1,
+      "tw_outro": 1
+    }
+  }
+]

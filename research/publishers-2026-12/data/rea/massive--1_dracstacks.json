@@ -1,0 +1,19 @@
+{
+  "versionUrl": "https://massive.live.engine.io/1_dracstacks/v1/",
+  "assets": [
+    {
+      "url": "https://games.juiceplay.com/massive/",
+      "path": "massive/1_dracstacks/index.html",
+      "sha256": "2bfec6b5ed29403a2131d21bf78680fada2ee077b665547114f286f0d10c291d",
+      "bytes": 380,
+      "note": "Общий HTML-загрузчик Massive. Временный идентификатор сессии из редиректа исключён.",
+      "occurrenceId": "occ_a70a76a647de9df8264f1fd5b9326fdb85cd49f4efc45cea9e13792a578712bd"
+    }
+  ],
+  "code": [],
+  "rig": null,
+  "static": [],
+  "limitations": [
+    "Получен общий HTML загрузчика Massive, анимации конкретной игры по нему установить нельзя."
+  ]
+}

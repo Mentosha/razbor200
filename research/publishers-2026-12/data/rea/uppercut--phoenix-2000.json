@@ -1,0 +1,326 @@
+{
+  "versionUrl": "https://uppercut.live.engine.io/phoenix-2000/v3/",
+  "assets": [
+    {
+      "url": "https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_reel_antic.skel",
+      "path": "uppercut/phoenix-2000/p2_reel_antic.skel",
+      "sha256": "261db0c6d4f4992d07ba7d4f9a01c434f1e446019e2aa9529e5d0014c01c2905",
+      "bytes": 139357,
+      "occurrenceId": "occ_49a564d1941992921ca50adde1acbb96ffa9d495a0106a96bf7d9fe9723e43ca"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.3.26",
+    "bones": 48,
+    "slots": 69,
+    "clips": [
+      {
+        "name": "loop",
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Event"
+        ],
+        "timelineCount": 112,
+        "bones": [
+          "em00",
+          "em01",
+          "em02",
+          "em03",
+          "em04",
+          "em05",
+          "em06",
+          "em07",
+          "em08",
+          "em09",
+          "em10",
+          "em11",
+          "em12",
+          "em13",
+          "em14",
+          "em15"
+        ],
+        "slots": [
+          "em00",
+          "em01",
+          "em02",
+          "em03",
+          "em04",
+          "em05",
+          "em06",
+          "em07",
+          "em08",
+          "em09",
+          "em10",
+          "em11",
+          "em12",
+          "em13",
+          "em14",
+          "em15"
+        ],
+        "events": [
+          {
+            "t": 0.25,
+            "name": "pulse"
+          },
+          {
+            "t": 0.75,
+            "name": "pulse"
+          },
+          {
+            "t": 1.25,
+            "name": "pulse"
+          },
+          {
+            "t": 1.75,
+            "name": "pulse"
+          }
+        ],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "em07",
+            "keys": 40,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.06212,
+              0.2019,
+              0.202,
+              0.23533,
+              0.26866,
+              0.30199,
+              0.35198
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "em11",
+            "keys": 38,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.08113,
+              0.16226,
+              0.22717,
+              0.25962,
+              0.32452,
+              0.38943,
+              0.43811
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "em19",
+            "keys": 37,
+            "first": 0,
+            "last": 2,
+            "sample": [
+              0,
+              0.06496,
+              0.14617,
+              0.21113,
+              0.29234,
+              0.34106,
+              0.37355,
+              0.48723
+            ]
+          }
+        ]
+      },
+      {
+        "name": "start",
+        "seconds": 0.45,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 89,
+        "bones": [
+          "em00",
+          "em01",
+          "em02",
+          "em03",
+          "em04",
+          "em05",
+          "em06",
+          "em07",
+          "em08",
+          "em09",
+          "em10",
+          "em11",
+          "em12",
+          "em13",
+          "em14",
+          "em15"
+        ],
+        "slots": [
+          "em00",
+          "em01",
+          "em02",
+          "em03",
+          "em04",
+          "em05",
+          "em06",
+          "em07",
+          "em08",
+          "em09",
+          "em10",
+          "em11",
+          "em12",
+          "em13",
+          "em14",
+          "em15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "em03",
+            "keys": 10,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.04779,
+              0.12745,
+              0.22304,
+              0.27084,
+              0.33457,
+              0.33467,
+              0.36762
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "em11",
+            "keys": 10,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.07962,
+              0.17517,
+              0.22295,
+              0.30257,
+              0.30267,
+              0.33541,
+              0.38452
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "em01",
+            "keys": 9,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0.0389,
+              0.039,
+              0.10476,
+              0.15408,
+              0.21984,
+              0.30204,
+              0.35136
+            ]
+          }
+        ]
+      },
+      {
+        "name": "end",
+        "seconds": 0.33,
+        "channels": [
+          "RGBA",
+          "Scale"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "thump_l",
+          "thump_r"
+        ],
+        "slots": [
+          "em00",
+          "em01",
+          "em02",
+          "em03",
+          "em04",
+          "em05",
+          "em06",
+          "em07",
+          "em08",
+          "em09",
+          "em10",
+          "em11",
+          "em12",
+          "em13",
+          "em14",
+          "em15"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "rail_l0",
+            "keys": 7,
+            "first": 0,
+            "last": 0.33,
+            "sample": [
+              0,
+              0.099,
+              0.165,
+              0.2145,
+              0.2475,
+              0.264,
+              0.33
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "rail_l6",
+            "keys": 7,
+            "first": 0,
+            "last": 0.165,
+            "sample": [
+              0,
+              0.066,
+              0.0825,
+              0.099,
+              0.1155,
+              0.1485,
+              0.165
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "rail_r0",
+            "keys": 7,
+            "first": 0,
+            "last": 0.33,
+            "sample": [
+              0,
+              0.099,
+              0.165,
+              0.2145,
+              0.2475,
+              0.264,
+              0.33
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "uppercut/phoenix-2000/p2_reel_antic.skel",
+    "sourceUrl": "https://uppercut.live.engine.io/phoenix-2000/v3/assets/p2_reel_antic.skel",
+    "clipCount": 3,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

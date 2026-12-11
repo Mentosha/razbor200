@@ -1,0 +1,5199 @@
+{
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/bigWins/Big_Wins.json": {
+    "version": "4.2.43",
+    "bones": 71,
+    "measure": "last_key",
+    "clips": {
+      "a_big_idle": {
+        "seconds": 1,
+        "bones": [
+          "boxer_a_big",
+          "bws_a_big_MID",
+          "bigwins_a_big",
+          "big_a_upperarm",
+          "big_a_forearm",
+          "big_a_fist",
+          "big_b_upperarm",
+          "big_b_forearm",
+          "big_b_fist",
+          "big_head"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "a_big_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_a_big",
+          "big_b_upperarm",
+          "big_a_upperarm",
+          "bws_a_big_MID",
+          "big_a_forearm",
+          "big_b_forearm",
+          "big_head",
+          "bigwins_a_big",
+          "big_a_fist",
+          "big_b_fist"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "b_super_idle": {
+        "seconds": 1,
+        "bones": [
+          "boxer_b_super",
+          "bws_b_super_MID",
+          "bws_b_super_B",
+          "bws_b_super_A",
+          "super_a_upperarm",
+          "super_b_upperarm",
+          "super_a_forearm",
+          "super_a_fist",
+          "super_b_forearm",
+          "super_b_fist",
+          "super_neck",
+          "boxer_c_mega"
+        ],
+        "slots": [
+          "boxer_super",
+          "supersmasher"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "b_super_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_b_super",
+          "boxer_a_big",
+          "bws_b_super_MID",
+          "bws_a_big_MID",
+          "bigwins_a_big",
+          "big_a_upperarm",
+          "big_a_forearm",
+          "big_a_fist",
+          "big_b_upperarm",
+          "big_b_forearm",
+          "big_b_fist",
+          "big_head",
+          "super_a_upperarm",
+          "bw_char",
+          "bws_b_super_B",
+          "bws_b_super_A",
+          "super_b_upperarm",
+          "super_a_forearm",
+          "super_a_fist",
+          "super_b_forearm",
+          "super_b_fist",
+          "super_neck",
+          "bigwins_b_super"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big",
+          "boxer_super",
+          "supersmasher"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "c_mega_idle": {
+        "seconds": 1,
+        "bones": [
+          "boxer_c_mega",
+          "bigwins_c_mega",
+          "mega_mayhem_shake",
+          "mega_a_upperarm",
+          "mega_a_forearm",
+          "mega_a_fist",
+          "mega_b_upperarm",
+          "mega_b_forearm",
+          "mega_b_fist",
+          "mega_neck"
+        ],
+        "slots": [
+          "boxer_mega",
+          "fx_light_01",
+          "fx_light_02",
+          "mega_mayhem",
+          "mega_mayhem2"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "c_mega_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_c_mega",
+          "boxer_b_super",
+          "bws_b_super_MID",
+          "mega_mayhem_shake",
+          "bigwins_c_mega",
+          "mega_a_upperarm",
+          "mega_a_forearm",
+          "mega_a_fist",
+          "mega_b_upperarm",
+          "mega_b_forearm",
+          "mega_b_fist",
+          "mega_neck",
+          "super_a_upperarm",
+          "super_b_upperarm",
+          "super_a_forearm",
+          "super_a_fist",
+          "super_b_forearm",
+          "super_b_fist",
+          "super_neck",
+          "bws_b_super_B",
+          "bws_b_super_A",
+          "bw_char",
+          "bigwins_b_super",
+          "fx_light_01"
+        ],
+        "slots": [
+          "boxer_mega",
+          "boxer_super",
+          "fx_light_01",
+          "fx_light_02",
+          "mega_mayhem",
+          "mega_mayhem2",
+          "supersmasher"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "d_epic_idle": {
+        "seconds": 1,
+        "bones": [
+          "boxer_d_epic",
+          "epic_a_upperarm",
+          "epic_beatdown",
+          "epic_a_forearm",
+          "epic_b_upperarm",
+          "epic_b_forearm",
+          "epic_neck",
+          "epic_b_fist",
+          "epic_a_fist",
+          "bigwins_d_epic"
+        ],
+        "slots": [
+          "boxer_epic",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "d_epic_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_d_epic",
+          "boxer_c_mega",
+          "mega_mayhem_shake",
+          "epic_b_forearm",
+          "epic_b_upperarm",
+          "epic_a_forearm",
+          "epic_a_upperarm",
+          "epic_b_fist",
+          "epic_a_fist",
+          "epic_neck",
+          "bigwins_d_epic",
+          "bw_char",
+          "mega_a_forearm",
+          "mega_b_forearm",
+          "mega_a_upperarm",
+          "mega_b_upperarm",
+          "mega_a_fist",
+          "mega_b_fist",
+          "mega_neck",
+          "bigwins_c_mega"
+        ],
+        "slots": [
+          "boxer_epic",
+          "boxer_mega",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_glow",
+          "mega_mayhem",
+          "mega_mayhem2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "e_max_idle": {
+        "seconds": 1,
+        "bones": [
+          "boxer_e_max",
+          "max_a_upperarm",
+          "max_a_forearm",
+          "max_a_fist",
+          "max_b_forearm",
+          "max_b_fist",
+          "max_b_upperarm",
+          "max_neck",
+          "bws_e_max_l",
+          "bws_e_max_MID",
+          "bws_e_max_r"
+        ],
+        "slots": [
+          "boxer_max",
+          "fx_electric_0",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02",
+          "max_knockout",
+          "max_knockout2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "e_max_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_e_max",
+          "bw_char",
+          "epic_a_upperarm",
+          "epic_a_forearm",
+          "epic_b_upperarm",
+          "epic_b_forearm",
+          "max_a_forearm",
+          "max_b_forearm",
+          "max_b_upperarm",
+          "max_a_upperarm",
+          "max_a_fist",
+          "max_b_fist",
+          "max_neck",
+          "bws_e_max_l",
+          "bws_e_max_MID",
+          "bws_e_max_r",
+          "bigwins_d_epic",
+          "fx_explosion_1",
+          "fx_electric_0"
+        ],
+        "slots": [
+          "boxer_epic",
+          "boxer_max",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_electric_0",
+          "fx_explosion_1",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02",
+          "max_knockout",
+          "max_knockout2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "f_bigwins_loop": {
+        "seconds": 1,
+        "bones": [
+          "slot_bigwincounter",
+          "collection_master",
+          "bigwins_master"
+        ],
+        "slots": [
+          "counter_backing",
+          "counter_bottomrail",
+          "counter_corner",
+          "counter_corner2",
+          "counter_diamond",
+          "counter_shadow",
+          "counter_toprail",
+          "slot_bigwincounter"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "f_bigwins_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "collection_master",
+          "collection_l",
+          "collection_r",
+          "bw_char",
+          "bigwins_headers"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big",
+          "boxer_epic",
+          "boxer_max",
+          "boxer_mega",
+          "boxer_super",
+          "counter_backing",
+          "counter_bottomrail",
+          "counter_corner",
+          "counter_corner2",
+          "counter_diamond",
+          "counter_shadow",
+          "counter_toprail",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_electric_0",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02",
+          "max_knockout",
+          "max_knockout2",
+          "mega_mayhem",
+          "mega_mayhem2",
+          "slot_bigwincounter",
+          "supersmasher"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "f_counter_scale": {
+        "seconds": null,
+        "bones": [
+          "collection_l",
+          "collection_r"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/fsOutro/fs_outro.json": {
+    "version": "4.2.43",
+    "bones": 27,
+    "measure": "last_key",
+    "clips": {
+      "tw_idle": {
+        "seconds": 2,
+        "bones": [
+          "boxer_a_big",
+          "slot_value",
+          "slot_totalwin",
+          "big_a_upperarm",
+          "big_b_upperarm",
+          "big_a_fist",
+          "big_b_fist",
+          "big_head",
+          "big_a_forearm",
+          "big_b_forearm",
+          "collection_master",
+          "collection_r",
+          "collection_l",
+          "boxer_a_big2",
+          "big_b_fist2",
+          "big_b_forearm2",
+          "big_b_upperarm2",
+          "big_a_fist2",
+          "big_a_forearm2",
+          "big_a_upperarm2",
+          "big_head2"
+        ],
+        "slots": [
+          "boxer_big",
+          "boxer_big2",
+          "counter_backing",
+          "counter_bottomrail",
+          "counter_bottomrail2",
+          "counter_corner",
+          "counter_corner2",
+          "counter_shadow",
+          "counter_toprail",
+          "counter_toprail2",
+          "slot_totalwin",
+          "slot_value"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "tw_intro": {
+        "seconds": 1,
+        "bones": [
+          "boxer_a_big",
+          "slot_value",
+          "slot_totalwin",
+          "big_a_upperarm",
+          "big_b_upperarm",
+          "big_a_fist",
+          "big_b_fist",
+          "big_head",
+          "big_a_forearm",
+          "big_b_forearm",
+          "collection_master",
+          "collection_r",
+          "collection_l",
+          "boxer_a_big2",
+          "big_b_fist2",
+          "big_b_forearm2",
+          "big_b_upperarm2",
+          "big_a_fist2",
+          "big_a_forearm2",
+          "big_a_upperarm2",
+          "big_head2"
+        ],
+        "slots": [
+          "boxer_big",
+          "boxer_big2",
+          "counter_backing",
+          "counter_bottomrail",
+          "counter_bottomrail2",
+          "counter_corner",
+          "counter_corner2",
+          "counter_diamond",
+          "counter_shadow",
+          "counter_toprail",
+          "counter_toprail2",
+          "slot_totalwin",
+          "slot_value"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "tw_outro": {
+        "seconds": 0.5,
+        "bones": [
+          "boxer_a_big",
+          "slot_value",
+          "slot_totalwin",
+          "big_a_upperarm",
+          "big_b_upperarm",
+          "collection_master",
+          "collection_scale",
+          "boxer_a_big2",
+          "big_b_upperarm2",
+          "big_a_upperarm2"
+        ],
+        "slots": [
+          "boxer_big",
+          "boxer_big2",
+          "counter_backing",
+          "counter_bottomrail",
+          "counter_bottomrail2",
+          "counter_corner",
+          "counter_corner2",
+          "counter_diamond",
+          "counter_shadow",
+          "counter_toprail",
+          "counter_toprail2",
+          "slot_totalwin",
+          "slot_value"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/components-pixi-package/twistLoader/twistLoader.json": {
+    "version": "4.2.43",
+    "bones": 3,
+    "measure": "last_key",
+    "clips": {
+      "loader_full": {
+        "seconds": null,
+        "bones": [],
+        "slots": [],
+        "channels": [
+          "attachments"
+        ],
+        "events": []
+      },
+      "loader_idle": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "loader_animated",
+          "loader_animated_empty",
+          "loader_mask",
+          "logo_empty",
+          "slot_percent"
+        ],
+        "channels": [
+          "attachments",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "loader_outro": {
+        "seconds": 1.5,
+        "bones": [],
+        "slots": [
+          "loader_animated",
+          "loader_mask",
+          "logo_empty",
+          "logo_full",
+          "slot_percent"
+        ],
+        "channels": [
+          "attachments",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/shared-asset-package/ui-slots/betButton/bet-button.json": {
+    "version": "4.1.24",
+    "bones": 4,
+    "measure": "last_key",
+    "clips": {
+      "disabled_spin": {
+        "seconds": 0.6667,
+        "bones": [
+          "icon_spin-active",
+          "icon_stop-disabled"
+        ],
+        "slots": [
+          "base_disabled",
+          "icon_spin-active",
+          "icon_stop-disabled"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "spin_stop": {
+        "seconds": 0.7667,
+        "bones": [
+          "icon_spin-active",
+          "icon_stop-active"
+        ],
+        "slots": [
+          "icon_spin-active",
+          "icon_spin-active_blur",
+          "icon_spin-active_blur2",
+          "icon_stop-active"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "stop_spin": {
+        "seconds": 0.7,
+        "bones": [
+          "icon_spin-active",
+          "icon_stop-active"
+        ],
+        "slots": [
+          "icon_spin-active",
+          "icon_spin-active_blur",
+          "icon_spin-active_blur2",
+          "icon_stop-active"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/shared-asset-package/ui-slots/buyButton/buybutton.json": {
+    "version": "4.2.43",
+    "bones": 15,
+    "measure": "last_key",
+    "clips": {
+      "buy_button_active_click": {
+        "seconds": 0.5,
+        "bones": [
+          "text",
+          "buttonfront",
+          "button_main"
+        ],
+        "slots": [
+          "base",
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "front2"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_active_disabled": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "base",
+          "bbtn_shine_bottom",
+          "bbtn_shine_top",
+          "buybonus_text",
+          "buybonus_texthl",
+          "front"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_active_hover": {
+        "seconds": 1,
+        "bones": [
+          "text",
+          "buttonfront"
+        ],
+        "slots": [
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_active_idle": {
+        "seconds": 5.3333,
+        "bones": [
+          "bbtn_stars"
+        ],
+        "slots": [
+          "base2",
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "front2",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_active_intro": {
+        "seconds": 0.6667,
+        "bones": [
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_active_outro": {
+        "seconds": 0.6667,
+        "bones": [
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_click": {
+        "seconds": 0.5,
+        "bones": [
+          "text",
+          "button_main",
+          "buttonfront"
+        ],
+        "slots": [
+          "base",
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "front2"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_disabled": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "base",
+          "bbtn_shine_bottom",
+          "bbtn_shine_top",
+          "buybonus_text",
+          "front"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_hover": {
+        "seconds": 1,
+        "bones": [
+          "buttonfront",
+          "text"
+        ],
+        "slots": [
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_idle": {
+        "seconds": 5.3333,
+        "bones": [
+          "text",
+          "bbtn_stars"
+        ],
+        "slots": [
+          "base2",
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_intro": {
+        "seconds": 0.6,
+        "bones": [
+          "text",
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_active_intro": {
+        "seconds": 0.6667,
+        "bones": [
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_active_outro": {
+        "seconds": 0.6667,
+        "bones": [
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_click": {
+        "seconds": 0.5,
+        "bones": [
+          "text",
+          "button_main",
+          "buttonfront"
+        ],
+        "slots": [
+          "base",
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "front2"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_disabled": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "base",
+          "bbtn_shine_bottom",
+          "bbtn_shine_top",
+          "buybonus_text",
+          "front"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_hover": {
+        "seconds": 1,
+        "bones": [
+          "buttonfront",
+          "text"
+        ],
+        "slots": [
+          "base2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_idle": {
+        "seconds": 5.3333,
+        "bones": [
+          "text",
+          "bbtn_stars"
+        ],
+        "slots": [
+          "base2",
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "buy_button_play_intro": {
+        "seconds": 0.6,
+        "bones": [
+          "text",
+          "buttonfront"
+        ],
+        "slots": [
+          "bbtn_star1",
+          "bbtn_star2",
+          "buybonus_text",
+          "buybonus_texthl",
+          "fx_baseshine_1",
+          "fx_baseshine_2",
+          "fx_baseshine_3",
+          "fx_baseshine_4",
+          "fx_baseshine_5",
+          "fx_ringshine_1",
+          "fx_ringshine_2",
+          "fx_ringshine_3",
+          "fx_ringshine_4",
+          "fx_ringshine_5"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/background/bg.json": {
+    "version": "4.2.43",
+    "bones": 37,
+    "measure": "last_key",
+    "clips": {
+      "base_idle": {
+        "seconds": null,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "base_intro": {
+        "seconds": 1.6667,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate",
+          "physics",
+          "transform"
+        ],
+        "events": []
+      },
+      "base_title": {
+        "seconds": null,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate",
+          "physics",
+          "transform"
+        ],
+        "events": []
+      },
+      "bg_shake": {
+        "seconds": 0.3333,
+        "bones": [
+          "bg_master",
+          "glass_a",
+          "paper_a",
+          "paper_b",
+          "card_a",
+          "glass_b",
+          "glass_c4",
+          "glass_c2",
+          "note_b",
+          "cash_c",
+          "coins_b",
+          "coin_b",
+          "coins_a",
+          "cash_b",
+          "glass_c5"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "bg_zoom_idle": {
+        "seconds": 0.1333,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "physics"
+        ],
+        "events": []
+      },
+      "bg_zoom_in": {
+        "seconds": 2,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "physics"
+        ],
+        "events": []
+      },
+      "bg_zoom_out": {
+        "seconds": 0.5,
+        "bones": [
+          "bg_master"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "physics"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/boxer/boxer.skel": {
+    "version": "4.2.43",
+    "bones": 17,
+    "measure": "runtime",
+    "clips": {
+      "idle": {
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Scale",
+          "PhysicsConstraintWind"
+        ],
+        "bones": [
+          "boxer_master",
+          "upperarm_a"
+        ],
+        "slots": [
+          "arm_a",
+          "arm_a_shd",
+          "arm_b",
+          "arm_b_shd",
+          "glove_hl_a",
+          "glove_hl_b",
+          "head",
+          "head_shd",
+          "torso",
+          "torso_shd"
+        ],
+        "events": []
+      },
+      "land": {
+        "seconds": 0.5,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "PhysicsConstraintMix"
+        ],
+        "bones": [
+          "boxer_master",
+          "arm_b_idle",
+          "bounce",
+          "lowerarm_a",
+          "boxer"
+        ],
+        "slots": [
+          "arm_a",
+          "arm_a_shd",
+          "arm_b",
+          "arm_b_shd",
+          "glove_hl_a",
+          "glove_hl_b",
+          "head",
+          "head_shd",
+          "torso",
+          "torso_shd"
+        ],
+        "events": []
+      },
+      "punch": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Event"
+        ],
+        "bones": [
+          "head",
+          "arm_a",
+          "upperarm_a_punch",
+          "boxer",
+          "upperarm_a",
+          "lowerarm_a"
+        ],
+        "slots": [
+          "arm_a",
+          "arm_a_shd",
+          "arm_b",
+          "arm_b_shd",
+          "glove_hl_a",
+          "glove_hl_b",
+          "head",
+          "head_shd",
+          "torso",
+          "torso_shd"
+        ],
+        "events": [
+          [
+            0.13333,
+            "punch_on"
+          ]
+        ]
+      },
+      "punch2": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "PhysicsConstraintInertia",
+          "PhysicsConstraintStrength",
+          "Event"
+        ],
+        "bones": [
+          "head",
+          "arm_a",
+          "arm_b",
+          "upperarm_a_punch",
+          "arm_b_punch2",
+          "boxer",
+          "arm_b_idle"
+        ],
+        "slots": [
+          "arm_a",
+          "arm_a_shd",
+          "arm_b",
+          "arm_b_shd",
+          "glove_hl_a",
+          "glove_hl_b",
+          "head",
+          "head_shd",
+          "torso",
+          "torso_shd"
+        ],
+        "events": [
+          [
+            0.13333,
+            "punch_on"
+          ]
+        ]
+      },
+      "punch_miss": {
+        "seconds": 0.5,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear",
+          "PhysicsConstraintMix",
+          "Deform",
+          "Event"
+        ],
+        "bones": [
+          "head",
+          "torso",
+          "arm_a",
+          "arm_b",
+          "upperarm_a_punch",
+          "lowerarm_a_punch2",
+          "arm_b_idle",
+          "upperarm_a",
+          "slot_badge",
+          "arm_b_punch2",
+          "glove_a_punch3",
+          "boxer"
+        ],
+        "slots": [
+          "arm_a",
+          "arm_a_shd",
+          "arm_b",
+          "arm_b_shd",
+          "glove_hl_a",
+          "glove_hl_b",
+          "head",
+          "head_shd",
+          "torso",
+          "torso_shd"
+        ],
+        "events": [
+          [
+            0.13333,
+            "punch_on"
+          ]
+        ]
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/coinFountain/coinfountain.json": {
+    "version": "4.2.43",
+    "bones": 147,
+    "measure": "last_key",
+    "clips": {
+      "coin_floor": {
+        "seconds": 3.6667,
+        "bones": [
+          "floor_1_coins_1",
+          "floor_1_coins_2",
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_6",
+          "floor_1_coins_7",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "slots": [
+          "floor_1_coins_1",
+          "floor_1_coins_2",
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_6",
+          "floor_1_coins_7",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_floor_x": {
+        "seconds": 3.6667,
+        "bones": [
+          "floor_1_coins_1",
+          "floor_1_coins_2",
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_6",
+          "floor_1_coins_7",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "slots": [
+          "floor_1_coins_1",
+          "floor_1_coins_2",
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_6",
+          "floor_1_coins_7",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.translatex",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_floor_y": {
+        "seconds": 3.6667,
+        "bones": [
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "slots": [
+          "floor_1_coins_1",
+          "floor_1_coins_2",
+          "floor_1_coins_3",
+          "floor_1_coins_4",
+          "floor_1_coins_5",
+          "floor_1_coins_6",
+          "floor_1_coins_7",
+          "floor_1_coins_8",
+          "floor_1_coins_9",
+          "floor_1_coins_10"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_fountain_1": {
+        "seconds": 1,
+        "bones": [
+          "fountain_1_coins_1",
+          "fountain_1_coins_2",
+          "fountain_1_coins_3",
+          "fountain_1_coins_4",
+          "fountain_1_coins_5",
+          "fountain_1_coins_6",
+          "fountain_1_coins_7",
+          "fountain_1_coins_8"
+        ],
+        "slots": [
+          "fountain_1_coins_1",
+          "fountain_1_coins_2",
+          "fountain_1_coins_3",
+          "fountain_1_coins_4",
+          "fountain_1_coins_5",
+          "fountain_1_coins_6",
+          "fountain_1_coins_7",
+          "fountain_1_coins_8"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_fountain_2": {
+        "seconds": 1.3333,
+        "bones": [
+          "fountain_2_coins_1",
+          "fountain_2_coins_4",
+          "fountain_2_coins_2",
+          "fountain_2_coins_3",
+          "fountain_2_coins_5",
+          "fountain_2_coins_6",
+          "fountain_2_coins_7",
+          "fountain_2_coins_8"
+        ],
+        "slots": [
+          "fountain_2_coins_1",
+          "fountain_2_coins_2",
+          "fountain_2_coins_3",
+          "fountain_2_coins_4",
+          "fountain_2_coins_5",
+          "fountain_2_coins_6",
+          "fountain_2_coins_7",
+          "fountain_2_coins_8"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_fountain_3": {
+        "seconds": 1.6667,
+        "bones": [
+          "fountain_3_coins_1",
+          "fountain_3_coins_4",
+          "fountain_3_coins_2",
+          "fountain_3_coins_3",
+          "fountain_3_coins_5",
+          "fountain_3_coins_6",
+          "fountain_3_coins_7",
+          "fountain_3_coins_8"
+        ],
+        "slots": [
+          "fountain_3_coins_1",
+          "fountain_3_coins_2",
+          "fountain_3_coins_3",
+          "fountain_3_coins_4",
+          "fountain_3_coins_5",
+          "fountain_3_coins_6",
+          "fountain_3_coins_7",
+          "fountain_3_coins_8"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "coin_shower_loop": {
+        "seconds": 1.2333,
+        "bones": [
+          "shower_2_coins_11",
+          "shower_2_coins_12",
+          "shower_2_coins_13",
+          "shower_2_coins_14",
+          "shower_2_coins_15",
+          "shower_2_coins_16",
+          "shower_2_coins_17",
+          "shower_2_coins_18",
+          "shower_2_coins_19",
+          "shower_2_coins_20",
+          "shower_2_coins_1",
+          "shower_2_coins_2",
+          "shower_2_coins_3",
+          "shower_2_coins_4",
+          "shower_2_coins_5",
+          "shower_2_coins_6",
+          "shower_2_coins_7",
+          "shower_2_coins_8",
+          "shower_2_coins_9",
+          "shower_2_coins_10"
+        ],
+        "slots": [
+          "shower_2_coins_1",
+          "shower_2_coins_2",
+          "shower_2_coins_3",
+          "shower_2_coins_4",
+          "shower_2_coins_5",
+          "shower_2_coins_6",
+          "shower_2_coins_7",
+          "shower_2_coins_8",
+          "shower_2_coins_9",
+          "shower_2_coins_10",
+          "shower_2_coins_11",
+          "shower_2_coins_12",
+          "shower_2_coins_13",
+          "shower_2_coins_14",
+          "shower_2_coins_15",
+          "shower_2_coins_16",
+          "shower_2_coins_17",
+          "shower_2_coins_18",
+          "shower_2_coins_19",
+          "shower_2_coins_20"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.alpha",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "note_shower_loop": {
+        "seconds": 4,
+        "bones": [
+          "note_shoot_011",
+          "note_shoot_012",
+          "note_shoot_013",
+          "note_shoot_014",
+          "note_shoot_015",
+          "note_shoot_016",
+          "note_shoot_017",
+          "note_shoot_018",
+          "note_shoot_019",
+          "note_shoot_020"
+        ],
+        "slots": [
+          "note_shoot_011",
+          "note_shoot_012",
+          "note_shoot_013",
+          "note_shoot_014",
+          "note_shoot_015",
+          "note_shoot_016",
+          "note_shoot_017",
+          "note_shoot_018",
+          "note_shoot_019",
+          "note_shoot_020"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.alpha",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "note_shower_special": {
+        "seconds": 3.9981,
+        "bones": [],
+        "slots": [
+          "note_a_01",
+          "note_a_02",
+          "note_a_03",
+          "note_a_04",
+          "note_b_01",
+          "note_b_02",
+          "note_b_03",
+          "note_b_04",
+          "note_path_a1",
+          "note_path_a2",
+          "note_path_a3",
+          "note_path_a4",
+          "note_path_b1",
+          "note_path_b2",
+          "note_path_b3",
+          "note_path_b4"
+        ],
+        "channels": [
+          "attachments",
+          "path",
+          "slots.alpha",
+          "slots.attachment"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/fsIntro/fs_intro.json": {
+    "version": "4.2.43",
+    "bones": 7,
+    "measure": "last_key",
+    "clips": {
+      "fs_idle": {
+        "seconds": null,
+        "bones": [
+          "loader_glove_r"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale"
+        ],
+        "events": []
+      },
+      "fs_intro": {
+        "seconds": null,
+        "bones": [
+          "loader_glove_r"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale"
+        ],
+        "events": []
+      },
+      "fs_outro": {
+        "seconds": 0.7333,
+        "bones": [
+          "loader_glove_l",
+          "loader_glove_r",
+          "loader_glove_l2",
+          "loader_glove_r2"
+        ],
+        "slots": [
+          "loader_glove_l",
+          "loader_glove_r"
+        ],
+        "channels": [
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/loader/loader.json": {
+    "version": "4.2.43",
+    "bones": 13,
+    "measure": "last_key",
+    "clips": {
+      "loader_full": {
+        "seconds": null,
+        "bones": [
+          "loader_dial"
+        ],
+        "slots": [
+          "floorglow_mask"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "loader_idle": {
+        "seconds": 2,
+        "bones": [
+          "loader_floorflash",
+          "loader",
+          "gloves",
+          "loader_glove_r",
+          "loader_glove_r2",
+          "loader_glove_l",
+          "loader_glove_l2"
+        ],
+        "slots": [
+          "floorglow_mask",
+          "loader_stop",
+          "loader_stop2",
+          "loader_stop3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "loader_outro": {
+        "seconds": 2,
+        "bones": [
+          "loader_dial",
+          "loader_floorflash",
+          "loader",
+          "vignette",
+          "loader_glove_r",
+          "loader_glove_l",
+          "loader_glove_l2",
+          "loader_glove_r2",
+          "gloves"
+        ],
+        "slots": [
+          "loader_stop",
+          "loader_stop2",
+          "loader_stop3",
+          "loading",
+          "slot_percent"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.shear",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.alpha",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/reelhouse/rh.json": {
+    "version": "4.2.43",
+    "bones": 209,
+    "measure": "last_key",
+    "clips": {
+      "antic_idle": {
+        "seconds": 1,
+        "bones": [
+          "coin_control",
+          "coin_3",
+          "coin_5",
+          "coin_6",
+          "coin_7",
+          "coin_9",
+          "coin_10",
+          "coin_11",
+          "coin_13",
+          "coin_15",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_07",
+          "note_shoot_09",
+          "note_shoot_010",
+          "note_shoot_06",
+          "note_shoot_08",
+          "note_shoot_01",
+          "note_shoot_02",
+          "note_shoot_04",
+          "note_shoot_03",
+          "note_shoot_05"
+        ],
+        "slots": [
+          "coin_2",
+          "coin_3",
+          "coin_4",
+          "coin_5",
+          "coin_6",
+          "coin_7",
+          "coin_8",
+          "coin_9",
+          "coin_10",
+          "coin_11",
+          "coin_12",
+          "coin_13",
+          "coin_14",
+          "coin_15",
+          "glow_fill",
+          "glow_straight",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "glow_straight6",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_01",
+          "note_shoot_02",
+          "note_shoot_03",
+          "note_shoot_04",
+          "note_shoot_05",
+          "note_shoot_06",
+          "note_shoot_07",
+          "note_shoot_08",
+          "note_shoot_09",
+          "note_shoot_010",
+          "orbs",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2",
+          "rectangle_glow_solid3",
+          "sparks"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgb",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "antic_intro": {
+        "seconds": 0.6667,
+        "bones": [
+          "coin_control",
+          "coin_5",
+          "coin_6",
+          "coin_7",
+          "coin_9",
+          "coin_11",
+          "coin_13",
+          "coin_15",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_01",
+          "note_shoot_02",
+          "note_shoot_09",
+          "note_shoot_04",
+          "note_shoot_05",
+          "note_shoot_06",
+          "note_shoot_07",
+          "note_shoot_08",
+          "note_shoot_03"
+        ],
+        "slots": [
+          "coin_2",
+          "coin_4",
+          "coin_5",
+          "coin_7",
+          "coin_8",
+          "coin_9",
+          "coin_11",
+          "coin_12",
+          "coin_13",
+          "coin_14",
+          "coin_15",
+          "glow_fill",
+          "glow_straight",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "glow_straight6",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_01",
+          "note_shoot_02",
+          "note_shoot_03",
+          "note_shoot_04",
+          "note_shoot_05",
+          "note_shoot_06",
+          "note_shoot_07",
+          "note_shoot_08",
+          "note_shoot_09",
+          "orbs",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2",
+          "rectangle_glow_solid3",
+          "sparks"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgb",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "antic_outro": {
+        "seconds": 0.4667,
+        "bones": [
+          "coin_control",
+          "coin_3",
+          "coin_5",
+          "coin_6",
+          "coin_7",
+          "coin_9",
+          "coin_10",
+          "coin_11",
+          "coin_13",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_02",
+          "note_shoot_01",
+          "note_shoot_03",
+          "note_shoot_04",
+          "note_shoot_05",
+          "note_shoot_06",
+          "note_shoot_07",
+          "note_shoot_08",
+          "note_shoot_09",
+          "note_shoot_010"
+        ],
+        "slots": [
+          "coin_2",
+          "coin_3",
+          "coin_4",
+          "coin_5",
+          "coin_6",
+          "coin_7",
+          "coin_8",
+          "coin_9",
+          "coin_10",
+          "coin_11",
+          "coin_12",
+          "coin_13",
+          "coin_14",
+          "coin_15",
+          "glow_fill",
+          "glow_straight",
+          "glow_straight2",
+          "glow_straight3",
+          "glow_straight4",
+          "glow_straight5",
+          "glow_straight6",
+          "midas_anticipation_twinkle1",
+          "midas_anticipation_twinkle2",
+          "midas_anticipation_twinkle3",
+          "midas_anticipation_twinkle4",
+          "midas_anticipation_twinkle5",
+          "midas_anticipation_twinkle6",
+          "note_shoot_01",
+          "note_shoot_02",
+          "note_shoot_03",
+          "note_shoot_04",
+          "note_shoot_05",
+          "note_shoot_06",
+          "note_shoot_07",
+          "note_shoot_08",
+          "note_shoot_09",
+          "note_shoot_010",
+          "orbs",
+          "rectangle_glow copy",
+          "rectangle_glow copy2",
+          "rectangle_glow_solid2",
+          "rectangle_glow_solid3",
+          "sparks"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_idle": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "collection_counter_green",
+          "collection_frame_base",
+          "collection_frame_top",
+          "slot_prizecollect",
+          "ui_backing_collect"
+        ],
+        "channels": [
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "collector_intro": {
+        "seconds": 0.6667,
+        "bones": [
+          "collection_master",
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r"
+        ],
+        "slots": [
+          "collection_counter_green",
+          "collection_frame_base",
+          "collection_frame_top",
+          "slot_prizecollect",
+          "ui_backing_collect"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "collector_outro": {
+        "seconds": 0.4667,
+        "bones": [
+          "collection_master",
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r"
+        ],
+        "slots": [
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r",
+          "collection_counter_green",
+          "collection_frame_base",
+          "collection_frame_top",
+          "collector_glow",
+          "collector_glow2",
+          "collector_glow3",
+          "collector_glow4",
+          "slot_prizecollect",
+          "ui_backing_collect"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "config_portrait": {
+        "seconds": null,
+        "bones": [
+          "slot_counter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "hns_frame": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "cellframe",
+          "cellframe2"
+        ],
+        "channels": [
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "rh_base": {
+        "seconds": 4,
+        "bones": [],
+        "slots": [
+          "divider",
+          "divider2",
+          "divider3",
+          "divider4",
+          "light_base1",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_base9",
+          "light_base10",
+          "light_base11",
+          "light_base12",
+          "light_base13",
+          "light_base14",
+          "light_base15",
+          "light_base16",
+          "light_base17",
+          "light_base18",
+          "light_base19",
+          "light_base20",
+          "light_base21",
+          "light_base22",
+          "light_base23",
+          "light_base24",
+          "light_base25",
+          "light_base26",
+          "light_base27",
+          "light_base28",
+          "light_base29",
+          "light_base30",
+          "light_base31",
+          "light_base32",
+          "light_base33",
+          "light_base34",
+          "light_base35",
+          "light_base36",
+          "light_base37",
+          "light_base38",
+          "light_base39",
+          "light_base40",
+          "light_base41",
+          "light_base42",
+          "light_base43",
+          "light_base44",
+          "light_base45",
+          "light_base46",
+          "light_base47",
+          "light_base48",
+          "light_base49",
+          "light_base50",
+          "light_base51",
+          "light_base52",
+          "light_base53",
+          "light_base54",
+          "light_base55",
+          "light_base56",
+          "light_base57",
+          "light_base58",
+          "light_base59",
+          "light_base60",
+          "light_base61",
+          "light_base62",
+          "light_base63",
+          "light_base64",
+          "light_base65",
+          "light_base66",
+          "light_base67",
+          "light_base68",
+          "light_base69",
+          "light_base70",
+          "light_base71",
+          "light_base72",
+          "light_base73",
+          "light_base74",
+          "light_base75",
+          "light_base76",
+          "light_base77",
+          "light_base78",
+          "light_base79",
+          "light_base80",
+          "light_glow01",
+          "light_glow2",
+          "light_glow02",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "light_glow9",
+          "light_glow10",
+          "light_glow11",
+          "light_glow12",
+          "light_glow13",
+          "light_glow14",
+          "light_glow15",
+          "light_glow16",
+          "light_glow17",
+          "light_glow18",
+          "light_glow19",
+          "light_glow20",
+          "light_glow21",
+          "light_glow22",
+          "light_glow23",
+          "light_glow24",
+          "light_glow25",
+          "light_glow26",
+          "light_glow27",
+          "light_glow28",
+          "light_glow29",
+          "light_glow30",
+          "light_glow31",
+          "light_glow32",
+          "light_glow33",
+          "light_glow34",
+          "light_glow35",
+          "light_glow36",
+          "light_glow37",
+          "light_glow38",
+          "light_glow39",
+          "light_glow40",
+          "light_glow41",
+          "light_glow42",
+          "light_glow43",
+          "light_glow44",
+          "light_glow45",
+          "light_glow46",
+          "light_glow47",
+          "light_glow48",
+          "light_glow49",
+          "light_glow50",
+          "light_glow51",
+          "light_glow52",
+          "light_glow53",
+          "light_glow54",
+          "light_glow55",
+          "light_glow56",
+          "light_glow57",
+          "light_glow58",
+          "light_glow59",
+          "light_glow60",
+          "light_glow61",
+          "light_glow62",
+          "light_glow63",
+          "light_glow64",
+          "light_glow65",
+          "light_glow66",
+          "light_glow67",
+          "light_glow68",
+          "light_glow69",
+          "light_glow70",
+          "light_glow71",
+          "light_glow72",
+          "light_glow73",
+          "light_glow74",
+          "light_glow75",
+          "light_glow76",
+          "light_glow77",
+          "light_glow78",
+          "light_glow79",
+          "reelhouse_backing_l",
+          "reelhouse_backing_lm",
+          "reelhouse_backing_m",
+          "reelhouse_backing_r",
+          "reelhouse_backing_rm",
+          "rh_base",
+          "rh_corner",
+          "rh_corner2",
+          "rh_neon_glow_blue",
+          "rh_neon_glow_blue2",
+          "rh_neon_glow_bstar_l",
+          "rh_neon_glow_bstar_l2",
+          "rh_neon_glow_bstar_r",
+          "rh_neon_glow_bstar_r2",
+          "rh_neon_glow_pink",
+          "rh_neon_glow_pink2",
+          "rh_neon_glow_ystar_l",
+          "rh_neon_glow_ystar_l2",
+          "rh_neon_glow_ystar_r",
+          "rh_neon_glow_ystar_r2",
+          "rh_neon_off_blue",
+          "rh_neon_off_blue2",
+          "rh_neon_off_bstar_l",
+          "rh_neon_off_bstar_l2",
+          "rh_neon_off_bstar_r",
+          "rh_neon_off_bstar_r2",
+          "rh_neon_off_pink",
+          "rh_neon_off_pink2",
+          "rh_neon_off_ystar_l",
+          "rh_neon_off_ystar_l2",
+          "rh_neon_off_ystar_r",
+          "rh_neon_off_ystar_r2",
+          "rh_pillar_l_base",
+          "rh_pillar_l_mid",
+          "rh_pillar_r_base",
+          "rh_pillar_r_mid",
+          "rh_shd",
+          "rh_shd_l",
+          "rh_shd_r",
+          "rh_top_l_frame",
+          "rh_top_mid",
+          "rh_top_r_frame",
+          "slot_counter",
+          "slot_reels",
+          "slot_reels_top",
+          "slot_reels_top2",
+          "slot_title"
+        ],
+        "channels": [
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgb"
+        ],
+        "events": []
+      },
+      "rh_bonus": {
+        "seconds": 4,
+        "bones": [],
+        "slots": [
+          "collection_frame_base",
+          "collection_frame_top",
+          "divider",
+          "divider2",
+          "divider3",
+          "divider4",
+          "fx_debris",
+          "fx_debris2",
+          "fx_debris3",
+          "fx_debris4",
+          "light_base1",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_base9",
+          "light_base10",
+          "light_base11",
+          "light_base12",
+          "light_base13",
+          "light_base14",
+          "light_base15",
+          "light_base16",
+          "light_base17",
+          "light_base18",
+          "light_base19",
+          "light_base20",
+          "light_base21",
+          "light_base22",
+          "light_base23",
+          "light_base24",
+          "light_base25",
+          "light_base26",
+          "light_base27",
+          "light_base28",
+          "light_base29",
+          "light_base30",
+          "light_base31",
+          "light_base32",
+          "light_base33",
+          "light_base34",
+          "light_base35",
+          "light_base36",
+          "light_base37",
+          "light_base38",
+          "light_base39",
+          "light_base40",
+          "light_base41",
+          "light_base42",
+          "light_base43",
+          "light_base44",
+          "light_base45",
+          "light_base46",
+          "light_base47",
+          "light_base48",
+          "light_base49",
+          "light_base50",
+          "light_base51",
+          "light_base52",
+          "light_base53",
+          "light_base54",
+          "light_base55",
+          "light_base56",
+          "light_base57",
+          "light_base58",
+          "light_base59",
+          "light_base60",
+          "light_base61",
+          "light_base62",
+          "light_base63",
+          "light_base64",
+          "light_base65",
+          "light_base66",
+          "light_base67",
+          "light_base68",
+          "light_base69",
+          "light_base70",
+          "light_base71",
+          "light_base72",
+          "light_base73",
+          "light_base74",
+          "light_base75",
+          "light_base76",
+          "light_base77",
+          "light_base78",
+          "light_base79",
+          "light_base80",
+          "light_glow01",
+          "light_glow2",
+          "light_glow02",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "light_glow9",
+          "light_glow10",
+          "light_glow11",
+          "light_glow12",
+          "light_glow13",
+          "light_glow14",
+          "light_glow15",
+          "light_glow16",
+          "light_glow17",
+          "light_glow18",
+          "light_glow19",
+          "light_glow20",
+          "light_glow21",
+          "light_glow22",
+          "light_glow23",
+          "light_glow24",
+          "light_glow25",
+          "light_glow26",
+          "light_glow27",
+          "light_glow28",
+          "light_glow29",
+          "light_glow30",
+          "light_glow31",
+          "light_glow32",
+          "light_glow33",
+          "light_glow34",
+          "light_glow35",
+          "light_glow36",
+          "light_glow37",
+          "light_glow38",
+          "light_glow39",
+          "light_glow40",
+          "light_glow41",
+          "light_glow42",
+          "light_glow43",
+          "light_glow44",
+          "light_glow45",
+          "light_glow46",
+          "light_glow47",
+          "light_glow48",
+          "light_glow49",
+          "light_glow50",
+          "light_glow51",
+          "light_glow52",
+          "light_glow53",
+          "light_glow54",
+          "light_glow55",
+          "light_glow56",
+          "light_glow57",
+          "light_glow58",
+          "light_glow59",
+          "light_glow60",
+          "light_glow61",
+          "light_glow62",
+          "light_glow63",
+          "light_glow64",
+          "light_glow65",
+          "light_glow66",
+          "light_glow67",
+          "light_glow68",
+          "light_glow69",
+          "light_glow70",
+          "light_glow71",
+          "light_glow72",
+          "light_glow73",
+          "light_glow74",
+          "light_glow75",
+          "light_glow76",
+          "light_glow77",
+          "light_glow78",
+          "light_glow79",
+          "reelhouse_backing_l",
+          "reelhouse_backing_lm",
+          "reelhouse_backing_m",
+          "reelhouse_backing_r",
+          "reelhouse_backing_rm",
+          "rh_base",
+          "rh_corner",
+          "rh_corner2",
+          "rh_neon_glow_blue",
+          "rh_neon_glow_blue2",
+          "rh_neon_glow_bstar_l",
+          "rh_neon_glow_bstar_l2",
+          "rh_neon_glow_bstar_r",
+          "rh_neon_glow_bstar_r2",
+          "rh_neon_glow_pink",
+          "rh_neon_glow_pink2",
+          "rh_neon_glow_ystar_l",
+          "rh_neon_glow_ystar_l2",
+          "rh_neon_glow_ystar_r",
+          "rh_neon_glow_ystar_r2",
+          "rh_neon_off_blue",
+          "rh_neon_off_blue2",
+          "rh_neon_off_bstar_l",
+          "rh_neon_off_bstar_l2",
+          "rh_neon_off_bstar_r",
+          "rh_neon_off_bstar_r2",
+          "rh_neon_off_pink",
+          "rh_neon_off_pink2",
+          "rh_neon_off_ystar_l",
+          "rh_neon_off_ystar_l2",
+          "rh_neon_off_ystar_r",
+          "rh_neon_off_ystar_r2",
+          "rh_pillar_l_base",
+          "rh_pillar_l_mid",
+          "rh_pillar_r_base",
+          "rh_pillar_r_mid",
+          "rh_shd",
+          "rh_shd_l",
+          "rh_shd_r",
+          "rh_top_l_frame",
+          "rh_top_mid",
+          "rh_top_r_frame",
+          "slot_counter",
+          "slot_reels",
+          "slot_reels_top",
+          "slot_reels_top2",
+          "slot_title"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "rh_prize_collect": {
+        "seconds": 1,
+        "bones": [
+          "collection_master",
+          "collection_counter_diamond_r",
+          "collection_counter_diamond_l",
+          "decal_coin_1",
+          "decal_coin_2",
+          "decal_coin_3",
+          "fx_star_01",
+          "fx_star_02",
+          "fx_star_03",
+          "decal_coin_4",
+          "fx_star_04",
+          "fx_star_05",
+          "decal_coin_5",
+          "fx_star_06",
+          "decal_coin_6",
+          "slot_prizecollect",
+          "generic-particle4",
+          "generic-particle3",
+          "generic-particle2",
+          "generic-particle",
+          "generic-particle5",
+          "generic-particle6",
+          "generic-particle7",
+          "generic-particle8",
+          "decal_coin_7",
+          "fx_star_07",
+          "fx_star_08",
+          "decal_coin_8",
+          "fx_star_09",
+          "decal_coin_9",
+          "generic-particle9",
+          "generic-particle10",
+          "generic-particle11",
+          "generic-particle12",
+          "decal_coin_10",
+          "fx_star_010",
+          "fx_star_011",
+          "decal_coin_11",
+          "fx_star_012",
+          "decal_coin_12",
+          "generic-particle13",
+          "generic-particle14",
+          "generic-particle15",
+          "generic-particle16"
+        ],
+        "slots": [
+          "collector_glow",
+          "collector_glow2",
+          "collector_glow3",
+          "collector_glow4",
+          "decal_coin_1",
+          "decal_coin_2",
+          "decal_coin_3",
+          "decal_coin_4",
+          "decal_coin_5",
+          "decal_coin_6",
+          "decal_coin_7",
+          "decal_coin_8",
+          "decal_coin_9",
+          "decal_coin_10",
+          "decal_coin_11",
+          "decal_coin_12",
+          "decal_coin_13",
+          "decal_coin_14",
+          "decal_coin_15",
+          "decal_coin_16",
+          "decal_coin_17",
+          "decal_coin_18",
+          "decal_coin_19",
+          "decal_coin_20",
+          "decal_coin_21",
+          "decal_coin_22",
+          "decal_coin_23",
+          "decal_coin_24",
+          "fx_star_01",
+          "fx_star_02",
+          "fx_star_03",
+          "fx_star_04",
+          "fx_star_05",
+          "fx_star_06",
+          "fx_star_07",
+          "fx_star_08",
+          "fx_star_09",
+          "fx_star_010",
+          "fx_star_011",
+          "fx_star_012",
+          "fx_star_013",
+          "fx_star_014",
+          "fx_star_015",
+          "fx_star_016",
+          "fx_star_017",
+          "fx_star_018",
+          "fx_star_019",
+          "fx_star_020",
+          "fx_star_021",
+          "fx_star_022",
+          "fx_star_023",
+          "fx_star_024",
+          "generic-particle",
+          "generic-particle2",
+          "generic-particle3",
+          "generic-particle4",
+          "generic-particle5",
+          "generic-particle6",
+          "generic-particle7",
+          "generic-particle8",
+          "generic-particle9",
+          "generic-particle10",
+          "generic-particle11",
+          "generic-particle12",
+          "generic-particle13",
+          "generic-particle14",
+          "generic-particle15",
+          "generic-particle16"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "bones.translatex",
+          "bones.translatey",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "rh_punch": {
+        "seconds": null,
+        "bones": [],
+        "slots": [
+          "light_glow01",
+          "light_glow2",
+          "light_glow02",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "light_glow9",
+          "light_glow10",
+          "light_glow11",
+          "light_glow12",
+          "light_glow13",
+          "light_glow14",
+          "light_glow15",
+          "light_glow16",
+          "light_glow17",
+          "light_glow18",
+          "light_glow19",
+          "light_glow20",
+          "light_glow21",
+          "light_glow22",
+          "light_glow23",
+          "light_glow24",
+          "light_glow25",
+          "light_glow26",
+          "light_glow27",
+          "light_glow28",
+          "light_glow29",
+          "light_glow30",
+          "light_glow31",
+          "light_glow32",
+          "light_glow33",
+          "light_glow34",
+          "light_glow35",
+          "light_glow36",
+          "light_glow37",
+          "light_glow38",
+          "light_glow39",
+          "light_glow40",
+          "light_glow41",
+          "light_glow42",
+          "light_glow43",
+          "light_glow44",
+          "light_glow45",
+          "light_glow46",
+          "light_glow47",
+          "light_glow48",
+          "light_glow49",
+          "light_glow50",
+          "light_glow51",
+          "light_glow52",
+          "light_glow53",
+          "light_glow54",
+          "light_glow55",
+          "light_glow56",
+          "light_glow57",
+          "light_glow58",
+          "light_glow59",
+          "light_glow60",
+          "light_glow61",
+          "light_glow62",
+          "light_glow63",
+          "light_glow64",
+          "light_glow65",
+          "light_glow66",
+          "light_glow67",
+          "light_glow68",
+          "light_glow69",
+          "light_glow70",
+          "light_glow71",
+          "light_glow72",
+          "light_glow73",
+          "light_glow74",
+          "light_glow75",
+          "light_glow76",
+          "light_glow77",
+          "light_glow78",
+          "light_glow79"
+        ],
+        "channels": [
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "rh_shake": {
+        "seconds": 0.4667,
+        "bones": [
+          "reelhouse_master",
+          "slot_counter",
+          "collection_master",
+          "slot_title",
+          "fx_debris4"
+        ],
+        "slots": [
+          "fx_debris",
+          "fx_debris2",
+          "fx_debris3",
+          "fx_debris4",
+          "light_glow01",
+          "light_glow2",
+          "light_glow02",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "light_glow9",
+          "light_glow10",
+          "light_glow11",
+          "light_glow12",
+          "light_glow13",
+          "light_glow14",
+          "light_glow15",
+          "light_glow16",
+          "light_glow17",
+          "light_glow18",
+          "light_glow19",
+          "light_glow20",
+          "light_glow21",
+          "light_glow22",
+          "light_glow23",
+          "light_glow24",
+          "light_glow25",
+          "light_glow26",
+          "light_glow27",
+          "light_glow28",
+          "light_glow29",
+          "light_glow30",
+          "light_glow31",
+          "light_glow32",
+          "light_glow33",
+          "light_glow34",
+          "light_glow35",
+          "light_glow36",
+          "light_glow37",
+          "light_glow38",
+          "light_glow39",
+          "light_glow40",
+          "light_glow41",
+          "light_glow42",
+          "light_glow43",
+          "light_glow44",
+          "light_glow45",
+          "light_glow46",
+          "light_glow47",
+          "light_glow48",
+          "light_glow49",
+          "light_glow50",
+          "light_glow51",
+          "light_glow52",
+          "light_glow53",
+          "light_glow54",
+          "light_glow55",
+          "light_glow56",
+          "light_glow57",
+          "light_glow58",
+          "light_glow59",
+          "light_glow60",
+          "light_glow61",
+          "light_glow62",
+          "light_glow63",
+          "light_glow64",
+          "light_glow65",
+          "light_glow66",
+          "light_glow67",
+          "light_glow68",
+          "light_glow69",
+          "light_glow70",
+          "light_glow71",
+          "light_glow72",
+          "light_glow73",
+          "light_glow74",
+          "light_glow75",
+          "light_glow76",
+          "light_glow77",
+          "light_glow78",
+          "light_glow79",
+          "rh_neon_glow_blue",
+          "rh_neon_glow_blue2",
+          "rh_neon_glow_bstar_l",
+          "rh_neon_glow_bstar_l2",
+          "rh_neon_glow_bstar_r",
+          "rh_neon_glow_bstar_r2",
+          "rh_neon_glow_pink",
+          "rh_neon_glow_pink2",
+          "rh_neon_glow_ystar_l",
+          "rh_neon_glow_ystar_l2",
+          "rh_neon_glow_ystar_r",
+          "rh_neon_glow_ystar_r2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "rh_zoom_idle": {
+        "seconds": 0.1333,
+        "bones": [
+          "reelhouse_master",
+          "slot_counter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "rh_zoom_in": {
+        "seconds": 2,
+        "bones": [
+          "reelhouse_master",
+          "slot_counter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "bones.translate"
+        ],
+        "events": []
+      },
+      "rh_zoom_out": {
+        "seconds": 0.5,
+        "bones": [
+          "reelhouse_master",
+          "slot_counter"
+        ],
+        "slots": [],
+        "channels": [
+          "bones.scale",
+          "bones.translate"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/symbolsNew/symbols.skel": {
+    "version": "4.2.43",
+    "bones": 149,
+    "measure": "runtime",
+    "clips": {
+      "dissolve": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "dynamite_active": {
+        "seconds": 1.6,
+        "channels": [
+          "RGBA2",
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Sequence",
+          "DrawOrder",
+          "Event"
+        ],
+        "bones": [
+          "badges_master",
+          "fx_dissolve",
+          "prize",
+          "badge_dynamite2",
+          "slot_prizevalue",
+          "prize_cash1",
+          "prize_cash2",
+          "prize_cash3",
+          "prize_cash4",
+          "prize_cash5",
+          "prize_cash6",
+          "coin1",
+          "coin2",
+          "coin3",
+          "coin5",
+          "coin4",
+          "coin6",
+          "slot_badges"
+        ],
+        "slots": [
+          "badge_dynamite",
+          "bage_base_backing",
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin5",
+          "coin5_hl",
+          "coin6",
+          "coin6_hl",
+          "coin_hl",
+          "fx_dissolve",
+          "fx_dynamite",
+          "fx_punch_01",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_mid_cash1",
+          "prize_mid_cash2",
+          "prize_mid_cash3",
+          "prize_mid_cash4",
+          "prize_mid_cash5",
+          "prize_mid_cash6",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": [
+          [
+            0.2,
+            "prize_collect"
+          ]
+        ]
+      },
+      "h1_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "h1_glasses",
+          "highs_punched_squish",
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "fx_star4",
+          "bone",
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "fx_star4",
+          "h1_body",
+          "h1_body_SHD",
+          "h1_glasses",
+          "h1_glasses2",
+          "h1_head",
+          "h1_head_SHD",
+          "h1_head_smile"
+        ],
+        "events": []
+      },
+      "h1_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h1_body",
+          "h1_body_SHD",
+          "h1_glasses",
+          "h1_head",
+          "h1_head_SHD"
+        ],
+        "events": []
+      },
+      "h1_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence"
+        ],
+        "bones": [
+          "highs_master",
+          "h1_glasses",
+          "h1_head",
+          "h1_head_smile",
+          "h1_bow1",
+          "h1_brow2",
+          "coin1",
+          "coin2",
+          "coin3",
+          "coin4",
+          "coin5",
+          "coin6",
+          "h1_body_SHD",
+          "h1_head_SHD"
+        ],
+        "slots": [
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin5",
+          "coin5_hl",
+          "coin6",
+          "coin6_hl",
+          "coin_hl",
+          "h1_body",
+          "h1_body_SHD",
+          "h1_glasses",
+          "h1_glasses2",
+          "h1_head",
+          "h1_head_SHD",
+          "h1_head_smile"
+        ],
+        "events": []
+      },
+      "h2_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale",
+          "Sequence",
+          "Deform",
+          "DrawOrder"
+        ],
+        "bones": [
+          "h2_body",
+          "h2_head",
+          "h2_arm",
+          "h2_finger",
+          "h2_punchd_glasses",
+          "h2_arm2",
+          "fx_star3",
+          "fx_star2",
+          "fx_star1",
+          "h2_ticker_rollSHD",
+          "highs_punched_squish",
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "h2_arm",
+          "h2_body",
+          "h2_bodySHD",
+          "h2_brow_l",
+          "h2_brow_r",
+          "h2_cards",
+          "h2_eyes",
+          "h2_finger",
+          "h2_fingerSHD",
+          "h2_head",
+          "h2_headSHD",
+          "h2_machine",
+          "h2_machineSHD",
+          "h2_ticker_rollSHD"
+        ],
+        "events": []
+      },
+      "h2_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h2_arm",
+          "h2_body",
+          "h2_bodySHD",
+          "h2_brow_l",
+          "h2_brow_r",
+          "h2_cards",
+          "h2_eyes",
+          "h2_finger",
+          "h2_head",
+          "h2_headSHD",
+          "h2_machine",
+          "h2_machineSHD",
+          "h2_ticker_rollSHD"
+        ],
+        "events": []
+      },
+      "h2_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate"
+        ],
+        "bones": [
+          "highs_master",
+          "h2_head",
+          "h2_finger",
+          "h2_arm",
+          "h2_body",
+          "h2_arm2",
+          "h2_mouth",
+          "h2_finger2",
+          "h2_bodySHD",
+          "h2_machineSHD",
+          "h2_ticker_rollSHD",
+          "h2_headSHD",
+          "h2_fingerSHD",
+          "h2_brow_l",
+          "h2_brow_r"
+        ],
+        "slots": [
+          "h2_arm",
+          "h2_body",
+          "h2_bodySHD",
+          "h2_brow_l",
+          "h2_brow_r",
+          "h2_cards",
+          "h2_eyes",
+          "h2_finger",
+          "h2_fingerSHD",
+          "h2_head",
+          "h2_headSHD",
+          "h2_machine",
+          "h2_machineSHD",
+          "h2_ticker_rollSHD"
+        ],
+        "events": []
+      },
+      "h3_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "RGBA2",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "h3_club",
+          "h3_head",
+          "fx_star3",
+          "fx_star1",
+          "fx_stars",
+          "h3_hat",
+          "h3_wire",
+          "highs_punched_squish",
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "fx_star1",
+          "fx_star3",
+          "h3_body",
+          "h3_body_SHD",
+          "h3_brow_l",
+          "h3_brow_r",
+          "h3_club",
+          "h3_club_SHD",
+          "h3_eyes",
+          "h3_hat",
+          "h3_hat_SHD",
+          "h3_head",
+          "h3_head_SHD",
+          "h3_wire",
+          "h3_wire_SHD"
+        ],
+        "events": []
+      },
+      "h3_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h3_body",
+          "h3_body_SHD",
+          "h3_brow_l",
+          "h3_brow_r",
+          "h3_club",
+          "h3_club_SHD",
+          "h3_eyes",
+          "h3_hat",
+          "h3_hat_SHD",
+          "h3_head",
+          "h3_head_SHD",
+          "h3_wire",
+          "h3_wire_SHD"
+        ],
+        "events": []
+      },
+      "h3_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "DrawOrder"
+        ],
+        "bones": [
+          "highs_master",
+          "h3_head",
+          "h3_club",
+          "h3_hat",
+          "h3_brow_r",
+          "h3_brow_l",
+          "h3_club_move",
+          "h3_body_SHD",
+          "h3_club_SHD",
+          "h3_head_SHD",
+          "h3_hat_SHD",
+          "h3_wire",
+          "h3_wire_SHD"
+        ],
+        "slots": [
+          "h3_body",
+          "h3_body_SHD",
+          "h3_brow_l",
+          "h3_brow_r",
+          "h3_club",
+          "h3_club_SHD",
+          "h3_eyes",
+          "h3_hat",
+          "h3_hat_SHD",
+          "h3_head",
+          "h3_head_SHD",
+          "h3_wire",
+          "h3_wire_SHD"
+        ],
+        "events": []
+      },
+      "h4_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "h4_head",
+          "h4_punchedneck",
+          "h4_punched_handright2",
+          "h4_punched_handright4",
+          "h4_punched_handright5",
+          "h4_punched_handleft3",
+          "h4_punched_handleft2",
+          "h4_punched_handleft4",
+          "fx_star1",
+          "highs_punched_squish",
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "fx_star1",
+          "h4_body",
+          "h4_body_SHD",
+          "h4_brow_l",
+          "h4_brow_r",
+          "h4_eyes_open",
+          "h4_finger",
+          "h4_finger_SHD",
+          "h4_hand",
+          "h4_hand_SHD",
+          "h4_head",
+          "h4_head_SHD",
+          "h4_punched_handleft",
+          "h4_punched_handleft2",
+          "h4_punched_handright",
+          "h4_punched_handright_SHD"
+        ],
+        "events": []
+      },
+      "h4_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h4_body",
+          "h4_body_SHD",
+          "h4_brow_l",
+          "h4_brow_r",
+          "h4_eyes_open",
+          "h4_finger",
+          "h4_finger_SHD",
+          "h4_hand",
+          "h4_hand_SHD",
+          "h4_head",
+          "h4_head_SHD"
+        ],
+        "events": []
+      },
+      "h4_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "Deform"
+        ],
+        "bones": [
+          "highs_master",
+          "h4_hand_move",
+          "h4_finger",
+          "h4_head",
+          "h4_brow_r",
+          "h4_brow_l",
+          "h4_hand_mesh",
+          "h4_finger2",
+          "h4_head_SHD",
+          "h4_finger_SHD",
+          "h4_hand_SHD",
+          "h4_body_SHD"
+        ],
+        "slots": [
+          "h4_body",
+          "h4_body_SHD",
+          "h4_brow_l",
+          "h4_brow_r",
+          "h4_eyes_open",
+          "h4_finger",
+          "h4_finger_SHD",
+          "h4_hand",
+          "h4_hand_SHD",
+          "h4_head",
+          "h4_head_SHD",
+          "h4_mouth_oo",
+          "h4_punched_handleft",
+          "h4_punched_handleft2",
+          "h4_punched_handright",
+          "h4_punched_handright_SHD"
+        ],
+        "events": []
+      },
+      "l1_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "l1",
+          "l1_hl",
+          "l1_shd"
+        ],
+        "events": []
+      },
+      "l1_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l1",
+          "l1_shd"
+        ],
+        "events": []
+      },
+      "l1_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Scale",
+          "Rotate"
+        ],
+        "bones": [
+          "lows_master",
+          "l1"
+        ],
+        "slots": [
+          "l1",
+          "l1_hl",
+          "l1_shd"
+        ],
+        "events": []
+      },
+      "l2_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "l2",
+          "l2_shd"
+        ],
+        "events": []
+      },
+      "l2_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l2",
+          "l2_shd"
+        ],
+        "events": []
+      },
+      "l2_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate"
+        ],
+        "bones": [
+          "lows_master",
+          "l2"
+        ],
+        "slots": [
+          "l2",
+          "l2_shd"
+        ],
+        "events": []
+      },
+      "l3_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "l3",
+          "l3_shd"
+        ],
+        "events": []
+      },
+      "l3_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l3",
+          "l3_shd",
+          "l4_shd"
+        ],
+        "events": []
+      },
+      "l3_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "l3",
+          "lows_master"
+        ],
+        "slots": [
+          "l3",
+          "l3_shd"
+        ],
+        "events": []
+      },
+      "l4_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "fx_dissolve"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "fx_punch_01",
+          "l4",
+          "l4_shd"
+        ],
+        "events": []
+      },
+      "l4_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l4",
+          "l4_shd"
+        ],
+        "events": []
+      },
+      "l4_win": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "l4",
+          "lows_master"
+        ],
+        "slots": [
+          "l4",
+          "l4_shd"
+        ],
+        "events": []
+      },
+      "magnet_active": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Inherit",
+          "Translate",
+          "Scale",
+          "IkConstraint",
+          "PathConstraintPosition",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "badge_magnet",
+          "badges_master"
+        ],
+        "slots": [
+          "badge_magnet",
+          "bage_base_backing",
+          "fx_lightning_a_01",
+          "fx_lightning_a_02",
+          "fx_lightning_b_01",
+          "fx_lightning_b_02",
+          "fx_lightning_c_01",
+          "fx_lightning_d_01",
+          "fx_magpow_1",
+          "fx_magpow_2",
+          "line",
+          "line2",
+          "magnet_path",
+          "prize_base"
+        ],
+        "events": [
+          [
+            0.3,
+            "mag_move"
+          ]
+        ]
+      },
+      "multiplier_idle": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "m_shine",
+          "m_sqframe",
+          "m_sqframe2",
+          "slot_multiplier"
+        ],
+        "events": []
+      },
+      "multiplier_up": {
+        "seconds": 0.26667,
+        "channels": [
+          "Attachment",
+          "Scale"
+        ],
+        "bones": [
+          "slot_multiplier"
+        ],
+        "slots": [
+          "m_sqframe",
+          "m_sqframe2",
+          "slot_multiplier"
+        ],
+        "events": []
+      },
+      "null_dodge": {
+        "seconds": 0.36667,
+        "channels": [
+          "Attachment",
+          "TranslateY",
+          "Scale"
+        ],
+        "bones": [
+          "null"
+        ],
+        "slots": [
+          "null",
+          "null_SHD"
+        ],
+        "events": []
+      },
+      "null_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "null",
+          "null_SHD"
+        ],
+        "events": []
+      },
+      "prize_broken": {
+        "seconds": 0,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "slot_prizevalue",
+          "prize",
+          "prize_cash4",
+          "prize_cash3",
+          "prize_cash2",
+          "prize_cash1",
+          "prize_cash5",
+          "prize_cash6",
+          "coin6",
+          "coin2",
+          "coin1",
+          "coin3",
+          "coin5",
+          "coin4",
+          "slot_badges"
+        ],
+        "slots": [
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin5",
+          "coin5_hl",
+          "coin6",
+          "coin6_hl",
+          "coin_hl",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_mid_cash1",
+          "prize_mid_cash2",
+          "prize_mid_cash3",
+          "prize_mid_cash4",
+          "prize_mid_cash5",
+          "prize_mid_cash6",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "prize_collection": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Sequence",
+          "Event"
+        ],
+        "bones": [
+          "prize",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_cash_insert"
+        ],
+        "slots": [
+          "diamond_1",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_mid_cash1",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": [
+          [
+            0.4,
+            "prize_collect"
+          ]
+        ]
+      },
+      "prize_dissolve": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Shear",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "slot_prizevalue",
+          "prize_shake",
+          "slot_badges"
+        ],
+        "slots": [
+          "fx_dissolve",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue",
+          "smoke_0"
+        ],
+        "events": []
+      },
+      "prize_empty": {
+        "seconds": 0,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "prize_arm",
+          "prize_base",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "prize_idle": {
+        "seconds": 0.26667,
+        "channels": [
+          "Attachment",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "prize_land": {
+        "seconds": 0.53333,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "prize_shake",
+          "prize_arm"
+        ],
+        "slots": [
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "prize_multiplied": {
+        "seconds": 0.53333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Scale",
+          "Translate",
+          "Sequence",
+          "DrawOrder",
+          "Event"
+        ],
+        "bones": [
+          "prize_cash1",
+          "prize_cash2",
+          "prize_cash3",
+          "coin1",
+          "coin2",
+          "coin3",
+          "coin4",
+          "slot_prizevalue",
+          "slot_multi_r",
+          "h2_arm",
+          "prize_holder",
+          "slot_multi_l",
+          "slot_badges"
+        ],
+        "slots": [
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin_hl",
+          "diamond_1",
+          "diamond_2",
+          "diamond_3",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_shd",
+          "slot_badges",
+          "slot_multi_l",
+          "slot_multi_r",
+          "slot_prizevalue"
+        ],
+        "events": [
+          [
+            0.3,
+            "prize_multiplied"
+          ]
+        ]
+      },
+      "prize_punched": {
+        "seconds": 0.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "TranslateX",
+          "TranslateY",
+          "Sequence",
+          "DrawOrder",
+          "Event"
+        ],
+        "bones": [
+          "slot_prizevalue",
+          "prize",
+          "prize_cash4",
+          "prize_cash3",
+          "prize_cash2",
+          "prize_cash1",
+          "prize_cash5",
+          "prize_cash6",
+          "coin6",
+          "coin2",
+          "coin1",
+          "coin3",
+          "coin5",
+          "coin4",
+          "fx_dissolve"
+        ],
+        "slots": [
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin5",
+          "coin5_hl",
+          "coin6",
+          "coin6_hl",
+          "coin_hl",
+          "fx_dissolve",
+          "fx_punch_01",
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_mid_cash1",
+          "prize_mid_cash2",
+          "prize_mid_cash3",
+          "prize_mid_cash4",
+          "prize_mid_cash5",
+          "prize_mid_cash6",
+          "prize_punched_coins_bk",
+          "prize_punched_coins_fnt",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": [
+          [
+            0.2,
+            "prize_collect"
+          ]
+        ]
+      },
+      "prize_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "prize_sticky_idle": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "fx_sticky_01"
+        ],
+        "events": []
+      },
+      "prize_win": {
+        "seconds": 2,
+        "channels": [
+          "Attachment",
+          "Alpha",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "prize_master",
+          "prize_shake",
+          "prize_arm"
+        ],
+        "slots": [
+          "prize_arm",
+          "prize_base",
+          "prize_holder",
+          "prize_icon_a",
+          "prize_icon_b",
+          "prize_icon_c",
+          "prize_shd",
+          "slot_badges",
+          "slot_prizevalue"
+        ],
+        "events": []
+      },
+      "spotlight": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "sq_spotlight",
+          "sq_spotlight2"
+        ],
+        "events": []
+      },
+      "archive/h1_punched_old": {
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "h1_glasses",
+          "highs_punched_squish",
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "fx_star4",
+          "bone"
+        ],
+        "slots": [
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "fx_star4",
+          "h1_body",
+          "h1_body_SHD",
+          "h1_glasses",
+          "h1_glasses2",
+          "h1_head",
+          "h1_head_SHD",
+          "h1_head_smile",
+          "coin1",
+          "coin1_hl",
+          "coin2",
+          "coin3",
+          "coin3_hl",
+          "coin4",
+          "coin4_hl",
+          "coin5",
+          "coin5_hl",
+          "coin6",
+          "coin6_hl",
+          "coin_hl"
+        ],
+        "events": []
+      },
+      "archive/h2_punched_old": {
+        "seconds": 0.46667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "Sequence",
+          "Deform",
+          "DrawOrder"
+        ],
+        "bones": [
+          "highs_punched_squish",
+          "h2_body",
+          "h2_head",
+          "h2_arm",
+          "h2_finger",
+          "h2_punchd_glasses",
+          "h2_arm2",
+          "fx_star3",
+          "fx_star2",
+          "fx_star1",
+          "h2_ticker_rollSHD"
+        ],
+        "slots": [
+          "fx_star1",
+          "fx_star2",
+          "fx_star3",
+          "h2_arm",
+          "h2_body",
+          "h2_bodySHD",
+          "h2_brow_l",
+          "h2_brow_r",
+          "h2_cards",
+          "h2_eyes",
+          "h2_finger",
+          "h2_fingerSHD",
+          "h2_head",
+          "h2_headSHD",
+          "h2_machine",
+          "h2_machineSHD",
+          "h2_ticker_rollSHD"
+        ],
+        "events": []
+      },
+      "archive/h3_punched_old": {
+        "seconds": 0.46667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "RGBA2",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence",
+          "DrawOrder"
+        ],
+        "bones": [
+          "highs_punched_squish",
+          "h3_club",
+          "h3_head",
+          "fx_star3",
+          "fx_star1",
+          "fx_stars",
+          "h3_hat",
+          "h3_wire"
+        ],
+        "slots": [
+          "fx_star1",
+          "fx_star3",
+          "h3_body",
+          "h3_body_SHD",
+          "h3_brow_l",
+          "h3_brow_r",
+          "h3_club",
+          "h3_club_SHD",
+          "h3_eyes",
+          "h3_hat",
+          "h3_hat_SHD",
+          "h3_head",
+          "h3_head_SHD",
+          "h3_wire",
+          "h3_wire_SHD"
+        ],
+        "events": []
+      },
+      "archive/h4_punched_old": {
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate",
+          "Sequence"
+        ],
+        "bones": [
+          "highs_punched_squish",
+          "h4_head",
+          "h4_punchedneck",
+          "h4_punched_handright2",
+          "h4_punched_handright4",
+          "h4_punched_handright5",
+          "h4_punched_handleft3",
+          "h4_punched_handleft2",
+          "h4_punched_handleft4",
+          "fx_star1"
+        ],
+        "slots": [
+          "fx_star1",
+          "h4_body",
+          "h4_body_SHD",
+          "h4_brow_l",
+          "h4_brow_r",
+          "h4_eyes_open",
+          "h4_finger",
+          "h4_finger_SHD",
+          "h4_hand",
+          "h4_hand_SHD",
+          "h4_head",
+          "h4_head_SHD",
+          "h4_punched_handleft",
+          "h4_punched_handleft2",
+          "h4_punched_handright",
+          "h4_punched_handright_SHD"
+        ],
+        "events": []
+      },
+      "archive/magnet_loop": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Alpha",
+          "Translate",
+          "PathConstraintPosition",
+          "Sequence"
+        ],
+        "bones": [
+          "bone_fxcontroller"
+        ],
+        "slots": [
+          "badge_magnet",
+          "bage_base_backing",
+          "fx_lightning_a_01",
+          "fx_lightning_a_02",
+          "fx_lightning_b_01",
+          "fx_lightning_b_02",
+          "fx_lightning_c_01",
+          "fx_lightning_d_01",
+          "fx_magpow_1",
+          "fx_magpow_2",
+          "line",
+          "line2",
+          "magnet_path",
+          "prize_base"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/title/title.json": {
+    "version": "4.2.43",
+    "bones": 28,
+    "measure": "last_key",
+    "clips": {
+      "splash_idle": {
+        "seconds": null,
+        "bones": [
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "backer_title_b",
+          "backer_title_c",
+          "icon_a",
+          "icon_b",
+          "icon_c",
+          "slot_text_a",
+          "slot_text_b",
+          "slot_text_c",
+          "splashFrame",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_a",
+          "title_b",
+          "title_c"
+        ],
+        "channels": [
+          "bones.translate",
+          "slots.attachment"
+        ],
+        "events": []
+      },
+      "splash_idle_portrait": {
+        "seconds": 12.6333,
+        "bones": [
+          "splash_frame_a",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "backer_title_b",
+          "backer_title_c",
+          "icon_a",
+          "icon_b",
+          "icon_c",
+          "slot_text_a",
+          "slot_text_b",
+          "slot_text_c",
+          "splashFrame",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_a",
+          "title_b",
+          "title_c"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "splash_intro": {
+        "seconds": 1.4,
+        "bones": [
+          "splash_frame_a",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "backer_title_b",
+          "backer_title_c",
+          "icon_a",
+          "icon_b",
+          "icon_c",
+          "slot_text_a",
+          "slot_text_b",
+          "slot_text_c",
+          "splashFrame",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_a",
+          "title_b",
+          "title_c"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "splash_intro_portrait": {
+        "seconds": 1.0667,
+        "bones": [
+          "splash_frame_a",
+          "splash_frame_c",
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "icon_a",
+          "slot_text_a",
+          "splashFrame",
+          "title_a"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "splash_outro": {
+        "seconds": 1.0333,
+        "bones": [
+          "splash_frame_a",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "backer_title_b",
+          "backer_title_c",
+          "icon_a",
+          "icon_b",
+          "icon_c",
+          "slot_text_a",
+          "slot_text_b",
+          "slot_text_c",
+          "splashFrame",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_a",
+          "title_b",
+          "title_broken",
+          "title_c"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "splash_outro_portrait": {
+        "seconds": 0.6667,
+        "bones": [
+          "splash_frame_a",
+          "splash_frame_c",
+          "splash_frame_b",
+          "title_master"
+        ],
+        "slots": [
+          "backer_title_a",
+          "backer_title_b",
+          "backer_title_c",
+          "icon_a",
+          "icon_b",
+          "icon_c",
+          "slot_text_a",
+          "slot_text_b",
+          "slot_text_c",
+          "splashFrame",
+          "splash_frame_b",
+          "splash_frame_c",
+          "title_a",
+          "title_b",
+          "title_broken",
+          "title_c"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.rgba",
+          "slots.rgba2"
+        ],
+        "events": []
+      },
+      "title_idle": {
+        "seconds": 2,
+        "bones": [],
+        "slots": [
+          "arrow_glow",
+          "bb_glow",
+          "ii_glow",
+          "star_bl_glow",
+          "star_br_glow",
+          "star_yl1_glow",
+          "star_yl2_glow",
+          "star_yr1_glow",
+          "title_broken",
+          "vegas_glow"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "title_intro": {
+        "seconds": 1.3333,
+        "bones": [
+          "title_master",
+          "fx_star_03",
+          "fx_star_02",
+          "fx_star_01",
+          "title_punch_move"
+        ],
+        "slots": [
+          "arrow_glow",
+          "bb_glow",
+          "fx_debris_0",
+          "fx_punch_01",
+          "fx_star_01",
+          "fx_star_02",
+          "fx_star_03",
+          "ii_glow",
+          "star_bl_glow",
+          "star_br_glow",
+          "star_yl1_glow",
+          "star_yl2_glow",
+          "star_yr1_glow",
+          "title_broken",
+          "vegas_glow"
+        ],
+        "channels": [
+          "attachments",
+          "bones.rotate",
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "title_rh_idle": {
+        "seconds": 4,
+        "bones": [],
+        "slots": [
+          "arrow_glow",
+          "bb_glow",
+          "ii_glow",
+          "star_bl_glow",
+          "star_br_glow",
+          "star_yl1_glow",
+          "star_yl2_glow",
+          "star_yr1_glow",
+          "title_broken",
+          "vegas_glow"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://twist.live.engine.io/48-bank-basher-2/v14/assets/spines/ui_counter/ui_counters.json": {
+    "version": "4.2.43",
+    "bones": 40,
+    "measure": "last_key",
+    "clips": {
+      "coin1_empty": {
+        "seconds": 0.1667,
+        "bones": [
+          "holdnspin_coin_shd"
+        ],
+        "slots": [
+          "holdnspin_coin",
+          "holdnspin_coin_shd"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin1_full": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin",
+          "holdnspin_coin_shd"
+        ],
+        "slots": [
+          "holdnspin_coin",
+          "holdnspin_coin_hl",
+          "holdnspin_coin_shd"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin2_empty": {
+        "seconds": 0.1667,
+        "bones": [
+          "holdnspin_coin_shd2"
+        ],
+        "slots": [
+          "holdnspin_coin2",
+          "holdnspin_coin_shd2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin2_full": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin2",
+          "holdnspin_coin_shd2"
+        ],
+        "slots": [
+          "holdnspin_coin2",
+          "holdnspin_coin2_hl",
+          "holdnspin_coin_shd2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin3_empty": {
+        "seconds": 0.1667,
+        "bones": [
+          "holdnspin_coin_shd3"
+        ],
+        "slots": [
+          "holdnspin_coin3",
+          "holdnspin_coin_shd3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin3_full": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin3",
+          "holdnspin_coin_shd3"
+        ],
+        "slots": [
+          "holdnspin_coin3",
+          "holdnspin_coin3_hl",
+          "holdnspin_coin_shd3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin_reset_1": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin",
+          "holdnspin_coin_shd"
+        ],
+        "slots": [
+          "holdnspin_coin",
+          "holdnspin_coin_hl",
+          "holdnspin_coin_shd"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin_reset_2": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin2",
+          "holdnspin_coin_shd2"
+        ],
+        "slots": [
+          "holdnspin_coin2",
+          "holdnspin_coin2_hl",
+          "holdnspin_coin_shd2"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "coin_reset_3": {
+        "seconds": 0.6333,
+        "bones": [
+          "holdnspin_coin_shd3",
+          "holdnspin_coin3"
+        ],
+        "slots": [
+          "holdnspin_coin3",
+          "holdnspin_coin3_hl",
+          "holdnspin_coin_shd3"
+        ],
+        "channels": [
+          "attachments",
+          "bones.scale",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "holdspin_idle": {
+        "seconds": 3.3333,
+        "bones": [],
+        "slots": [
+          "hns_dressing",
+          "hns_dressing_starb",
+          "hns_dressing_stary",
+          "holdnspin_coin2_hl",
+          "holdnspin_coin3",
+          "holdnspin_coin3_hl",
+          "holdnspin_coin_hl",
+          "holdnspin_counter_slot",
+          "holdnspin_counter_slot2",
+          "holdnspin_counter_slot3",
+          "holdnspin_diamond",
+          "holdnspin_frame_l",
+          "holdnspin_frame_r",
+          "holdnspin_green",
+          "holdnspin_green_top",
+          "holdnspin_top",
+          "light_base",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_glow",
+          "light_glow2",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "ui_backing_hns"
+        ],
+        "channels": [
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "holdspin_intro": {
+        "seconds": 0.5333,
+        "bones": [
+          "holdnspin_master",
+          "holdnspin_diamond"
+        ],
+        "slots": [
+          "hns_dressing",
+          "hns_dressing_starb",
+          "hns_dressing_stary",
+          "holdnspin_coin",
+          "holdnspin_coin2",
+          "holdnspin_coin2_hl",
+          "holdnspin_coin3",
+          "holdnspin_coin3_hl",
+          "holdnspin_coin_hl",
+          "holdnspin_coin_shd",
+          "holdnspin_coin_shd2",
+          "holdnspin_coin_shd3",
+          "holdnspin_counter_slot",
+          "holdnspin_counter_slot2",
+          "holdnspin_counter_slot3",
+          "holdnspin_diamond",
+          "holdnspin_frame_l",
+          "holdnspin_frame_mobile",
+          "holdnspin_frame_r",
+          "holdnspin_green",
+          "holdnspin_green_top",
+          "holdnspin_top",
+          "light_base",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_glow",
+          "light_glow2",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "ui_backing_hns"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "holdspin_outro": {
+        "seconds": 0.4667,
+        "bones": [
+          "holdnspin_master",
+          "holdnspin_diamond",
+          "hold_n_spin_dressing"
+        ],
+        "slots": [
+          "hns_dressing",
+          "hns_dressing_starb",
+          "hns_dressing_stary",
+          "holdnspin_coin",
+          "holdnspin_coin2",
+          "holdnspin_coin2_hl",
+          "holdnspin_coin3",
+          "holdnspin_coin3_hl",
+          "holdnspin_coin_hl",
+          "holdnspin_coin_shd",
+          "holdnspin_coin_shd2",
+          "holdnspin_coin_shd3",
+          "holdnspin_counter_slot",
+          "holdnspin_counter_slot2",
+          "holdnspin_counter_slot3",
+          "holdnspin_diamond",
+          "holdnspin_frame_l",
+          "holdnspin_frame_mobile",
+          "holdnspin_frame_r",
+          "holdnspin_green",
+          "holdnspin_green_top",
+          "holdnspin_top",
+          "light_base",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_glow",
+          "light_glow2",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "ui_backing_hns"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.alpha",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      },
+      "holdspin_portrait": {
+        "seconds": null,
+        "bones": [
+          "holdnspin_counter_slot",
+          "holdnspin_counter_slot2",
+          "holdnspin_counter_slot3",
+          "holdnspin_coin2",
+          "holdnspin_coin3"
+        ],
+        "slots": [
+          "hns_dressing",
+          "hns_dressing_starb",
+          "hns_dressing_stary",
+          "holdnspin_counter_slot",
+          "holdnspin_counter_slot2",
+          "holdnspin_counter_slot3",
+          "holdnspin_diamond",
+          "holdnspin_frame_l",
+          "holdnspin_frame_mobile",
+          "holdnspin_frame_r",
+          "holdnspin_green",
+          "holdnspin_green_top",
+          "holdnspin_top",
+          "light_base",
+          "light_base2",
+          "light_base3",
+          "light_base4",
+          "light_base5",
+          "light_base6",
+          "light_base7",
+          "light_base8",
+          "light_glow",
+          "light_glow2",
+          "light_glow3",
+          "light_glow4",
+          "light_glow5",
+          "light_glow6",
+          "light_glow7",
+          "light_glow8",
+          "ui_backing_hns"
+        ],
+        "channels": [
+          "bones.scale",
+          "bones.translate",
+          "slots.attachment",
+          "slots.rgba"
+        ],
+        "events": []
+      }
+    }
+  }
+}

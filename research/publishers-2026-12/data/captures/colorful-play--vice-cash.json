@@ -1,0 +1,121 @@
+{
+  "key": "colorful-play/vice-cash",
+  "build": "https://colorful-play.live.engine.io/vice-cash/v6/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/colorful-play/vice-cash",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.47,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 5.88,
+      "words": ""
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 7.8,
+      "words": "COLC*$UL oozy:jcncxun UPORADE CROOK WIN INUP O so,420x"
+    },
+    {
+      "file": "entry-2.jpg",
+      "t": 11.36,
+      "words": "COLC*$UL HIT TAROETS TO UPGRADE CROOK WIN cooco"
+    },
+    {
+      "file": "entry-3.jpg",
+      "t": 14.92,
+      "words": "UPGRADE CROOK COLC*$UL HIDDEN BONUS PRESS TO CONTINUE WIN oooa"
+    },
+    {
+      "file": "entry-4.jpg",
+      "t": 17.91,
+      "words": "5.00 ooo"
+    },
+    {
+      "file": "field.jpg",
+      "t": 19.73,
+      "words": ""
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 24.42,
+      "words": "o ege epyus"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 27.98,
+      "words": "BONUS 99.00 5.00"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 32.14,
+      "words": "eoeoeoe BONUS 99.00 5.00"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 38.08,
+      "words": "eoeoeoe 99.00 5.00 ooo"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 42.88,
+      "words": "eoeoeoe 99.00 5.00 ooo"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 25.62,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        "reveal",
+        "setTotalWin",
+        "finalWin"
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 5.92,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 9.61,
+      "action": "click",
+      "xy": [
+        440,
+        295
+      ]
+    },
+    {
+      "t": 13.17,
+      "action": "click",
+      "xy": [
+        440,
+        475
+      ]
+    },
+    {
+      "t": 16.2,
+      "action": "click",
+      "xy": [
+        483,
+        522
+      ]
+    },
+    {
+      "t": 23.88,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

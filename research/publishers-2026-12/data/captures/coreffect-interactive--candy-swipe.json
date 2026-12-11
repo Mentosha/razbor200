@@ -1,0 +1,81 @@
+{
+  "key": "coreffect-interactive/candy-swipe",
+  "build": "https://coreffect-interactive.live.engine.io/candy-swipe/v59/",
+  "source": "https://affiliate.engine.io/v1/game/url/studio/coreffect-interactive/candy-swipe",
+  "viewport": [
+    880,
+    550
+  ],
+  "images": [
+    {
+      "file": "launch.jpg",
+      "t": 4.45,
+      "words": ""
+    },
+    {
+      "file": "opening.jpg",
+      "t": 9.5,
+      "words": "'e) swgpe"
+    },
+    {
+      "file": "entry-1.jpg",
+      "t": 13.05,
+      "words": "$0.00 ANOV swtpe aoeo•o - $1,000.00 UNLOCK BONUS $1.00 $0.00 @"
+    },
+    {
+      "file": "field.jpg",
+      "t": 15.44,
+      "words": "$1,000.00 UNLOCK BONUS ANO SWIPE $0.00 cc•acca PLAY $1.00 aoeo•o nao•oa $0.00 @"
+    },
+    {
+      "file": "action-0-0.jpg",
+      "t": 18.99,
+      "words": "SWIPE $0.00 UNLOCK BONUS oaecca $1.00 $0.00 @"
+    },
+    {
+      "file": "action-0-1.jpg",
+      "t": 22.56,
+      "words": "$0.00 ANOM SWIPE $999.00 UNLOCK BONUS $1.00 $0.00 @"
+    },
+    {
+      "file": "action-0-2.jpg",
+      "t": 26.12,
+      "words": "$0.00 CANOV swtpe $999.00 UNLOCK BONUS $1.00 $0.00 @"
+    },
+    {
+      "file": "action-0-3.jpg",
+      "t": 31.45,
+      "words": "4) AND SWIPE gnrcYWIN $0.00 $999.00 UNLOCK BONUS $1.00 $0.00"
+    },
+    {
+      "file": "settled.jpg",
+      "t": 36.2,
+      "words": "$0.00 SWIPE $999.00 UNLOCK BONUS Too $0.00 @"
+    }
+  ],
+  "rounds": [
+    {
+      "t": 19.62,
+      "payoutMultiplierRaw": 0.0,
+      "events": [
+        null,
+        null
+      ]
+    }
+  ],
+  "input": [
+    {
+      "t": 11.31,
+      "action": "click",
+      "xy": [
+        440,
+        440
+      ]
+    },
+    {
+      "t": 18.41,
+      "action": "Space"
+    }
+  ],
+  "httpStatus": 200
+}

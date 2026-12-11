@@ -1,0 +1,2409 @@
+{
+  "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_background.skel": {
+    "version": "4.3.26",
+    "bones": 1,
+    "measure": "runtime",
+    "clips": {
+      "bonus": {
+        "seconds": 0.36667,
+        "channels": [
+          "RGBA"
+        ],
+        "bones": [],
+        "slots": [
+          "bonus_bg",
+          "bonus_bg_left",
+          "bonus_bg_right",
+          "torch_fire_00000",
+          "torch_fire_00001"
+        ],
+        "events": []
+      },
+      "bonus_eyes": {
+        "seconds": 0,
+        "channels": [
+          "RGBA"
+        ],
+        "bones": [],
+        "slots": [
+          "base_bg",
+          "bonus_bg"
+        ],
+        "events": []
+      },
+      "bonus_torch": {
+        "seconds": 0.63333,
+        "channels": [
+          "RGBA",
+          "Sequence"
+        ],
+        "bones": [],
+        "slots": [
+          "bonus_bg",
+          "bonus_bg_left",
+          "bonus_bg_right",
+          "torch_fire_00000",
+          "torch_fire_00001"
+        ],
+        "events": []
+      },
+      "idle": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      }
+    }
+  },
+  "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_reelhouse.skel": {
+    "version": "4.3.26",
+    "bones": 156,
+    "measure": "runtime",
+    "clips": {
+      "bonus": {
+        "seconds": 0.13333,
+        "channels": [
+          "RGBA"
+        ],
+        "bones": [],
+        "slots": [
+          "reelhouse_glow",
+          "reelhouse_glow2"
+        ],
+        "events": []
+      },
+      "bonus_glow": {
+        "seconds": 0.13333,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "bottom_glow",
+          "reelhouse_glow",
+          "reelhouse_glow2"
+        ],
+        "events": []
+      },
+      "border_shine": {
+        "seconds": 2,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale"
+        ],
+        "bones": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020"
+        ],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020"
+        ],
+        "events": []
+      },
+      "game_enter": {
+        "seconds": 0.73333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "bones": [
+          "reelhouse_cont",
+          "splash_root",
+          "splash_tile_1",
+          "splash_tile_2",
+          "splash_tile_3",
+          "splash_title"
+        ],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020",
+          "reelhouse_bg",
+          "reelhouse_frame",
+          "reelhouse_glow",
+          "slot_symbols",
+          "slot_wild_multi",
+          "slot_wintexts",
+          "splash_tile_1",
+          "splash_tile_2",
+          "splash_tile_3",
+          "splash_title",
+          "title"
+        ],
+        "events": []
+      },
+      "game_enter_mobile": {
+        "seconds": 0.76667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "reelhouse_cont",
+          "splash_root",
+          "splash_tile_2",
+          "splash_title",
+          "title"
+        ],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020",
+          "reelhouse_bg",
+          "reelhouse_frame",
+          "reelhouse_glow",
+          "slot_symbols",
+          "slot_wild_multi",
+          "slot_wintexts",
+          "splash_tile_2",
+          "splash_title",
+          "title"
+        ],
+        "events": []
+      },
+      "mobile": {
+        "seconds": 0,
+        "channels": [
+          "Translate",
+          "Scale"
+        ],
+        "bones": [
+          "title"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "mult_randomize": {
+        "seconds": 3.2,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Event"
+        ],
+        "bones": [
+          "slot_wild_multi"
+        ],
+        "slots": [
+          "slot_wild_multi"
+        ],
+        "events": [
+          [
+            0.7,
+            "wild_num_spin"
+          ],
+          [
+            0.8,
+            "wild_num_spin"
+          ],
+          [
+            0.9,
+            "wild_num_spin"
+          ],
+          [
+            1,
+            "wild_num_spin"
+          ],
+          [
+            1.1,
+            "wild_num_spin"
+          ],
+          [
+            1.16667,
+            "wild_num_spin"
+          ],
+          [
+            1.23333,
+            "wild_num_spin"
+          ],
+          [
+            1.3,
+            "wild_num_spin"
+          ],
+          [
+            1.36667,
+            "wild_num_final_spin"
+          ]
+        ]
+      },
+      "mult_upgrade": {
+        "seconds": 0,
+        "channels": [],
+        "bones": [],
+        "slots": [],
+        "events": []
+      },
+      "particles": {
+        "seconds": 14.96667,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "birds_001"
+        ],
+        "slots": [
+          "birds_001"
+        ],
+        "events": []
+      },
+      "particles_base": {
+        "seconds": 14.96667,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Sequence"
+        ],
+        "bones": [
+          "birds_001"
+        ],
+        "slots": [
+          "birds_001"
+        ],
+        "events": []
+      },
+      "payline_0": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_straight",
+          "payline_straight2"
+        ],
+        "events": []
+      },
+      "payline_1": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_straight3",
+          "payline_straight4"
+        ],
+        "events": []
+      },
+      "payline_2": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_straight5",
+          "payline_straight6"
+        ],
+        "events": []
+      },
+      "payline_3": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_straight7",
+          "payline_straight8"
+        ],
+        "events": []
+      },
+      "payline_4": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_straight9",
+          "payline_straight10"
+        ],
+        "events": []
+      },
+      "payline_5": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m",
+          "payline_m2"
+        ],
+        "events": []
+      },
+      "payline_6": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m3",
+          "payline_m4"
+        ],
+        "events": []
+      },
+      "payline_7": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m5",
+          "payline_m6"
+        ],
+        "events": []
+      },
+      "payline_8": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m13",
+          "payline_m14"
+        ],
+        "events": []
+      },
+      "payline_9": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m7",
+          "payline_m8"
+        ],
+        "events": []
+      },
+      "payline_10": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m9",
+          "payline_m10"
+        ],
+        "events": []
+      },
+      "payline_11": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m11",
+          "payline_m12"
+        ],
+        "events": []
+      },
+      "payline_12": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_m15",
+          "payline_m16"
+        ],
+        "events": []
+      },
+      "payline_13": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_v5",
+          "payline_v6"
+        ],
+        "events": []
+      },
+      "payline_14": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Deform"
+        ],
+        "bones": [],
+        "slots": [
+          "payline_v7",
+          "payline_v8"
+        ],
+        "events": []
+      },
+      "punch": {
+        "seconds": 0.2,
+        "channels": [
+          "RGBA",
+          "Translate"
+        ],
+        "bones": [
+          "root"
+        ],
+        "slots": [
+          "top_glow"
+        ],
+        "events": []
+      },
+      "reelhouse_fade": {
+        "seconds": 0,
+        "channels": [
+          "RGBA",
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020",
+          "reelhouse_bg",
+          "reelhouse_frame",
+          "reelhouse_glow",
+          "reelhouse_glow2",
+          "slot_symbols",
+          "slot_wild_expand",
+          "slot_wild_multi",
+          "slot_wintexts",
+          "symbols_clip",
+          "title"
+        ],
+        "events": []
+      },
+      "reelhouse_fly": {
+        "seconds": 0.3,
+        "channels": [
+          "Scale"
+        ],
+        "bones": [
+          "reelhouse_cont"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "shake": {
+        "seconds": 0.13333,
+        "channels": [
+          "Translate"
+        ],
+        "bones": [
+          "root"
+        ],
+        "slots": [],
+        "events": []
+      },
+      "splash_intro": {
+        "seconds": 0.93333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "reelhouse_cont",
+          "splash_root",
+          "splash_tile_1",
+          "splash_tile_2",
+          "splash_tile_3",
+          "splash_title"
+        ],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020",
+          "reelhouse_bg",
+          "reelhouse_frame",
+          "reelhouse_glow",
+          "slot_symbols",
+          "slot_wild_multi",
+          "slot_wintexts",
+          "splash_tile_1",
+          "splash_tile_2",
+          "splash_tile_3",
+          "splash_title",
+          "title"
+        ],
+        "events": []
+      },
+      "splash_intro_mobile": {
+        "seconds": 0.73333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "reelhouse_cont",
+          "splash_root",
+          "splash_tile_2",
+          "splash_title"
+        ],
+        "slots": [
+          "border_shine_001",
+          "border_shine_002",
+          "border_shine_003",
+          "border_shine_004",
+          "border_shine_005",
+          "border_shine_006",
+          "border_shine_007",
+          "border_shine_008",
+          "border_shine_009",
+          "border_shine_010",
+          "border_shine_011",
+          "border_shine_012",
+          "border_shine_013",
+          "border_shine_014",
+          "border_shine_015",
+          "border_shine_016",
+          "border_shine_017",
+          "border_shine_018",
+          "border_shine_019",
+          "border_shine_020",
+          "reelhouse_bg",
+          "reelhouse_frame",
+          "reelhouse_glow",
+          "slot_symbols",
+          "slot_wild_multi",
+          "slot_wintexts",
+          "splash_tile_2",
+          "splash_title",
+          "title"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_screens.skel": {
+    "version": "4.3.26",
+    "bones": 17,
+    "measure": "runtime",
+    "clips": {
+      "bigwin": {
+        "seconds": 2.2,
+        "channels": [
+          "Alpha",
+          "RGB",
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY",
+          "Event"
+        ],
+        "bones": [
+          "bigwin",
+          "bigwin_img",
+          "epicwin_img",
+          "maxwin_img",
+          "megawin_img",
+          "slot_num2",
+          "superwin_img"
+        ],
+        "slots": [
+          "bigwin_img",
+          "bigwin_img2",
+          "bottom_glow",
+          "epicwin_img",
+          "epicwin_img2",
+          "fade",
+          "maxwin_img",
+          "maxwin_img2",
+          "megawin_img",
+          "megawin_img2",
+          "slot_win",
+          "slot_win_add",
+          "superwin_img",
+          "superwin_img2",
+          "win_backer"
+        ],
+        "events": [
+          [
+            0.93333,
+            "big"
+          ]
+        ]
+      },
+      "bonus_intro": {
+        "seconds": 1.13333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "ScaleX",
+          "ScaleY",
+          "Translate"
+        ],
+        "bones": [
+          "bonus_img",
+          "bottom_shine",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "bonus_outro": {
+        "seconds": 0.4,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bottom_shine",
+          "fs_screen",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "epicwin": {
+        "seconds": 6.96667,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGB",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY",
+          "Event"
+        ],
+        "bones": [
+          "bigwin",
+          "bigwin_img",
+          "epicwin_img",
+          "maxwin_img",
+          "megawin_img",
+          "slot_num2",
+          "superwin_img"
+        ],
+        "slots": [
+          "bigwin_img",
+          "bigwin_img2",
+          "bottom_glow",
+          "epicwin_img",
+          "epicwin_img2",
+          "fade",
+          "maxwin_img",
+          "maxwin_img2",
+          "megawin_img",
+          "megawin_img2",
+          "slot_win",
+          "slot_win_add",
+          "superwin_img",
+          "superwin_img2",
+          "win_backer"
+        ],
+        "events": [
+          [
+            0.93333,
+            "big"
+          ],
+          [
+            2.5,
+            "super"
+          ],
+          [
+            3.9,
+            "mega"
+          ],
+          [
+            5.63333,
+            "epic"
+          ]
+        ]
+      },
+      "epic_intro": {
+        "seconds": 1.13333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bottom_shine",
+          "fs_screen",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "epic_outro": {
+        "seconds": 0.4,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bottom_shine",
+          "fs_screen",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "maxwin": {
+        "seconds": 10.53333,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGB",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY",
+          "Event"
+        ],
+        "bones": [
+          "bigwin",
+          "bigwin_img",
+          "epicwin_img",
+          "maxwin_img",
+          "megawin_img",
+          "slot_num2",
+          "superwin_img"
+        ],
+        "slots": [
+          "bigwin_img",
+          "bigwin_img2",
+          "bottom_glow",
+          "epicwin_img",
+          "epicwin_img2",
+          "fade",
+          "maxwin_img",
+          "maxwin_img2",
+          "megawin_img",
+          "megawin_img2",
+          "slot_win",
+          "slot_win_add",
+          "superwin_img",
+          "superwin_img2",
+          "win_backer"
+        ],
+        "events": [
+          [
+            0.93333,
+            "big"
+          ],
+          [
+            2.5,
+            "super"
+          ],
+          [
+            3.9,
+            "mega"
+          ],
+          [
+            5.63333,
+            "epic"
+          ],
+          [
+            8.26667,
+            "max"
+          ]
+        ]
+      },
+      "megawin": {
+        "seconds": 5.03333,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGB",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY",
+          "Event"
+        ],
+        "bones": [
+          "bigwin",
+          "bigwin_img",
+          "epicwin_img",
+          "maxwin_img",
+          "megawin_img",
+          "slot_num2",
+          "superwin_img"
+        ],
+        "slots": [
+          "bigwin_img",
+          "bigwin_img2",
+          "bottom_glow",
+          "epicwin_img",
+          "epicwin_img2",
+          "fade",
+          "maxwin_img",
+          "maxwin_img2",
+          "megawin_img",
+          "megawin_img2",
+          "slot_win",
+          "slot_win_add",
+          "superwin_img",
+          "superwin_img2",
+          "win_backer"
+        ],
+        "events": [
+          [
+            0.93333,
+            "big"
+          ],
+          [
+            2.5,
+            "super"
+          ],
+          [
+            3.9,
+            "mega"
+          ]
+        ]
+      },
+      "smallwin": {
+        "seconds": 2.2,
+        "channels": [
+          "Alpha",
+          "RGB",
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bigwin",
+          "slot_num2"
+        ],
+        "slots": [
+          "bottom_glow",
+          "fade",
+          "slot_win",
+          "slot_win_add",
+          "win_backer"
+        ],
+        "events": []
+      },
+      "superwin": {
+        "seconds": 3.63333,
+        "channels": [
+          "Alpha",
+          "Attachment",
+          "RGB",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "ScaleX",
+          "ScaleY",
+          "Event"
+        ],
+        "bones": [
+          "bigwin",
+          "bigwin_img",
+          "epicwin_img",
+          "maxwin_img",
+          "megawin_img",
+          "slot_num2",
+          "superwin_img"
+        ],
+        "slots": [
+          "bigwin_img",
+          "bigwin_img2",
+          "bonus_img",
+          "bottom_glow",
+          "epicwin_img",
+          "epicwin_img2",
+          "fade",
+          "maxwin_img",
+          "maxwin_img2",
+          "megawin_img",
+          "megawin_img2",
+          "slot_win",
+          "slot_win_add",
+          "superwin_img",
+          "superwin_img2",
+          "win_backer"
+        ],
+        "events": [
+          [
+            0.93333,
+            "big"
+          ],
+          [
+            2.5,
+            "super"
+          ]
+        ]
+      },
+      "super_intro": {
+        "seconds": 1.13333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bottom_shine",
+          "fs_screen",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "super_outro": {
+        "seconds": 0.4,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY"
+        ],
+        "bones": [
+          "bottom_shine",
+          "fs_screen",
+          "slot_fs_num"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "fs_bottom_glow",
+          "slot_fs_num"
+        ],
+        "events": []
+      },
+      "totalwin_idle": {
+        "seconds": 1.26667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "ScaleX",
+          "ScaleY",
+          "Translate",
+          "Scale"
+        ],
+        "bones": [
+          "bonus_img",
+          "fs_screen",
+          "slot_fs_num",
+          "totalwin"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "slot_fs_num",
+          "slot_fs_played",
+          "slot_win",
+          "slot_win_add",
+          "totalwin"
+        ],
+        "events": []
+      },
+      "totalwin_intro": {
+        "seconds": 0.8,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY",
+          "Scale"
+        ],
+        "bones": [
+          "fs_screen",
+          "slot_fs_num",
+          "totalwin"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "slot_fs_num",
+          "slot_fs_played",
+          "slot_win",
+          "slot_win_add",
+          "totalwin"
+        ],
+        "events": []
+      },
+      "totalwin_outro": {
+        "seconds": 0.4,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "ScaleX",
+          "ScaleY",
+          "Scale"
+        ],
+        "bones": [
+          "fs_screen",
+          "slot_fs_num",
+          "totalwin"
+        ],
+        "slots": [
+          "bonus_img",
+          "bonus_img2",
+          "fade",
+          "slot_fs_num",
+          "slot_fs_played",
+          "slot_win",
+          "slot_win_add",
+          "totalwin"
+        ],
+        "events": []
+      }
+    }
+  },
+  "https://uppercut.live.engine.io/anubis-doubles/v2/assets/ad_symbols.skel": {
+    "version": "4.3.26",
+    "bones": 221,
+    "measure": "runtime",
+    "clips": {
+      "bonus_fs_land": {
+        "seconds": 1.33333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate",
+          "Deform"
+        ],
+        "bones": [
+          "bonus",
+          "bonus_control",
+          "bonus_fs",
+          "bonus_word",
+          "coin_emittter",
+          "coin_particle_0",
+          "coin_particle_1",
+          "coin_particle_2",
+          "coin_particle_3",
+          "coin_particle_4",
+          "coin_particle_5",
+          "sparkle_emitter",
+          "word3",
+          "word4"
+        ],
+        "slots": [
+          "bonus_frame",
+          "bonus_frame_glow",
+          "bonus_frame_shadow",
+          "bonus_fs",
+          "bonus_fsglow2",
+          "bonus_swirl_clip",
+          "bonus_word",
+          "bonus_word_clip",
+          "bonus_word_shadow",
+          "coin_particle_slot_0",
+          "coin_particle_slot_1",
+          "coin_particle_slot_2",
+          "coin_particle_slot_3",
+          "coin_particle_slot_4",
+          "coin_particle_slot_5"
+        ],
+        "events": []
+      },
+      "bonus_land": {
+        "seconds": 0.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "bones": [
+          "bonus",
+          "bonus_control",
+          "bonus_word",
+          "word1",
+          "word2",
+          "word3",
+          "word4",
+          "word5",
+          "word6"
+        ],
+        "slots": [
+          "bonus_frame",
+          "bonus_frame_shadow",
+          "bonus_swirl_clip",
+          "bonus_word",
+          "bonus_word_clip",
+          "bonus_word_shadow",
+          "bonus_word_shine"
+        ],
+        "events": []
+      },
+      "bonus_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "bonus_blur"
+        ],
+        "events": []
+      },
+      "bonus_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "bonus_frame",
+          "bonus_frame_shadow",
+          "bonus_fs",
+          "bonus_fsglow2",
+          "bonus_word",
+          "bonus_word_shadow"
+        ],
+        "events": []
+      },
+      "bonus_win": {
+        "seconds": 0.93333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Deform"
+        ],
+        "bones": [
+          "bonus",
+          "bonus_control",
+          "bonus_spark_emitter",
+          "bonus_word",
+          "coin_emittter",
+          "coin_particle_0",
+          "coin_particle_1",
+          "coin_particle_2",
+          "coin_particle_3",
+          "coin_particle_4",
+          "coin_particle_5",
+          "gong_wave",
+          "sparkle_emitter",
+          "word1",
+          "word2",
+          "word3",
+          "word4",
+          "word5",
+          "word6"
+        ],
+        "slots": [
+          "bonus_frame",
+          "bonus_frame_glow",
+          "bonus_frame_shadow",
+          "bonus_word",
+          "bonus_word_clip",
+          "bonus_word_shadow",
+          "bonus_word_shine",
+          "coin_particle_slot_0",
+          "coin_particle_slot_1",
+          "coin_particle_slot_2",
+          "coin_particle_slot_3",
+          "coin_particle_slot_4",
+          "coin_particle_slot_5",
+          "gong_wave"
+        ],
+        "events": []
+      },
+      "coin_emitter": {
+        "seconds": 0.93333,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "bones": [
+          "coin_particle_0",
+          "coin_particle_1",
+          "coin_particle_2",
+          "coin_particle_3",
+          "coin_particle_4",
+          "coin_particle_5"
+        ],
+        "slots": [
+          "coin_particle_slot_0",
+          "coin_particle_slot_1",
+          "coin_particle_slot_2",
+          "coin_particle_slot_3",
+          "coin_particle_slot_4",
+          "coin_particle_slot_5"
+        ],
+        "events": []
+      },
+      "h1_land": {
+        "seconds": 0.66667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "bones": [
+          "anubis",
+          "anubis_control",
+          "h1",
+          "h1_control"
+        ],
+        "slots": [
+          "h1_back",
+          "h1_body",
+          "h1_clip",
+          "h1_cowl",
+          "h1_face",
+          "h1_frame",
+          "h1_frame_shadow",
+          "h1_frame_shine"
+        ],
+        "events": []
+      },
+      "h1_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h1_blur"
+        ],
+        "events": []
+      },
+      "h1_static": {
+        "seconds": 5.7,
+        "channels": [
+          "Attachment",
+          "Translate"
+        ],
+        "bones": [
+          "anubis_control"
+        ],
+        "slots": [
+          "h1_back",
+          "h1_body",
+          "h1_clip",
+          "h1_cowl",
+          "h1_face",
+          "h1_frame",
+          "h1_frame_shadow"
+        ],
+        "events": []
+      },
+      "h1_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "bones": [
+          "anubis",
+          "anubis_control",
+          "h1",
+          "h1_control"
+        ],
+        "slots": [
+          "h1_back",
+          "h1_body",
+          "h1_clip",
+          "h1_cowl",
+          "h1_face",
+          "h1_frame",
+          "h1_frame_shadow",
+          "h1_frame_shine",
+          "h1_glow"
+        ],
+        "events": []
+      },
+      "h2_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h2_blur"
+        ],
+        "events": []
+      },
+      "h2_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h2_scarab",
+          "h2_scarab_shadow"
+        ],
+        "events": []
+      },
+      "h2_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "gun_control",
+          "h2"
+        ],
+        "slots": [
+          "h2_scarab",
+          "h2_scarab_shadow",
+          "h2_scarab_shine"
+        ],
+        "events": []
+      },
+      "h3_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h3_blur"
+        ],
+        "events": []
+      },
+      "h3_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h3_eye",
+          "h3_eye_shadow"
+        ],
+        "events": []
+      },
+      "h3_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "h3",
+          "h3_control"
+        ],
+        "slots": [
+          "h3_eye",
+          "h3_eye_shadow",
+          "h3_eye_shine"
+        ],
+        "events": []
+      },
+      "h4_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h4_blur"
+        ],
+        "events": []
+      },
+      "h4_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "h4_ankh",
+          "h4_ankh_shadow",
+          "h4_ankh_shine"
+        ],
+        "events": []
+      },
+      "h4_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "h4",
+          "h4_control"
+        ],
+        "slots": [
+          "h4_ankh",
+          "h4_ankh_shadow",
+          "h4_ankh_shine"
+        ],
+        "events": []
+      },
+      "l1_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l1_blur"
+        ],
+        "events": []
+      },
+      "l1_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "lows",
+          "lows_shadows"
+        ],
+        "events": []
+      },
+      "l1_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "lows_control",
+          "lows_root"
+        ],
+        "slots": [
+          "lows",
+          "lows_shadows",
+          "lows_shine"
+        ],
+        "events": []
+      },
+      "l2_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l2_blur"
+        ],
+        "events": []
+      },
+      "l2_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "lows",
+          "lows_shadows"
+        ],
+        "events": []
+      },
+      "l2_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "lows_control",
+          "lows_root"
+        ],
+        "slots": [
+          "lows",
+          "lows_shadows",
+          "lows_shine"
+        ],
+        "events": []
+      },
+      "l3_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l3_blur"
+        ],
+        "events": []
+      },
+      "l3_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "lows",
+          "lows_shadows"
+        ],
+        "events": []
+      },
+      "l3_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "lows_control",
+          "lows_root"
+        ],
+        "slots": [
+          "lows",
+          "lows_shadows",
+          "lows_shine"
+        ],
+        "events": []
+      },
+      "l4_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l4_blur"
+        ],
+        "events": []
+      },
+      "l4_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "lows",
+          "lows_shadows"
+        ],
+        "events": []
+      },
+      "l4_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "lows_control",
+          "lows_root"
+        ],
+        "slots": [
+          "lows",
+          "lows_shadows",
+          "lows_shine"
+        ],
+        "events": []
+      },
+      "l5_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "l5_blur"
+        ],
+        "events": []
+      },
+      "l5_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "lows",
+          "lows_shadows"
+        ],
+        "events": []
+      },
+      "l5_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "lows_control",
+          "lows_root"
+        ],
+        "slots": [
+          "lows",
+          "lows_shadows",
+          "lows_shine"
+        ],
+        "events": []
+      },
+      "mult_2x": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_4x": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_8x": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_16x": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_32x": {
+        "seconds": 0.86667,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_64x": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006",
+          "mult",
+          "multiplier",
+          "rock_burst"
+        ],
+        "slots": [
+          "fireburst",
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_128x": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006",
+          "mult",
+          "multiplier",
+          "rock_burst"
+        ],
+        "slots": [
+          "fireburst",
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "mult_256x": {
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier",
+          "silver_burst",
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg",
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "events": []
+      },
+      "mult_512x": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "bonus_spark_0",
+          "bonus_spark_1",
+          "bonus_spark_2",
+          "bonus_spark_3",
+          "bonus_spark_4",
+          "bonus_spark_5",
+          "bonus_spark_6",
+          "bonus_spark_7",
+          "bonus_spark_8",
+          "bonus_spark_9",
+          "bonus_spark_10",
+          "bonus_spark_11",
+          "bonus_spark_12",
+          "bonus_spark_13",
+          "bonus_spark_14",
+          "fire_burst",
+          "mult",
+          "multiplier",
+          "silver_burst",
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "slots": [
+          "bonus_spark_0",
+          "bonus_spark_1",
+          "bonus_spark_2",
+          "bonus_spark_3",
+          "bonus_spark_4",
+          "bonus_spark_5",
+          "bonus_spark_6",
+          "bonus_spark_7",
+          "bonus_spark_8",
+          "bonus_spark_9",
+          "bonus_spark_10",
+          "bonus_spark_11",
+          "bonus_spark_12",
+          "bonus_spark_13",
+          "bonus_spark_14",
+          "fireburst",
+          "mult",
+          "mult_bg",
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "events": []
+      },
+      "mult_1024x": {
+        "seconds": 0.83333,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate",
+          "Sequence"
+        ],
+        "bones": [
+          "fire_burst",
+          "mult",
+          "multiplier"
+        ],
+        "slots": [
+          "fireburst",
+          "mult",
+          "mult_bg"
+        ],
+        "events": []
+      },
+      "rock_burst": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate"
+        ],
+        "bones": [
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006"
+        ],
+        "slots": [
+          "gem_smashrock_burst_001",
+          "gem_smashrock_burst_002",
+          "gem_smashrock_burst_003",
+          "gem_smashrock_burst_004",
+          "gem_smashrock_burst_005",
+          "gem_smashrock_burst_006"
+        ],
+        "events": []
+      },
+      "silver_burst": {
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate"
+        ],
+        "bones": [
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "slots": [
+          "silver_burst_001",
+          "silver_burst_002",
+          "silver_burst_003",
+          "silver_burst_004",
+          "silver_burst_005",
+          "silver_burst_006"
+        ],
+        "events": []
+      },
+      "trigger_despawn": {
+        "seconds": 1.06667,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "trigger",
+          "trigger_pyramid",
+          "wild",
+          "wild_w",
+          "w_control"
+        ],
+        "slots": [
+          "trigger_bg",
+          "trigger_bg_shadow",
+          "trigger_frame",
+          "trigger_glow",
+          "trigger_pyramid",
+          "trigger_pyramid_shadow",
+          "trigger_pyramid_shine",
+          "wild_frame",
+          "wild_frame_shadow",
+          "wild_glow",
+          "wild_w",
+          "wild_w_shadow"
+        ],
+        "events": []
+      },
+      "trigger_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "trigger_blur"
+        ],
+        "events": []
+      },
+      "trigger_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "trigger_bg",
+          "trigger_bg_shadow",
+          "trigger_frame",
+          "trigger_glow",
+          "trigger_pyramid",
+          "trigger_pyramid_shadow"
+        ],
+        "events": []
+      },
+      "trigger_win": {
+        "seconds": 0.8,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Translate",
+          "Rotate",
+          "Scale"
+        ],
+        "bones": [
+          "pyramid_control",
+          "trigger",
+          "trigger_control",
+          "trigger_pyramid"
+        ],
+        "slots": [
+          "trigger_bg",
+          "trigger_bg_shadow",
+          "trigger_frame",
+          "trigger_glow",
+          "trigger_pyramid",
+          "trigger_pyramid_shadow",
+          "trigger_pyramid_shine"
+        ],
+        "events": []
+      },
+      "wild_land": {
+        "seconds": 0.8,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Scale",
+          "Translate"
+        ],
+        "bones": [
+          "wild",
+          "wild_frame_control",
+          "wild_w",
+          "w_control"
+        ],
+        "slots": [
+          "wild_frame",
+          "wild_frame_shadow",
+          "wild_frame_shine",
+          "wild_w",
+          "wild_w_shadow",
+          "wild_w_shine"
+        ],
+        "events": []
+      },
+      "wild_spin": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "wild_blur"
+        ],
+        "events": []
+      },
+      "wild_static": {
+        "seconds": 0,
+        "channels": [
+          "Attachment"
+        ],
+        "bones": [],
+        "slots": [
+          "wild_frame",
+          "wild_frame_shadow",
+          "wild_w",
+          "wild_w_shadow"
+        ],
+        "events": []
+      },
+      "wild_win": {
+        "seconds": 0.8,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Scale",
+          "Rotate",
+          "Translate"
+        ],
+        "bones": [
+          "box_wave",
+          "wild",
+          "wild_frame_control",
+          "wild_w",
+          "w_control",
+          "yellow_emitter",
+          "yellow_spark_0",
+          "yellow_spark_1",
+          "yellow_spark_2",
+          "yellow_spark_3",
+          "yellow_spark_4",
+          "yellow_spark_5",
+          "yellow_spark_6",
+          "yellow_spark_7",
+          "yellow_spark_8",
+          "yellow_spark_9",
+          "yellow_spark_10",
+          "yellow_spark_11",
+          "yellow_spark_12",
+          "yellow_spark_13",
+          "yellow_spark_14"
+        ],
+        "slots": [
+          "box_wave",
+          "wild_frame",
+          "wild_frame_shadow",
+          "wild_frame_shine",
+          "wild_glow",
+          "wild_w",
+          "wild_w_shadow",
+          "yellow_spark_0",
+          "yellow_spark_1",
+          "yellow_spark_2",
+          "yellow_spark_3",
+          "yellow_spark_4",
+          "yellow_spark_5",
+          "yellow_spark_6",
+          "yellow_spark_7",
+          "yellow_spark_8",
+          "yellow_spark_9",
+          "yellow_spark_10",
+          "yellow_spark_11",
+          "yellow_spark_12",
+          "yellow_spark_13",
+          "yellow_spark_14"
+        ],
+        "events": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1050 @@
+{
+  "versionUrl": "https://twist.live.engine.io/31_97/v39/",
+  "assets": [
+    {
+      "url": "https://twist.live.engine.io/31_97/v39/assets/spines/bigWins/Big_Wins.json",
+      "path": "twist/31_97/Big_Wins.json",
+      "sha256": "937364462e6c51e1a4f400f539a4f085aa2d145255ee2ad5a56bff18a4e5318f",
+      "bytes": 160854,
+      "occurrenceId": "occ_885ec9fa4a3f66723adde5831200f7bd0b6901f73e2c6ec56b12750a10b6526d"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 70,
+    "slots": 30,
+    "clips": [
+      {
+        "name": "e_max_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Alpha",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Shear",
+          "Sequence"
+        ],
+        "timelineCount": 52,
+        "bones": [
+          "boxer_e_max",
+          "bw_char",
+          "epic_a_upperarm",
+          "epic_a_forearm",
+          "epic_b_upperarm",
+          "epic_b_forearm",
+          "max_a_forearm",
+          "max_b_forearm",
+          "max_b_upperarm",
+          "max_a_upperarm",
+          "max_a_fist",
+          "max_b_fist",
+          "max_neck",
+          "bws_e_max_l",
+          "bws_e_max_MID",
+          "bws_e_max_r"
+        ],
+        "slots": [
+          "boxer_epic",
+          "boxer_max",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_electric_0",
+          "fx_explosion_1",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02",
+          "max_knockout",
+          "max_knockout2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Translate",
+            "target": "bigwins_d_epic",
+            "keys": 9,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bigwins_d_epic",
+            "keys": 9,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_a_upperarm",
+            "keys": 8,
+            "first": 0,
+            "last": 0.3667,
+            "sample": [
+              0,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3,
+              0.3333,
+              0.3667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "d_epic_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Shear",
+          "Sequence"
+        ],
+        "timelineCount": 49,
+        "bones": [
+          "boxer_d_epic",
+          "boxer_c_mega",
+          "mega_mayhem_shake",
+          "epic_b_forearm",
+          "epic_b_upperarm",
+          "epic_a_forearm",
+          "epic_a_upperarm",
+          "epic_b_fist",
+          "epic_a_fist",
+          "epic_neck",
+          "bigwins_d_epic",
+          "bw_char",
+          "mega_a_forearm",
+          "mega_b_forearm",
+          "mega_a_upperarm",
+          "mega_b_upperarm"
+        ],
+        "slots": [
+          "boxer_epic",
+          "boxer_mega",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_glow",
+          "mega_mayhem",
+          "mega_mayhem2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "mega_mayhem_shake",
+            "keys": 9,
+            "first": 0.0667,
+            "last": 0.3333,
+            "sample": [
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "mega_a_upperarm",
+            "keys": 9,
+            "first": 0.0667,
+            "last": 0.3333,
+            "sample": [
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "mega_b_upperarm",
+            "keys": 9,
+            "first": 0.0667,
+            "last": 0.3333,
+            "sample": [
+              0.0667,
+              0.1,
+              0.1333,
+              0.1667,
+              0.2,
+              0.2333,
+              0.2667,
+              0.3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "c_mega_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear"
+        ],
+        "timelineCount": 41,
+        "bones": [
+          "boxer_c_mega",
+          "boxer_b_super",
+          "bws_b_super_MID",
+          "mega_mayhem_shake",
+          "bigwins_c_mega",
+          "mega_a_upperarm",
+          "mega_a_forearm",
+          "mega_a_fist",
+          "mega_b_upperarm",
+          "mega_b_forearm",
+          "mega_b_fist",
+          "mega_neck",
+          "super_a_upperarm",
+          "super_b_upperarm",
+          "super_a_forearm",
+          "super_a_fist"
+        ],
+        "slots": [
+          "boxer_mega",
+          "boxer_super",
+          "fx_light_01",
+          "fx_light_02",
+          "mega_mayhem",
+          "mega_mayhem2",
+          "supersmasher"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bw_char",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2667,
+              0.5,
+              0.6333,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "fx_light_01",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3667,
+              0.6,
+              1
+            ]
+          },
+          {
+            "channel": "Attachment",
+            "target": "supersmasher",
+            "keys": 3,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.2667,
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b_super_intro",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Shear",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 39,
+        "bones": [
+          "boxer_b_super",
+          "boxer_a_big",
+          "bws_b_super_MID",
+          "bws_a_big_MID",
+          "bigwins_a_big",
+          "big_a_upperarm",
+          "big_a_forearm",
+          "big_a_fist",
+          "big_b_upperarm",
+          "big_b_forearm",
+          "big_b_fist",
+          "big_head",
+          "super_a_upperarm",
+          "bw_char",
+          "bws_b_super_B",
+          "bws_b_super_A"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big",
+          "boxer_super",
+          "supersmasher"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Shear",
+            "target": "boxer_a_big",
+            "keys": 7,
+            "first": 0.0667,
+            "last": 0.4667,
+            "sample": [
+              0.0667,
+              0.1333,
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_a_big_MID",
+            "keys": 7,
+            "first": 0.0667,
+            "last": 0.4667,
+            "sample": [
+              0.0667,
+              0.1333,
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "big_a_upperarm",
+            "keys": 7,
+            "first": 0.0667,
+            "last": 0.4667,
+            "sample": [
+              0.0667,
+              0.1333,
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "f_bigwins_outro",
+        "seconds": 0.5,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 35,
+        "bones": [
+          "collection_master",
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r",
+          "bw_char",
+          "bigwins_headers"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big",
+          "boxer_epic",
+          "boxer_max",
+          "boxer_mega",
+          "boxer_super",
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r",
+          "collection_counter_green",
+          "collection_frame_base",
+          "collection_frame_top",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "slot_bigwincounter",
+            "keys": 5,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.0667,
+              0.3333,
+              0.4,
+              0.5
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "collection_master",
+            "keys": 4,
+            "first": 0,
+            "last": 0.5,
+            "sample": [
+              0,
+              0.1,
+              0.3333,
+              0.5
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "collection_counter_diamond_l",
+            "keys": 4,
+            "first": 0,
+            "last": 0.4,
+            "sample": [
+              0,
+              0.1,
+              0.2667,
+              0.4
+            ]
+          }
+        ]
+      },
+      {
+        "name": "a_big_intro",
+        "seconds": 1,
+        "channels": [
+          "RGBA",
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale"
+        ],
+        "timelineCount": 19,
+        "bones": [
+          "boxer_a_big",
+          "big_b_upperarm",
+          "big_a_upperarm",
+          "bws_a_big_MID",
+          "big_a_forearm",
+          "big_b_forearm",
+          "big_head",
+          "bigwins_a_big",
+          "big_a_fist",
+          "big_b_fist"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "big_b_upperarm",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1333,
+              0.4,
+              0.6333,
+              1
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "big_a_upperarm",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.1333,
+              0.4,
+              0.6333,
+              1
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_a_big_MID",
+            "keys": 5,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2667,
+              0.4333,
+              0.6667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "f_bigwins_loop",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 13,
+        "bones": [
+          "slot_bigwincounter",
+          "collection_master",
+          "bigwins_master"
+        ],
+        "slots": [
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r",
+          "collection_counter_green",
+          "collection_frame_base",
+          "collection_frame_top",
+          "slot_bigwincounter",
+          "ui_backing_collect",
+          "fx_electric_0",
+          "fx_light_01",
+          "fx_light_02"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "slot_bigwincounter",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.5,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "collection_master",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.5,
+              1
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "bigwins_master",
+            "keys": 3,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.5,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "d_epic_idle",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Translate",
+          "Sequence"
+        ],
+        "timelineCount": 34,
+        "bones": [
+          "boxer_d_epic",
+          "epic_a_upperarm",
+          "epic_beatdown",
+          "epic_a_forearm",
+          "epic_b_upperarm",
+          "epic_b_forearm",
+          "epic_neck",
+          "epic_b_fist",
+          "epic_a_fist",
+          "bigwins_d_epic"
+        ],
+        "slots": [
+          "boxer_epic",
+          "epic_beatdown",
+          "epic_beatdown2",
+          "epic_forearm_a",
+          "epic_forearm_b",
+          "epic_upperarm_a",
+          "epic_upperarm_b",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Rotate",
+            "target": "epic_a_upperarm",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.3333,
+              0.3667,
+              0.4667,
+              0.6,
+              0.6333,
+              0.7667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "epic_a_upperarm",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.3333,
+              0.3667,
+              0.4667,
+              0.6,
+              0.6333,
+              0.7667
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "epic_a_forearm",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2,
+              0.3333,
+              0.3667,
+              0.4667,
+              0.6,
+              0.6333,
+              0.7667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "e_max_idle",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Translate",
+          "Shear",
+          "Scale",
+          "Sequence"
+        ],
+        "timelineCount": 31,
+        "bones": [
+          "boxer_e_max",
+          "max_a_upperarm",
+          "max_a_forearm",
+          "max_a_fist",
+          "max_b_forearm",
+          "max_b_fist",
+          "max_b_upperarm",
+          "max_neck",
+          "bws_e_max_l",
+          "bws_e_max_MID",
+          "bws_e_max_r"
+        ],
+        "slots": [
+          "boxer_max",
+          "fx_electric_0",
+          "fx_glow",
+          "fx_light_01",
+          "fx_light_02",
+          "max_knockout",
+          "max_knockout2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bws_e_max_l",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "bws_e_max_MID",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bws_e_max_MID",
+            "keys": 9,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "c_mega_idle",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "RGBA",
+          "Rotate",
+          "Scale",
+          "Shear"
+        ],
+        "timelineCount": 21,
+        "bones": [
+          "boxer_c_mega",
+          "bigwins_c_mega",
+          "mega_mayhem_shake",
+          "mega_a_upperarm",
+          "mega_a_forearm",
+          "mega_a_fist",
+          "mega_b_upperarm",
+          "mega_b_forearm",
+          "mega_b_fist",
+          "mega_neck"
+        ],
+        "slots": [
+          "boxer_mega",
+          "fx_light_01",
+          "fx_light_02",
+          "mega_mayhem",
+          "mega_mayhem2"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "mega_mayhem_shake",
+            "keys": 9,
+            "first": 0.2,
+            "last": 0.7333,
+            "sample": [
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "mega_a_upperarm",
+            "keys": 9,
+            "first": 0.2,
+            "last": 0.7333,
+            "sample": [
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "mega_a_fist",
+            "keys": 9,
+            "first": 0.2,
+            "last": 0.7333,
+            "sample": [
+              0.2,
+              0.2667,
+              0.3333,
+              0.4,
+              0.4667,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          }
+        ]
+      },
+      {
+        "name": "b_super_idle",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear"
+        ],
+        "timelineCount": 19,
+        "bones": [
+          "boxer_b_super",
+          "bws_b_super_MID",
+          "bws_b_super_B",
+          "bws_b_super_A",
+          "super_a_upperarm",
+          "super_b_upperarm",
+          "super_a_forearm",
+          "super_a_fist",
+          "super_b_forearm",
+          "super_b_fist",
+          "super_neck",
+          "boxer_c_mega"
+        ],
+        "slots": [
+          "boxer_super",
+          "supersmasher"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Shear",
+            "target": "super_b_upperarm",
+            "keys": 5,
+            "first": 0.4,
+            "last": 0.6667,
+            "sample": [
+              0.4,
+              0.4667,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "super_a_fist",
+            "keys": 5,
+            "first": 0.4,
+            "last": 0.6667,
+            "sample": [
+              0.4,
+              0.4667,
+              0.5333,
+              0.6,
+              0.6667
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "bws_b_super_MID",
+            "keys": 4,
+            "first": 0,
+            "last": 1,
+            "sample": [
+              0,
+              0.2667,
+              0.7667,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "a_big_idle",
+        "seconds": 1,
+        "channels": [
+          "Attachment",
+          "Rotate",
+          "Translate",
+          "Scale",
+          "Shear"
+        ],
+        "timelineCount": 18,
+        "bones": [
+          "boxer_a_big",
+          "bws_a_big_MID",
+          "bigwins_a_big",
+          "big_a_upperarm",
+          "big_a_forearm",
+          "big_a_fist",
+          "big_b_upperarm",
+          "big_b_forearm",
+          "big_b_fist",
+          "big_head"
+        ],
+        "slots": [
+          "big_basher",
+          "boxer_big"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "bws_a_big_MID",
+            "keys": 7,
+            "first": 0.3,
+            "last": 0.7,
+            "sample": [
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "bigwins_a_big",
+            "keys": 7,
+            "first": 0.3,
+            "last": 0.7,
+            "sample": [
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          },
+          {
+            "channel": "Shear",
+            "target": "big_a_upperarm",
+            "keys": 7,
+            "first": 0.3,
+            "last": 0.7,
+            "sample": [
+              0.3,
+              0.3667,
+              0.4333,
+              0.5,
+              0.5667,
+              0.6333,
+              0.7
+            ]
+          }
+        ]
+      },
+      {
+        "name": "f_counter_scale",
+        "seconds": 0,
+        "channels": [
+          "Translate"
+        ],
+        "timelineCount": 2,
+        "bones": [
+          "collection_counter_diamond_l",
+          "collection_counter_diamond_r"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": []
+      }
+    ],
+    "assetPath": "twist/31_97/Big_Wins.json",
+    "sourceUrl": "https://twist.live.engine.io/31_97/v39/assets/spines/bigWins/Big_Wins.json",
+    "clipCount": 13,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}

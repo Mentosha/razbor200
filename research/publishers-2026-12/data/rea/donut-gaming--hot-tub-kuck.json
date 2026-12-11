@@ -1,0 +1,330 @@
+{
+  "versionUrl": "https://donut-gaming.live.engine.io/hot-tub-kuck/v10/",
+  "assets": [
+    {
+      "url": "https://donut-gaming.live.engine.io/hot-tub-kuck/v10/assets/families/transition/transition.skel",
+      "path": "donut-gaming/hot-tub-kuck/transition.skel",
+      "sha256": "12fdbf9dff752be14da1221546eaedf62efd58b60fc5b1156ab4e74af4cf5b63",
+      "bytes": 10583,
+      "occurrenceId": "occ_abac6903aeaff774e9e44bebd44b4f972dac4b152dadf5eab5fc302ca921b007"
+    }
+  ],
+  "code": [],
+  "rig": {
+    "version": "4.2.43",
+    "bones": 23,
+    "slots": 18,
+    "clips": [
+      {
+        "name": "transition_in",
+        "seconds": 1.04,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 25,
+        "bones": [
+          "content",
+          "top_slide",
+          "bot_slide",
+          "title",
+          "button",
+          "ghost_c",
+          "ghost_r",
+          "tear_0",
+          "super_tag"
+        ],
+        "slots": [
+          "fill",
+          "overlay",
+          "ticker_top",
+          "ticker_bot",
+          "title",
+          "button",
+          "scan",
+          "roll",
+          "ghost_c",
+          "ghost_r",
+          "tear_0",
+          "tear_1",
+          "super_tag"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "tear_0",
+            "keys": 9,
+            "first": 0,
+            "last": 0.601,
+            "sample": [
+              0,
+              0.44,
+              0.441,
+              0.5,
+              0.501,
+              0.56,
+              0.561,
+              0.6
+            ]
+          },
+          {
+            "channel": "Scale",
+            "target": "title",
+            "keys": 6,
+            "first": 0,
+            "last": 0.86,
+            "sample": [
+              0,
+              0.24,
+              0.46,
+              0.58,
+              0.72,
+              0.86
+            ]
+          },
+          {
+            "channel": "Rotate",
+            "target": "title",
+            "keys": 5,
+            "first": 0,
+            "last": 0.8,
+            "sample": [
+              0,
+              0.24,
+              0.46,
+              0.62,
+              0.8
+            ]
+          }
+        ]
+      },
+      {
+        "name": "transition_idle",
+        "seconds": 4,
+        "channels": [
+          "RGBA",
+          "Translate",
+          "Scale",
+          "Rotate"
+        ],
+        "timelineCount": 24,
+        "bones": [
+          "ticker_top",
+          "ticker_bot",
+          "title",
+          "button",
+          "ghost_c",
+          "ghost_r",
+          "tear_0",
+          "tear_1",
+          "roll",
+          "super_tag"
+        ],
+        "slots": [
+          "fill",
+          "overlay",
+          "title",
+          "button",
+          "ticker_top",
+          "ticker_bot",
+          "ghost_c",
+          "ghost_r",
+          "tear_0",
+          "tear_1",
+          "scan",
+          "roll",
+          "super_tag"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "RGBA",
+            "target": "ghost_c",
+            "keys": 14,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.899,
+              0.9,
+              1,
+              1.001,
+              2.599,
+              2.6,
+              2.68
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "ghost_r",
+            "keys": 14,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.899,
+              0.9,
+              1,
+              1.001,
+              2.599,
+              2.6,
+              2.68
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "tear_0",
+            "keys": 14,
+            "first": 0,
+            "last": 4,
+            "sample": [
+              0,
+              0.899,
+              0.9,
+              1,
+              1.001,
+              2.599,
+              2.6,
+              2.68
+            ]
+          }
+        ]
+      },
+      {
+        "name": "transition_out",
+        "seconds": 0.94,
+        "channels": [
+          "RGBA",
+          "Scale",
+          "Translate",
+          "Rotate"
+        ],
+        "timelineCount": 21,
+        "bones": [
+          "title",
+          "bar_0",
+          "bar_1",
+          "bar_2",
+          "bar_3",
+          "stinger_logo"
+        ],
+        "slots": [
+          "fill",
+          "overlay",
+          "title",
+          "button",
+          "ticker_top",
+          "ticker_bot",
+          "ghost_c",
+          "ghost_r",
+          "scan",
+          "roll",
+          "super_tag",
+          "tear_0",
+          "tear_1",
+          "stinger_logo"
+        ],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "stinger_logo",
+            "keys": 7,
+            "first": 0,
+            "last": 0.7,
+            "sample": [
+              0,
+              0.34,
+              0.44,
+              0.5,
+              0.56,
+              0.62,
+              0.7
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "ghost_c",
+            "keys": 6,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0,
+              0.44,
+              0.44,
+              0.45,
+              0.45
+            ]
+          },
+          {
+            "channel": "RGBA",
+            "target": "ghost_r",
+            "keys": 6,
+            "first": 0,
+            "last": 0.45,
+            "sample": [
+              0,
+              0,
+              0.44,
+              0.44,
+              0.45,
+              0.45
+            ]
+          }
+        ]
+      },
+      {
+        "name": "transition_press",
+        "seconds": 0.3,
+        "channels": [
+          "Scale",
+          "Translate"
+        ],
+        "timelineCount": 2,
+        "bones": [
+          "button"
+        ],
+        "slots": [],
+        "events": [],
+        "tracks": [
+          {
+            "channel": "Scale",
+            "target": "button",
+            "keys": 4,
+            "first": 0,
+            "last": 0.3,
+            "sample": [
+              0,
+              0.08,
+              0.18,
+              0.3
+            ]
+          },
+          {
+            "channel": "Translate",
+            "target": "button",
+            "keys": 4,
+            "first": 0,
+            "last": 0.3,
+            "sample": [
+              0,
+              0.08,
+              0.2,
+              0.3
+            ]
+          }
+        ]
+      }
+    ],
+    "assetPath": "donut-gaming/hot-tub-kuck/transition.skel",
+    "sourceUrl": "https://donut-gaming.live.engine.io/hot-tub-kuck/v10/assets/families/transition/transition.skel",
+    "clipCount": 4,
+    "measure": "spine_runtime_duration"
+  },
+  "static": [],
+  "limitations": []
+}
